@@ -1,1 +1,16 @@
-Welcome to the foundryvtt-sdm wiki!
+# WTF (Wizard Thief Fighter) for Foundry VTT
+
+Documentation for the **WTF** game system (`sdm`) on Foundry VTT v14.
+
+## Guides
+
+- **[Player Guide](Player-Guide)** – set up your character, use the sheet, roll, spend Hero Dice.
+- **[Referee (GM) Guide](GM-Guide)** – the Referee tools on the token controls: Give Hero Dice, Give/Take Cash, Give Experience, Group Check and Dice Oracles.
+- **[Caravan](Caravan)** – the caravan sheet, adding crew, placing crew on the scene, and gathering/deploying crew with the caravan token.
+- **[Text Enrichers](Text-Enrichers)** – clickable shortcuts (saves, tables, cash, XP, damage…) for journals, chat and item descriptions.
+
+## Quick start
+
+1. **Referee:** create the characters (or let players use **Create Random Character** in the Actors tab) and give each player **Owner** permission on their character.
+2. **Each player:** assign your main character to your user (see [Player Guide → Set your main character](Player-Guide#1-set-your-main-character)). Many buttons (Hero Dice, enrichers) need it.
+3. Drop the characters' tokens on the scene and play.

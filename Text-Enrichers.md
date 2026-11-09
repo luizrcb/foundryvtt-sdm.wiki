@@ -9,11 +9,11 @@ Type these patterns anywhere that supports rich text (journals, chat, item descr
 `[[save <DC> <STAT>]]` or `[[save <DC> <STAT>]]{custom text}`
 
 - `<DC>` – Target number (e.g., `15`)
-- `<STAT>` – Three‑letter ability code: `str`, `dex`, `con`, `int`, `wis`, `cha`
+- `<STAT>` – Three‑letter ability code: `str`, `end`, `agi`, `cha`, `aur`, `tho`
 
 **Examples:**
-`[[save 15 dex]]` → Button: “Save 15 Dexterity”
-`[[save 12 wis]]{Resist fear}` → Button: “Resist fear”
+`[[save 15 agi]]` → Button: “Save 15 Agility”
+`[[save 12 tho]]{Resist fear}` → Button: “Resist fear”
 
 **Action:** Rolls a saving throw using the selected actor’s ability modifier against the given DC.
 
@@ -68,14 +68,14 @@ Optional custom label: `[[give 1 hero_dice]]{My button}`
 `[[table <uuid> <ability?> <modifier?>]]{custom text?}`
 
 - `<uuid>` – Full UUID of a RollTable document (e.g., `Scene.xxx.Table.yyy`)
-- `<ability>` (optional) – Three‑letter ability code (`str`, `dex`, …) – adds actor’s current ability value to the roll
+- `<ability>` (optional) – Three‑letter ability code (`str`, `end`, `agi`, `cha`, `aur`, `tho`) – adds actor’s current ability value to the roll
 - `<modifier>` (optional) – A signed number like `+2` or `-1` – added to the roll
 - Custom label can be added with `{...}` after the closing `]]`
 
 **Examples:**
 `[[table 123e4567-e89b-12d3-a456-426614174000]]` → Button: “🎲 Roll Table”
 `[[table abc123 str]]` → Button: “🎲 Roll Table STR”
-`[[table abc123 dex +2]]{Acrobatics mishap}` → Button: “Acrobatics mishap”
+`[[table abc123 agi +2]]{Acrobatics mishap}` → Button: “Acrobatics mishap”
 
 **Action:** Rolls the table’s formula, adds the ability value (if given) and the numeric modifier, then draws a result from the table and outputs it to chat.
 
@@ -149,7 +149,7 @@ Optional custom label: `[[award 100xp 50cash]]{Quest reward}`
 
 ## General Notes
 
-- All enrichers work on the **currently selected token** or, if no token is selected, on the **user’s assigned character** (if any).
+- All enrichers act on the **user’s assigned character** or, if the user has none, on the **first selected token** (see [Player Guide → Set your main character](Player-Guide#1-set-your-main-character)).
 - If no valid actor is found, a warning is shown.
 - Custom labels (`{your text here}`) replace the default button text but keep the same icon.
 - Spaces inside `[[ ... ]]` are flexible – you can use extra whitespace for readability.
