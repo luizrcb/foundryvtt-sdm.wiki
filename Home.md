@@ -1,4 +1,4 @@
-# WTF (Wizard Thief Fighter) for Foundry VTT
+# WTF (When Time Fades) for Foundry VTT
 
 Documentation for the **WTF** game system (`sdm`) on Foundry VTT v14.
 
