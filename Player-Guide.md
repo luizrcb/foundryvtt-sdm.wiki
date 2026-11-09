@@ -43,10 +43,10 @@ If nothing is found you will see an error like *"No character selected"*.
 
 The system has two character sheets:
 
-- **WTF Actor Sheet** – the classic sheet (default).
-- **WTF Character Sheet V2** – a redesigned sheet focused on resources (abilities, Hero Dice, items, traits, burdens). Same rules and buttons, different layout.
+- **WTF Character Sheet V2** – the default sheet, focused on resources (abilities, Hero Dice, items, traits, burdens).
+- **WTF Actor Sheet** – the classic sheet. Same rules and buttons, different layout.
 
-To switch: open the character sheet → **⋮** menu in the title bar → **Configure Sheet** → pick the sheet. NPCs, caravans and items also have a "V2" sheet option.
+To switch: open the character sheet → **⋮** menu in the title bar → **Configure Sheet** → pick the sheet. NPCs, caravans and items also use the V2 sheet by default and can switch back to the classic one the same way.
 
 The new character sheet has two sizes; the **compress** button in the title bar toggles between the compact and the expanded layout.
 
