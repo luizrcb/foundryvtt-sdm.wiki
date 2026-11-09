@@ -1,0 +1,180 @@
+# System Settings
+
+Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** → **When Time Fades** in the left list. The system settings are grouped into 11 menus; click a **Configure …** button to open each one.
+
+- **Client** settings are per user and per browser: each player sets their own.
+- **World** settings are shared and only the Referee can change them.
+- ⟳ means the world (or the client, for client settings) **reloads** when the value changes.
+
+| Menu | Scope | Who |
+|---|---|---|
+| [Client Settings](#client-settings) | client | everyone |
+| [Player Permissions](#player-permissions) | world | Referee |
+| [Caravan Settings](#caravan-settings) | world | Referee |
+| [Encounter Settings](#encounter-settings) | world | Referee |
+| [Core Rules Settings](#core-rules-settings) | world | Referee |
+| [Skills Settings](#skills-settings) | world | Referee |
+| [Baseline Settings](#baseline-settings) | world | Referee |
+| [NPC Related Settings](#npc-related-settings) | world | Referee |
+| [Money Settings](#money-settings) | world | Referee |
+| [Audio Settings](#audio-settings) | world | Referee |
+| [System Data Settings](#system-data-settings) | world | Referee |
+
+---
+
+## Client Settings
+
+Each user's own preferences.
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Reverse Shift Key** | off | Normally clicking a roll opens the roll dialog and **Shift+click** rolls immediately. When on, it is the opposite: clicks roll immediately and **Shift+click** opens the dialog. |
+| **Chromatype** ⟳ | teal | Your accent colour for the whole interface: input underlines, active tabs, highlights, scroll bars, the pause icon… (29 colours). Also used by the *WTF: Chromatype Dice* theme in Dice So Nice. |
+| **Dice So Nice Chromatype Color** ⟳ | same | A different colour just for your 3D dice. *Same* uses your Chromatype. |
+| **Hero Dice color** ⟳ | black | Dice So Nice style for Hero Dice. |
+| **Blood Dice color** ⟳ | crimson | Dice So Nice style for Blood Dice. |
+| **Tourist Dice color** ⟳ | green | Dice So Nice style for Tourist Dice. |
+| **Oracle Dice color** ⟳ | oracle | Dice So Nice style for the Dice Oracles. |
+| **Play Level Up Sound Effect** | off | Play a sound when one of your characters levels up (the sound is chosen in [Audio Settings](#audio-settings)). |
+
+The dice colours only matter if the **Dice So Nice!** module is active.
+
+---
+
+## Player Permissions
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Can reroll character** ⟳ | on | Shows the **reroll character** button (recycle icon) in the title bar of character sheets for players. The Referee always has it. |
+| **Can drag pet items to scene** | on | Players can drag **pet** items from their sheet onto the scene to place the pet's token. |
+
+---
+
+## Caravan Settings
+
+See also the [Caravan](Caravan) page.
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Count Crew Weight** ⟳ | on | The crew's weight is shown as **Passengers** in the Cargo tab and uses caravan inventory slots. |
+| **Enable integration with the calendar modules** | off | Links the caravan date, week and month to **Calendaria** or **Seasons & Stars**. The date, weeks and month fields in the caravan header become read-only and follow the calendar. |
+| **Automate Caravan Transport** | off | Caravan **capacity** and **speed** are calculated from the mounts and vehicles in the *Mounts & Vehicles* tab, and those header fields become read-only. Off: you set them by hand. |
+
+---
+
+## Encounter Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Use Group Initiative Tiebreaker** | off | Adds a decimal to group initiative rolls so two groups never tie. |
+| **Group Players with Friendly Tokens on Group Initiative** | on | Player characters and friendly tokens roll initiative as one group. |
+| **Reroll Group Initiatives Every Round** | on | Group initiative is rolled again at the start of each round. |
+| **Initiative Formula** ⟳ | `2d6 + @abilities.agi.current + @initiative_bonus` | Initiative roll for characters. |
+| **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Initiative roll for NPCs. Also shown in [NPC Related Settings](#npc-related-settings). |
+
+---
+
+## Core Rules Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Enable Lucky Seven** | off | A natural **7** is highlighted so the Referee can grant a benefit or bonus, even if the roll fails. |
+| **Default Max Powers** ⟳ | 12 | How many powers a **power album** can store by default. Each album can override it. |
+| **Optional Hard Limit Rule** ⟳ | on | Caps the total bonus that can be added to a d20 roll. |
+| **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
+| **Default Hero Dice** ⟳ | d6 | Hero Dice size for every character that does not set its own (d4, d6, d8, d10, d12 or d20). |
+| **Healing House Rule** | off | When rolling Hero Dice for **healing**, roll twice and keep the highest result. |
+
+---
+
+## Skills Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Skill Rank Increment** ⟳ | 3 | Bonus per skill rank (Trained = +3, Expert = +6, …). Individual skills can use custom steps. |
+| **Use extra skill ranks** ⟳ | off | Adds a 4th and a 5th skill rank. |
+
+---
+
+## Baseline Settings
+
+Starting values for **new characters**.
+
+| Setting | Default |
+|---|---|
+| **Initial Save Value** ⟳ (target number for saving throws) | 13 |
+| **Base Defense** ⟳ (physical) | 7 |
+| **Base Mental Defense** ⟳ | 7 |
+| **Base Social Defense** ⟳ | 7 |
+| **Base Item Slots** ⟳ | 7 |
+| **Base Trait Slots** ⟳ | 7 |
+| **Base Burden Slots** ⟳ | 20 |
+
+---
+
+## NPC Related Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Base Morale Formula** ⟳ | `2d6` | Morale roll for NPCs. |
+| **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
+| **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Same setting as in [Encounter Settings](#encounter-settings). |
+
+---
+
+## Money Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Currency name** | cash | Name given to new cash items (Give/Take Cash, cash enrichers…). |
+| **Currency image** | system coin icon | Image for new cash items. |
+| **Currency Weight** ⟳ | standard | How much space cash takes: **standard** – €250 = 1 stone; **weightless** – cash takes no item slots; **single stone** – every cash item takes 1 stone. |
+
+---
+
+## Audio Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Level Up Sounds Effect** | system sound | The sound played when a character levels up (for users who turned on *Play Level Up Sound Effect* in their [Client Settings](#client-settings)). |
+
+---
+
+## System Data Settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Display Categories tab in Item sheets** ⟳ | off | **Use at your own discretion.** Shows a *Categories* tab on item sheets (Referee only) to classify items for the Compendium Browser. Meant for maintaining compendium data. |
+
+---
+
+## Settings without a menu
+
+These values exist but are **not** in any menu. Most are internal state:
+
+| Setting | What it is |
+|---|---|
+| Escalator die value / position | Current value of the escalator die and where its counter is shown. |
+| Bonus Hero Dice pool | The shared pool filled by right-clicking Hero Dice on a sheet. Resets after use. |
+| Last oracle | The last Dice Oracle you picked (remembered per user). |
+| Initial settings configured | Marks that the first-time setup below already ran. |
+
+The following **rule formulas** are also registered without a menu, so today they always use their defaults:
+
+| Formula | Default |
+|---|---|
+| Saving throw base roll | `1d20x` |
+| Group chase | `1d20x` |
+| Re-life | `1d20x` |
+| Corruption | `2d6` |
+| Defeat | `2d6` |
+| Group check: show individual rolls | on |
+
+### First-time setup
+
+The first time a Referee loads a new world with this system, a few **core Foundry settings** are adjusted once:
+
+- Combat tracker: tracked resource = **life**, **skip defeated** on, **turn marker** on (by disposition, spinning).
+- **Left-click release** on, **chat bubbles pan** off, **token auto-rotate** off.
+
+You can change them back afterwards in the Core settings; they are not applied again.

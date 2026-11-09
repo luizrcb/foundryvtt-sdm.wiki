@@ -7,6 +7,7 @@ Documentation for the **WTF** game system (`sdm`) on Foundry VTT v14.
 - **[Player Guide](Player-Guide)** – set up your character, use the sheet, roll, spend Hero Dice.
 - **[Referee (GM) Guide](GM-Guide)** – the Referee tools on the token controls: Give Hero Dice, Give/Take Cash, Give Experience, Group Check and Dice Oracles.
 - **[Caravan](Caravan)** – the caravan sheet, adding crew, placing crew on the scene, and gathering/deploying crew with the caravan token.
+- **[System Settings](System-Settings)** – every option in Game Settings → When Time Fades, menu by menu.
 - **[Text Enrichers](Text-Enrichers)** – clickable shortcuts (saves, tables, cash, XP, damage…) for journals, chat and item descriptions.
 
 ## Quick start
