@@ -10,6 +10,7 @@ Everything a player needs to use the WTF system in Foundry.
 - [6. Items, traits and burdens](#6-items-traits-and-burdens)
 - [7. Compendium Browser](#7-compendium-browser)
 - [8. Dice Oracles](#8-dice-oracles)
+- [9. Experience and leveling up](#9-experience-and-leveling-up)
 
 ---
 
@@ -138,7 +139,10 @@ Row controls:
 - **Shield** – equip / unequip.
 - **Arrows** – transfer the item to another actor (character or caravan).
 - **Arrow next to a container** – open/close the container.
-- Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources.
+- Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources. A **starting kit** shows how many items are left to unpack, e.g. `(3)`.
+- A **ghost** icon marks an [animated item](GM-Guide#animated-items) that is currently a creature on the scene.
+- A **pulsing ↑ badge** on a hallmark item means it has a [level-up upgrade](#choosing-level-up-upgrades) to choose.
+- **Right-click** an item inside a container → **Remove from Container** takes it out (same as dragging it to an empty spot).
 
 Drag items from the sidebar, the compendiums or the Compendium Browser onto the sheet. Drag within the sheet to reorder or to put items in containers.
 
@@ -148,7 +152,7 @@ Drag items from the sidebar, the compendiums or the Compendium Browser onto the 
 
 Open it from the **book** button in the sheet title bar, or with **Ctrl+Shift+B**.
 
-- Tabs by category (All Items, Weapons, Armors, Wards, Powers, Traits, Transport).
+- Tabs by category (Items, Weapons, Armors, Wards, Powers, Traits, Transport).
 - Search by name, description, features and categories.
 - Filters in the sidebar; active filters appear as chips above the results (click **×** to remove one, or **Clear filters**).
 - **Sort by** name, cost, size or source.
@@ -159,3 +163,49 @@ Open it from the **book** button in the sheet title bar, or with **Ctrl+Shift+B*
 ## 8. Dice Oracles
 
 The **dice** button in the **Token Controls** (left toolbar) opens the Dice Oracles. Players and the Referee can use it. See [GM Guide → Dice Oracles](GM-Guide#dice-oracles).
+
+---
+
+## 9. Experience and leveling up
+
+### Player XP and character XP
+
+- **Player XP** is the experience you earned and have not spent yet. The Referee gives it (for example with *Give Experience* or `[[award 300xp]]`).
+- **Character XP** is what your character has, and it sets the **level**. Hover it to see how much XP is missing for the next level.
+- Players cannot type in XP fields (Player XP, character XP, NPC XP, hallmark XP). Only the Referee can. You spend XP by **investing** it.
+
+### Investing XP
+
+Click the **↑ circle** next to **Player XP** on your character sheet. Choose:
+
+| Invest in | What happens |
+|---|---|
+| **Character** | Character XP goes up; at each new level the character gains 4 life and 1 Hero Die |
+| **A hallmark item** | The hallmark's XP goes up and its level follows it |
+| **A pet** | NPCs linked by your pet items, or NPCs you own. They level up with their NPC table |
+| **Another player** (donate) | The XP goes into **their Player XP**, for them to invest |
+
+Each target shows its level and how much XP it needs to level up. Every investment is recorded in the chat.
+
+Investing in something you do not own (a donation, or a pet owned by someone else) is applied by the Referee, so a Referee must be online.
+
+### Choosing level-up upgrades
+
+Every level your character or one of your hallmarks gains leaves an **upgrade to choose**: a pulsing **↑ badge** appears next to the level (and on the hallmark in your inventory). Choose it whenever you want; the badge counts how many are waiting. Click it:
+
+**Character** – pick one:
+
+1. **A new trait**: drag a trait from a compendium, the sidebar or another sheet into the dialog, or tick **Random trait**.
+2. **Improve a trait**: skilled → expert → master (up to builder if the Referee enabled the extended skill ranks). A plain trait counts as skilled, so it becomes an **expert** skill.
+3. **+1 to an ability score**.
+
+**Hallmark** – pick one:
+
+1. **+1 to every damage die** (weapons): `2d4` becomes `2d4+2`. Material cost: **€5 × item level**.
+2. **+1 defense** (armor, shields, wards). Material cost: **€10 × item level**.
+3. **A new trait, power or complication**, written as text (listed on the item).
+
+The material cost is taken from your character's cash. When the upgrade comes from the story, the Referee can make it free.
+
+Weapon and defense upgrades are kept in an effect called **Hallmark upgrades** on the item; the base damage field is locked while it is active, as with any field changed by an effect.
+

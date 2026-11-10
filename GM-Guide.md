@@ -16,6 +16,7 @@ Other Referee helpers:
 
 - **Actors tab → Create Random Character / Create Random NPC** buttons, at the top of the Actors directory.
 - **Caravan tools** – see [Caravan](Caravan).
+- **[Experience, levels and upgrades](#experience-levels-and-upgrades)** and **[Animated items](#animated-items)** – see below.
 - **Clickable rewards** in journals with [Text Enrichers](Text-Enrichers) (`[[give 2 hero_dice]]`, `[[award 100xp 50cash]]`…).
 
 > 💡 Players' features act on **their assigned character first, then their selected token**. Make sure each player has a character assigned (Game Settings → Users, or see [Player Guide → Set your main character](Player-Guide#1-set-your-main-character)). As Referee you usually have no assigned character, so **select the token** before using a chat button or enricher.
@@ -62,7 +63,7 @@ Distribute experience to characters.
 2. Tick the characters (all are ticked by default).
 3. Enter **XP to Give** and click **Distribute XP**.
 
-The XP is added to each character's **Player XP** field. A chat message lists the before → after values.
+The XP is added to each character's **Player XP** field. A chat message lists the before → after values. Players then spend it with **Invest XP** (see [Player Guide → Experience and leveling up](Player-Guide#9-experience-and-leveling-up)).
 
 ---
 
@@ -123,3 +124,50 @@ Ask the dice a yes/no or "how does it go?" question. Available to **everyone** f
 5. Roll. The chat card shows the dice, the **outcome**, a short **description** and, for some oracles, a **grade**. Results above or below the table are clamped to its first/last entry (the card says so).
 
 The last oracle you used is remembered for next time.
+
+---
+
+## Experience, levels and upgrades
+
+- **Only the Referee edits XP fields** (Player XP, character XP, NPC XP, hallmark XP). Players spend XP with **Invest XP** on their sheet.
+- **Levels are derived from XP**: characters and hallmarks always; NPCs gain levels when their XP reaches the next level. Hallmark and NPC levels cannot be typed in (mount and vehicle levels still can).
+- **NPCs** level up with the table they were created from (the generic table when there is none). The **Level Up** button (NPC title bar) also raises the NPC's XP to the new level. NPCs created at a level (random NPC, spawned from an item) start with that level's XP; above level 9 they get the maximum XP and only the Level Up button takes them higher. Hover an NPC's XP to see what it needs for the next level.
+- **Level-up upgrades**: every level a character or hallmark gains leaves an upgrade for the player to choose (pulsing ↑ badge). Characters already above level 0 when this was added start counting from their current level.
+- **Hallmark material costs** (€5 × level for damage, €10 × level for defense) are paid from the character's cash. To make an upgrade free because it came from the story:
+  - tick **Next upgrade without material cost** on the hallmark item (it unticks itself after use), or
+  - open the upgrade dialog yourself and tick **Waive the material cost**.
+- **Character generator**: never gives the same trait twice. The first repeat improves what the character has instead (a skill goes up one rank, a trait becomes an expert skill), once per character.
+
+---
+
+## Animated items
+
+Some items come to life. Give the item the **animated** feature (Features tab) and an **Animation** tab appears. Only the Referee edits it and animates the item.
+
+**Animation tab**
+
+| Field | Use |
+|---|---|
+| **NPC Table** | The table used for the creature's stats and level-ups (generic by default) |
+| **When animated** | **Walks away**: the item leaves the inventory (no weight, unequipped). **Energy**: it stays in the inventory and keeps counting weight |
+| **Level** | The creature's level. For a hallmark, the creature uses the higher of the hallmark level and this level (shown in parentheses) |
+| **Creature** | Life, defense, morale, bonus, damage and initiative. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
+
+**Animate** (Animation tab, or right-click the item in the inventory):
+
+1. The creature is an NPC named after the item, owned by the character's players, in the **Animated Items** actor folder. It is created the first time and reused afterwards.
+2. Place its token on the current scene (linked token, the players control it).
+
+**Deanimate** (Animation tab, right-click the item, or the **box** button on the creature token's HUD): its tokens are removed from every scene and its life and stats go back to the item. The NPC stays in the folder for the next time.
+
+**Levels**: the creature never levels up on its own (no XP, no Level Up button). When the item's level goes up (hallmark XP or the Animation tab), the creature goes up too.
+
+**Wear**: the creature's life wears the item down.
+
+| Creature life | Walks away | Energy |
+|---|---|---|
+| Half or less | notched | running low |
+| 0 | broken (unequipped) | run out |
+
+It never gets better on its own: repair or recharge the item as usual.
+

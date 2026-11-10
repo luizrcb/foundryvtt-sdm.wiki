@@ -28,7 +28,9 @@ Create an actor of type **Caravan**. Give **Owner** permission to the players wh
 | **Missions & Goals** | Notes. |
 | **Effects**, **Biography** | As on other actors. |
 
-Title bar buttons: **location pin** = [Place Crew Members](#place-crew-members-from-the-sheet) (Referee), **compress** = compact mode, **book** = Compendium Browser.
+Title bar buttons: **location pin** = [Place Crew Members](#place-crew-members-from-the-sheet) (Referee), **compress** = compact / expanded, **book** = Compendium Browser.
+
+On the default (V2) sheet the layout follows the window width: narrow windows show icon-only tabs and fewer columns. The **compress** button switches between the narrow and the wide size; resizing the window by hand works too.
 
 Related world settings:
 
@@ -45,7 +47,9 @@ Related world settings:
 - You need **Owner** permission on the caravan.
 - Caravans cannot be added as crew.
 - Dropping someone who is already in the crew does not duplicate them.
+- The crew is split into **Characters** and **NPCs** sections; the icon next to each name tells them apart.
 - Each crew card shows level, cash, life, defense and other stats. Click the **name** to open the actor's sheet; click the **trash** icon to remove them from the crew (the actor itself is not deleted).
+- **Referee:** the **location pin** at the end of each section header places only that group (only the characters, or only the NPCs).
 
 The crew list is what the two placement tools below use.
 
@@ -59,7 +63,7 @@ The crew list is what the two placement tools below use.
 
 1. Open the scene where the crew should appear.
 2. Click **Place Crew Members**. The sheet minimizes.
-3. Foundry's token placement starts with **all crew members**: move the mouse and click to place each token (as when you drag actors onto the canvas).
+3. Foundry's token placement starts with **all crew members**, characters first: move the mouse and click to place each token (as when you drag actors onto the canvas).
 4. The tokens are created from each actor's **prototype token**, and the sheet comes back.
 
 Use it to put the whole crew on any scene, anywhere you want. It does not remove anything and does not need the caravan token.
@@ -68,19 +72,18 @@ Use it to put the whole crew on any scene, anywhere you want. It does not remove
 
 **Who:** Referee, or a player who **owns the caravan**. **Where:** right-click the **caravan token** on the scene → **Token HUD** → the **people-group** button (*Gather / Deploy Crew*).
 
-One button, three behaviours, chosen automatically:
+One button, chosen automatically:
 
-**1. Gather** – when crew tokens are on this scene:
-- The crew tokens are **removed** from the scene and "stored" in the caravan, together with their token data (position, appearance, current values on unlinked tokens…).
+**Gather** – when **any** crew member is on this scene (deployed earlier, or placed from the sheet):
+- The crew tokens are **removed** from the scene and "stored" in the caravan, together with their token data.
 - **Only some?** Select those crew tokens first (Shift-click to select several), then click the button on the caravan token. Without a selection, every crew token on the scene is gathered.
 - Tokens that are **in an active combat** on this scene are skipped (a message says how many).
 
-**2. Deploy (gathered crew)** – when the caravan is holding gathered crew:
-- The stored tokens are recreated **around the caravan token**, in a spiral, on the **current scene** (it can be a different scene than the one where they were gathered).
+**Deploy** – when **no** crew member is on this scene:
+- The gathered crew is recreated **around the caravan token**, in a spiral, on the **current scene** (it can be a different scene than the one where they were gathered).
+- Crew members that were never gathered are created from their **prototype token**.
+- Characters always come before NPCs.
 - If a token from the original gather still exists, the deploy stops and asks you to remove it first.
-
-**3. Deploy (new tokens)** – when nothing is stored and no crew is on the scene:
-- Tokens are created from each crew member's **prototype token** around the caravan token. Crew members already on this scene are skipped.
 
 **Players:** the action is executed by the **active Referee**, so a Referee must be online. If none answers within 30 seconds you get *"The caravan crew request timed out. Make sure a Referee is online."*
 
@@ -93,6 +96,7 @@ One button, three behaviours, chosen automatically:
 | I want to… | Use |
 |---|---|
 | Put the whole crew on a scene at positions I choose | **Place Crew Members** (sheet) |
+| Put only the characters, or only the NPCs | The **location pin** on the Characters / NPCs section of the crew tab |
 | Pack the crew into the caravan while travelling, keeping their tokens as they were | **Gather** (token HUD) |
 | Unpack them around the caravan when you arrive | **Deploy** (token HUD, same button) |
 | Let a player who owns the caravan do it | **Gather / Deploy** (token HUD) |
