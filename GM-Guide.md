@@ -163,6 +163,8 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 **Armor and wards**: an animated armor (or ward, or an item with those features) adds its armor/ward bonus to the creature's defense, on top of the table or Animation tab defense. The bonus stays on top after level-ups and follows the item's upgrades.
 
+**Powers**: an animated power or power album gives the creature a copy of it (refreshed every time it is animated), so the creature can use its own powers.
+
 **Levels**: the creature never levels up on its own (no XP, no Level Up button). When the item's level goes up (hallmark XP or the Animation tab), the creature goes up too.
 
 **Wear**: the creature's life wears the item down.
