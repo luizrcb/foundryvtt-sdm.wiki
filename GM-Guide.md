@@ -161,6 +161,8 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 **Deanimate** (Animation tab, right-click the item, or the **box** button on the creature token's HUD): its tokens are removed from every scene and its life and stats go back to the item. The NPC stays in the folder for the next time.
 
+**Armor and wards**: an animated armor (or ward, or an item with those features) adds its armor/ward bonus to the creature's defense, on top of the table or Animation tab defense. The bonus stays on top after level-ups and follows the item's upgrades.
+
 **Levels**: the creature never levels up on its own (no XP, no Level Up button). When the item's level goes up (hallmark XP or the Animation tab), the creature goes up too.
 
 **Wear**: the creature's life wears the item down.
