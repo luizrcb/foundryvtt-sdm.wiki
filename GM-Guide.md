@@ -131,7 +131,7 @@ The last oracle you used is remembered for next time.
 
 - **Only the Referee edits XP fields** (Player XP, character XP, NPC XP, hallmark XP). Players spend XP with **Invest XP** on their sheet.
 - **Levels are derived from XP**: characters and hallmarks always; NPCs gain levels when their XP reaches the next level. Hallmark and NPC levels cannot be typed in (mount and vehicle levels still can).
-- **NPCs** level up with the table they were created from (the generic table when there is none). The **Level Up** button (NPC title bar) also raises the NPC's XP to the new level. NPCs created at a level (random NPC, spawned from an item) start with that level's XP; above level 9 they get the maximum XP and only the Level Up button takes them higher. Hover an NPC's XP to see what it needs for the next level.
+- **NPCs** level up with the table they were created from (the generic table when there is none). Click the **cog** next to an NPC's level to see or change it; **Custom** means no table: levelling up only changes the level and you update the other values. The **Level Up** button (NPC title bar) also raises the NPC's XP to the new level. NPCs created at a level (random NPC, spawned from an item) start with that level's XP; above level 9 they get the maximum XP and only the Level Up button takes them higher. Hover an NPC's XP to see what it needs for the next level.
 - **Level-up upgrades**: every level a character or hallmark gains leaves an upgrade for the player to choose (pulsing ↑ badge). Characters already above level 0 when this was added start counting from their current level.
 - **Hallmark material costs** (€5 × level for damage, €10 × level for defense) are paid from the character's cash. To make an upgrade free because it came from the story:
   - tick **Next upgrade without material cost** on the hallmark item (it unticks itself after use), or
@@ -148,9 +148,9 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 | Field | Use |
 |---|---|
-| **NPC Table** | The table used for the creature's stats and level-ups (generic by default) |
+| **NPC Table** | The table used for the creature's stats and level-ups (generic by default). **Custom**: no table, you set every value |
 | **When animated** | **Walks away**: the item leaves the inventory (no weight, unequipped). **Energy**: it stays in the inventory and keeps counting weight |
-| **Level** | The creature's level. For a hallmark, the creature uses the higher of the hallmark level and this level (shown in parentheses) |
+| **Level** | The creature's level, set by you. For a hallmark it is the hallmark's level (shown, not editable) |
 | **Creature** | Life, defense, morale, bonus, damage and initiative. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
 
 **Animate** (Animation tab, or right-click the item in the inventory):
@@ -169,5 +169,5 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | Half or less | notched | running low |
 | 0 | broken (unequipped) | run out |
 
-It never gets better on its own: repair or recharge the item as usual.
+At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory); the next time it comes to life it has full life. The item never gets better on its own.
 
