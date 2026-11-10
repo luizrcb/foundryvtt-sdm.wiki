@@ -153,7 +153,7 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | **When animated** | **Walks away**: the item leaves the inventory (greyed out, no weight, unequipped). **Energy**: it stays in the inventory and keeps counting weight |
 | **Level** | The creature's level, set by you. For a hallmark it is the hallmark's level (shown, not editable) |
 | **Creature damage** (weapons only) | **Weapon**: the creature uses the weapon's damage, and a versatile weapon gives it a readied *Versatile damage* weapon. **Creature**: the damage below. **Automatic**: the weapon, except with the custom table |
-| **Charges to animate** (items with charges) | Charges spent every time it is animated, e.g. a whip that spends one of its three souls. 0 = free. Without enough charges the item cannot be animated |
+| **Charges to animate** (items with charges) | Charges spent every time it is animated, e.g. a whip that spends one of its three souls. 0 = free. Without enough charges the item cannot be animated. The charge is the price: the creature does not wear the item, and every charge spent brings it back with full life |
 | **Creature** | Life, defense, morale, bonus, damage, initiative, capacity, size and speed. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
 
 **Turn back into the item when the combat ends**: tick it in the Animation tab and the creature is deanimated when the combat it fights in ends.
