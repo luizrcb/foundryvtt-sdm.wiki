@@ -35,7 +35,7 @@ On the default (V2) sheet the layout follows the window width: narrow windows sh
 Related world settings:
 
 - **Count Crew Weight** – the crew's weight is shown as *Passengers* and uses caravan inventory slots.
-- **Automate Caravan Transport** – speed and capacity come from the Mounts & Vehicles tab and become read-only in the header. On by default in new worlds.
+- **Automate Caravan Transport** – speed and capacity come from the Mounts & Vehicles tab and become read-only in the header. On by default.
 
 ---
 
