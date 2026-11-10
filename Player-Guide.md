@@ -209,7 +209,9 @@ The material cost is taken from your character's cash. When the upgrade comes fr
 
 ### Progress history
 
-The **clock** button next to the **Level** lists every XP investment and every upgrade chosen by your character and its hallmarks. If something was chosen by mistake, ask the Referee: they can undo the latest entry, and the XP, money or upgrade comes back.
+The **clock** button next to the **Level** lists every XP investment and every upgrade chosen by your character, its hallmarks and pets, grouped by what changed (a hallmark's sheet has its own clock button). If something was chosen by mistake, ask the Referee: they undo each group on its own, latest entry first, and the XP, money or upgrade comes back.
+
+Player XP someone **donated** to you shows under **Donations received**. Click **Give back** to return it to them, as long as you still have that XP in your pool.
 
 Weapon and defense upgrades are kept in an effect called **Hallmark upgrades** on the item; the base damage field is locked while it is active, as with any field changed by an effect.
 
