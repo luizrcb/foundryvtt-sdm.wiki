@@ -136,7 +136,7 @@ The last oracle you used is remembered for next time.
 - **Hallmark material costs** (€5 × level for damage, €10 × level for defense) are paid from the character's cash. To make an upgrade free because it came from the story:
   - tick **Next upgrade without material cost** on the hallmark item (it unticks itself after use), or
   - open the upgrade dialog yourself and tick **Waive the material cost**.
-- **Undo**: open a character's **progress history** (clock button next to Player XP) and click **Undo latest**. It undoes the most recent investment or upgrade: the Player XP, money (hallmark material cost) or pending upgrade comes back, and a removed level takes away the upgrades it gave that were not chosen yet. A pet keeps the levels and stats it gained; only its XP goes back.
+- **Undo**: open a character's **progress history** (clock button next to the level) and click **Undo latest**. It undoes the most recent investment or upgrade: the Player XP, money (hallmark material cost) or pending upgrade comes back, and a removed level takes away the upgrades it gave that were not chosen yet. A pet keeps the levels and stats it gained; only its XP goes back.
 - **Character generator**: never gives the same trait twice. The first repeat improves what the character has instead (a skill goes up one rank, a trait becomes an expert skill), once per character.
 
 ---
