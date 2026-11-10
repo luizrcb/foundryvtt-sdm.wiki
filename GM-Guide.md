@@ -151,6 +151,7 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | **NPC Table** | The table used for the creature's stats and level-ups (generic by default). **Custom**: no table, you set every value |
 | **When animated** | **Walks away**: the item leaves the inventory (no weight, unequipped). **Energy**: it stays in the inventory and keeps counting weight |
 | **Level** | The creature's level, set by you. For a hallmark it is the hallmark's level (shown, not editable) |
+| **Creature damage** (weapons only) | **Weapon**: the creature uses the weapon's damage, and a versatile weapon gives it a readied *Versatile damage* weapon. **Creature**: the damage below. **Automatic**: the weapon, except with the custom table |
 | **Creature** | Life, defense, morale, bonus, damage and initiative. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
 
 **Animate** (Animation tab, or right-click the item in the inventory):
