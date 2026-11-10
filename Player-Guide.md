@@ -140,7 +140,7 @@ Row controls:
 - **Arrows** – transfer the item to another actor (character or caravan).
 - **Arrow next to a container** – open/close the container.
 - Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources. A **starting kit** shows how many items are left to unpack, e.g. `(3)`.
-- A **ghost** icon marks an [animated item](GM-Guide#animated-items) that is currently a creature on the scene.
+- A **ghost** icon marks an [animated item](GM-Guide#animated-items) that is currently a creature on the scene. If it walked away, its row is **greyed out** and it does not count weight until it comes back. You can **Ask to animate** your animated items from the right-click menu.
 - A **pulsing ↑ badge** on a hallmark item means it has a [level-up upgrade](#choosing-level-up-upgrades) to choose.
 - **Right-click** an item inside a container → **Remove from Container** takes it out (same as dragging it to an empty spot).
 
