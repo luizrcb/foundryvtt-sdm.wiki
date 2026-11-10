@@ -204,8 +204,13 @@ Every level your character or one of your hallmarks gains leaves an **upgrade to
 1. **+1 to every damage die** (weapons): `2d4` becomes `2d4+2`. Material cost: **€5 × item level**.
 2. **+1 defense** (armor, shields, wards). Material cost: **€10 × item level**.
 3. **A new trait, power or complication**, written as text (listed on the item).
+4. **Install a mod**: drag a mod from the **Mods & Effects** compendium (or from another item). It uses one of the item's mod slots (level + 1); if the item cannot take it, nothing is spent.
 
 The material cost is taken from your character's cash. When the upgrade comes from the story, the Referee can make it free.
+
+### Progress history
+
+The **clock** button next to **Player XP** lists every XP investment and every upgrade chosen by your character and its hallmarks. If something was chosen by mistake, ask the Referee: they can undo the latest entry, and the XP, money or upgrade comes back.
 
 Weapon and defense upgrades are kept in an effect called **Hallmark upgrades** on the item; the base damage field is locked while it is active, as with any field changed by an effect.
 

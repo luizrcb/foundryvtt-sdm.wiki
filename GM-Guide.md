@@ -136,6 +136,7 @@ The last oracle you used is remembered for next time.
 - **Hallmark material costs** (€5 × level for damage, €10 × level for defense) are paid from the character's cash. To make an upgrade free because it came from the story:
   - tick **Next upgrade without material cost** on the hallmark item (it unticks itself after use), or
   - open the upgrade dialog yourself and tick **Waive the material cost**.
+- **Undo**: open a character's **progress history** (clock button next to Player XP) and click **Undo latest**. It undoes the most recent investment or upgrade: the Player XP, money (hallmark material cost) or pending upgrade comes back, and a removed level takes away the upgrades it gave that were not chosen yet. A pet keeps the levels and stats it gained; only its XP goes back.
 - **Character generator**: never gives the same trait twice. The first repeat improves what the character has instead (a skill goes up one rank, a trait becomes an expert skill), once per character.
 
 ---
@@ -154,12 +155,22 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | **Creature damage** (weapons only) | **Weapon**: the creature uses the weapon's damage, and a versatile weapon gives it a readied *Versatile damage* weapon. **Creature**: the damage below. **Automatic**: the weapon, except with the custom table |
 | **Creature** | Life, defense, morale, bonus, damage and initiative. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
 
+**Turn back into the item when the combat ends**: tick it in the Animation tab and the creature is deanimated when the combat it fights in ends.
+
+**Players** can click **Ask to animate** (Animation tab or right-click the item). You get a prompt to approve; approving animates the item and you place the token.
+
 **Animate** (Animation tab, or right-click the item in the inventory):
 
 1. The creature is an NPC named after the item, owned by the character's players, in the **Animated Items** actor folder. It is created the first time and reused afterwards.
 2. Place its token on the current scene (linked token, the players control it).
 
 **Deanimate** (Animation tab, right-click the item, or the **box** button on the creature token's HUD): its tokens are removed from every scene and its life and stats go back to the item. The NPC stays in the folder for the next time.
+
+**What the creature gets from the item**:
+- a **notched** or **running low** item comes to life with at most half its life;
+- each item **feature** becomes a trait of the creature (with its rules text);
+- a **glowing** item sheds light like a torch;
+- the **effects the item gives its bearer** also work on the creature (mods and hallmark upgrades stay on the item).
 
 **Armor and wards**: an animated armor (or ward, or an item with those features) adds its armor/ward bonus to the creature's defense, on top of the table or Animation tab defense. The bonus stays on top after level-ups and follows the item's upgrades.
 
