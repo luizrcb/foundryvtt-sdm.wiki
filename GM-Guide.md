@@ -153,11 +153,14 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | **When animated** | **Walks away**: the item leaves the inventory (greyed out, no weight, unequipped). **Energy**: it stays in the inventory and keeps counting weight |
 | **Level** | The creature's level, set by you. For a hallmark it is the hallmark's level (shown, not editable) |
 | **Creature damage** (weapons only) | **Weapon**: the creature uses the weapon's damage, and a versatile weapon gives it a readied *Versatile damage* weapon. **Creature**: the damage below. **Automatic**: the weapon, except with the custom table |
-| **Creature** | Life, defense, morale, bonus, damage and initiative. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
+| **Charges to animate** (items with charges) | Charges spent every time it is animated, e.g. a whip that spends one of its three souls. 0 = free. Without enough charges the item cannot be animated |
+| **Creature** | Life, defense, morale, bonus, damage, initiative, capacity, size and speed. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
 
 **Turn back into the item when the combat ends**: tick it in the Animation tab and the creature is deanimated when the combat it fights in ends.
 
 **Players** can click **Ask to animate** (Animation tab or right-click the item). You get a prompt to approve; approving animates the item and you place the token.
+
+**Use an existing NPC**: drop an NPC from the sidebar or a compendium on the Animation tab. It becomes the item's creature (compendium NPCs are imported into the *Animated Items* folder), and its table and stats fill the tab. NPCs not made from a generator table use the **Custom** table.
 
 **Animate** (Animation tab, or right-click the item in the inventory):
 
