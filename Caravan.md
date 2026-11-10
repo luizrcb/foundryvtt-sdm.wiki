@@ -21,7 +21,7 @@ Create an actor of type **Caravan**. Give **Owner** permission to the players wh
 
 | Tab | What it holds |
 |---|---|
-| **Cargo** | The caravan items, split into **sacks** (drag items between them) plus **Passengers** (the crew weight, when counted). **Consume Supplies** spends supply items. |
+| **Cargo** | The caravan items, split into **sacks** (drag items between them) plus **Passengers** (the crew weight, when counted). **Consume Supplies** spends supply items. Next to it, **Free** shows the space left as whole sacks + stones. |
 | **Agents & Helpers** | The crew (characters and NPCs). |
 | **Mounts & Vehicles** | Mounts and vehicles; with *Automate Caravan Transport* on, they set the caravan speed and capacity. |
 | **Routes** | Trade routes (locations, goods, ETA, investment, risk). |
@@ -35,7 +35,7 @@ On the default (V2) sheet the layout follows the window width: narrow windows sh
 Related world settings:
 
 - **Count Crew Weight** – the crew's weight is shown as *Passengers* and uses caravan inventory slots.
-- **Automate Caravan Transport** – speed and capacity come from the Mounts & Vehicles tab and become read-only in the header.
+- **Automate Caravan Transport** – speed and capacity come from the Mounts & Vehicles tab and become read-only in the header. On by default in new worlds.
 
 ---
 
