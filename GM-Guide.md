@@ -169,5 +169,5 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | Half or less | notched | running low |
 | 0 | broken (unequipped) | run out |
 
-At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory); the next time it comes to life it has full life. The item never gets better on its own.
+At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory). Repairing or recharging the item heals its creature back to full life. The item never gets better on its own.
 
