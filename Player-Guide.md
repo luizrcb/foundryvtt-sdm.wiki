@@ -201,11 +201,11 @@ Every level your character or one of your hallmarks gains leaves an **upgrade to
 
 **Hallmark** – pick one:
 
-1. **+1 to every damage die** (weapons): `2d4` becomes `2d4+2`. Material cost: **€5 × item level**, or the item's cost if higher.
-2. **+1 defense** (armor, shields, wards). Material cost: **€10 × item level**, or the item's cost if higher.
-3. **A mod as the upgrade**: drag a mod from the **Mods & Effects** compendium (or from another item). The item gains it as its level upgrade, so it **does not use a mod slot** (it is listed with the hallmark's upgrades). Material cost: **mod cost × number of mods on the item**, or the item's cost if higher. If the item cannot take that kind of mod, or there is not enough cash, nothing is spent.
+1. **+1 to every damage die** (weapons): `2d4` becomes `2d4+2`. Material cost: **€5 × item level**.
+2. **+1 defense** (armor, shields, wards). Material cost: **€10 × item level**.
+3. **A mod as the upgrade**: drag a mod from the **Mods & Effects** compendium (or from another item). The item gains it as its level upgrade, so it **does not use a mod slot** (it is listed with the hallmark's upgrades). Material cost: **mod cost × number of mods on the item**, or the item's cost if higher. If the item cannot take that kind of mod, or the cost is charged and there is not enough cash, nothing is spent.
 
-The material cost is taken from your character's cash. When the upgrade comes from the story, the Referee can make it free.
+XP pays for the upgrade. The material cost is only taken from your character's cash when **Charge material cost** is ticked (unticked by default; the Referee decides). The chat and your progress history say whether it was paid.
 
 ### Progress history
 
