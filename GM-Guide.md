@@ -197,13 +197,25 @@ A change value in an active effect (on an item or on the actor) can use values f
 
 | Reference | Value |
 |---|---|
-| `@actor.<path>` | The actor, e.g. `@actor.level` |
-| `@item.<path>` | The item the effect is on, e.g. `@item.skill.rank` |
-| `@items.<identifier>.<path>` | The actor's items with that identifier: the **highest** value among them, or **0** if the actor has none. E.g. `@items.dodge.skill.rank` |
-| `@items.<id>.<path>` | One exact item of the actor, by its ID, e.g. `@items.R5RqwX63u33zzC8S.skill.rank` |
+| `@actor.<path>` | The actor the effect applies to (the item's owner for item effects), e.g. `@actor.level` |
+| `@item.<path>` | The item the effect is on, always that item itself, e.g. `@item.armor.value` |
+| `@items.<identifier>.<path>` | The actor's items with that identifier, of any type, e.g. `@items.dodge.skill.rank` |
+| `@items.<type>:<identifier>.<path>` | The same, only items of that type: `gear`, `trait`, `burden`, `mount` or `vehicle`, e.g. `@items.trait:weapon.skill.rank` |
+| `@items.<id>.<path>` | One exact item of the actor by its ID, e.g. `@items.R5RqwX63u33zzC8S.armor.value` (`@items.gear:R5RqwX63u33zzC8S…` also works and checks the type) |
 
-- Paths work with or without `system.`: `@item.skill.rank` and `@item.system.skill.rank` are the same.
-- An item's **identifier** is its name in lowercase, without accents, number prefixes or spaces ("Esquiva Ágil" → `esquiva-agil`). Items imported from a translated compendium use their original English name ("Besta" → `crossbow`), so effects work in every language. It follows the item's name when renamed.
-- The item's **Effects** tab shows its reference with a copy button.
-- For an item's ID, use Foundry's copy UUID button and keep the last part (`Actor.…Item.R5RqwX63u33zzC8S` → `R5RqwX63u33zzC8S`).
-- A reference that can't be resolved is reported in the browser console with the effect and the reference.
+**Paths.** `system.` is optional: `@item.skill.rank` and `@item.system.skill.rank` are the same. The path is looked up on the document first, so for a field that also exists on the document write `system.` explicitly: `@item.type` is the item type (`gear`, `trait`…), `@item.system.type` is the subtype (`weapon`, `power`…). The same goes for `name`, `img` and `flags`.
+
+**Identifier.** The item's name in lowercase, without accents, number prefixes or spaces ("1 - Esquiva Ágil" → `esquiva-agil`). Items imported from a translated compendium use their original English name ("Besta" → `crossbow`), so effects work in every language. Otherwise it follows the item's name when renamed. The item's **Effects** tab shows its reference (with its type) and a copy button. For an item's ID, use Foundry's copy UUID button and keep the last part (`Actor.…Item.R5RqwX63u33zzC8S` → `R5RqwX63u33zzC8S`).
+
+**How `@items` picks the value.**
+- All the actor's items count: readied or not, inside containers, broken or run out.
+- Items without the requested field are ignored.
+- When several items match, the **highest** number is used (or the first text). When none matches, the value is **0**.
+- Items are prepared before the actor, so a value already includes the item's own mods and upgrades.
+
+**Where it works.**
+- A sidebar or compendium item has no actor: only `@item` resolves there; `@actor` and `@items` resolve once the item is on an actor.
+- On a caravan, `@actor` is the caravan and `@items` its cargo (not the crew's items).
+- Actor values derived during preparation (computed defense, max life…) are not ready yet when effects apply; stored values (level, abilities) are.
+
+**Errors.** A reference that can't be resolved is left as it is (Foundry does not apply that change) and the browser console shows the effect, the reference and a hint.
