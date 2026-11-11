@@ -175,7 +175,7 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 **Armor and wards**: an animated armor (or ward, or an item with those features) adds its armor/ward bonus to the creature's defense, on top of the table or Animation tab defense. The bonus stays on top after level-ups and follows the item's upgrades.
 
-**Powers**: an animated power or power album gives the creature a copy of it (refreshed every time it is animated), so the creature can use its own powers.
+**Powers**: an animated power, power album or gear with the *album* feature gives the creature a copy of it (refreshed every time it is animated), so the creature can use its own powers.
 
 **Levels**: the creature never levels up on its own (no XP, no Level Up button). When the item's level goes up (hallmark XP or the Animation tab), the creature goes up too.
 
@@ -217,3 +217,12 @@ A change value in an active effect (on an item or on the actor) can use values f
 - Actor values derived during preparation (computed defense, max life…) are not ready yet when effects apply; stored values (level, abilities) are.
 
 **Errors.** A reference that can't be resolved is left as it is (Foundry does not apply that change) and the browser console shows the effect, the reference and a hint.
+
+## Powers on regular items
+
+Any gear can hold a list of powers with the **album** feature, not only power albums:
+
+- Adding the *album* feature gives the item an **Album** tab with **3** power slots (editable there). Drag powers onto the item sheet to add them.
+- The **Projector** mod adds the *album* feature and **+1** power slot (repeatable). Removing the mod removes them.
+- In the inventory, the image keeps the item's own roll (a weapon's damage, a power album's powers). The extra rolls of its features show as icons next to the name: a **sword** for the damage of a non-weapon with the *weapon* feature, a **book** for the powers of gear with the *album* feature.
+- The item's tooltip lists its powers, and an animated item takes them along.

@@ -134,7 +134,8 @@ The inventory has three columns:
 
 Row controls:
 
-- **Image** – for weapons and powers, hover → d20 → roll.
+- **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
+- **Sword / book icons** – extra rolls an item's features add: a **sword** rolls the damage of a non-weapon with the *weapon* feature (e.g. a power album that is also a weapon), a **book** opens the powers of gear with the *album* feature (e.g. a sword with the Projector mod).
 - **Name** – opens the item. **Right-click** the row for more options.
 - **Shield** – equip / unequip.
 - **Arrows** – transfer the item to another actor (character or caravan).
