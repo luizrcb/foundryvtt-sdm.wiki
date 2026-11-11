@@ -190,3 +190,20 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory). Repairing or recharging the item heals its creature back to full life. The item never gets better on its own.
 
+
+## References in active effects
+
+A change value in an active effect (on an item or on the actor) can use values from the actor and its items, alone or inside an expression such as `2 * @item.skill.rank`.
+
+| Reference | Value |
+|---|---|
+| `@actor.<path>` | The actor, e.g. `@actor.level` |
+| `@item.<path>` | The item the effect is on, e.g. `@item.skill.rank` |
+| `@items.<identifier>.<path>` | The actor's items with that identifier: the **highest** value among them, or **0** if the actor has none. E.g. `@items.dodge.skill.rank` |
+| `@items.<id>.<path>` | One exact item of the actor, by its ID, e.g. `@items.R5RqwX63u33zzC8S.skill.rank` |
+
+- Paths work with or without `system.`: `@item.skill.rank` and `@item.system.skill.rank` are the same.
+- An item's **identifier** is its name in lowercase, without accents, number prefixes or spaces ("Esquiva Ágil" → `esquiva-agil`). Items imported from a translated compendium use their original English name ("Besta" → `crossbow`), so effects work in every language. It follows the item's name when renamed.
+- The item's **Effects** tab shows its reference with a copy button.
+- For an item's ID, use Foundry's copy UUID button and keep the last part (`Actor.…Item.R5RqwX63u33zzC8S` → `R5RqwX63u33zzC8S`).
+- A reference that can't be resolved is reported in the browser console with the effect and the reference.
