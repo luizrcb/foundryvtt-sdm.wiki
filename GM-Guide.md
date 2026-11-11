@@ -226,3 +226,4 @@ Any gear can hold a list of powers with the **album** feature, not only power al
 - The **Projector** mod adds the *album* feature and **+1** power slot (repeatable). Removing the mod removes them.
 - In the inventory, the image keeps the item's own roll (a weapon's damage, a power album's powers). The extra rolls of its features show as icons next to the name: a **sword** for the damage of a non-weapon with the *weapon* feature, a **book** for the powers of gear with the *album* feature.
 - The item's tooltip lists its powers, and an animated item takes them along.
+- In the **Album** tab: click a power in the list to see it, **d20** (on hover) to use it, **drag** to reorder or to take it out of the album (onto the sidebar, an actor or another album), **↑/↓ or W/S** to move between powers. The header has the level (− / +, from 0), duplicate, extract (Referee) and delete.
