@@ -195,7 +195,7 @@ Every level your character or one of your hallmarks gains leaves an **upgrade to
 
 **Character** – pick one:
 
-1. **A new trait, power or pet**: drag a trait (powers and pets are traits too) from a compendium, the sidebar or another sheet into the dialog, tick **Random trait**, or type the name of a **brand new one** and pick its type (Trait, Power or Pet). It is created empty; open it afterwards to write its description, or link the pet's NPC.
+1. **A new trait, power or pet**: drag a trait (powers and pets too; a power or pet item is gained as a trait) from a compendium, the sidebar or another sheet into the dialog, tick **Random trait**, or type the name of a **brand new one** and pick its type (Trait, Power or Pet). It is created empty; open it afterwards to write its description, or link the pet's NPC.
 2. **Improve a trait**: skilled → expert → master (up to builder if the Referee enabled the extended skill ranks). A plain trait counts as skilled, so it becomes an **expert** skill.
 3. **+1 to an ability score**.
 
