@@ -204,6 +204,10 @@ Every level your character or one of your hallmarks gains leaves an **upgrade to
 1. **+1 to every damage die** (weapons): `2d4` becomes `2d4+2`. Material cost: **€5 × item level**.
 2. **+1 defense** (armor, shields, wards). Material cost: **€10 × item level**.
 3. **A mod as the upgrade**: drag a mod from the **Mods & Effects** compendium (or from another item). The item gains it as its level upgrade, so it **does not use a mod slot** (it is listed with the hallmark's upgrades). Material cost: **mod cost × number of mods on the item**, or the item's cost if higher. If the item cannot take that kind of mod, or the cost is charged and there is not enough cash, nothing is spent.
+4. **A new item feature**: pick one of the features the item does not have yet (e.g. glowing).
+5. **A new trait**: give it a name and a description, e.g. *Lich-bane: double damage against liches*. It is added to the item as an effect, so the Referee can give it real changes later.
+
+The hallmark's sheet lists everything it gained (click a trait to read its description); hovering the hallmark star in the inventory shows the same list. Undoing an upgrade in the progress history removes only what that upgrade added.
 
 XP pays for the upgrade. The material cost is only taken from your character's cash when **Charge material cost** is ticked (unticked by default; the Referee decides). The chat and your progress history say whether it was paid.
 
