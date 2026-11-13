@@ -186,7 +186,7 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | Half or less | notched | running low |
 | 0 | broken (unequipped) | run out |
 
-At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory). Repairing or recharging the item heals its creature back to full life. The item never gets better on its own.
+Deleting the item also removes its creature (tokens and actor), unless another item still uses it. At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory). Repairing or recharging the item heals its creature back to full life. The item never gets better on its own.
 
 
 ## References in active effects
@@ -227,3 +227,56 @@ Any gear can hold a list of powers with the **album** feature, not only power al
 - In the inventory, the image keeps the item's own roll (a weapon's damage, a power album's powers). The extra rolls of its features show as icons next to the name: a **sword** for the damage of a non-weapon with the *weapon* feature, a **book** for the powers of gear with the *album* feature.
 - The item's tooltip lists its powers, and an animated item takes them along.
 - In the **Album** tab: click a power in the list to see it, **d20** (on hover) to use it, **drag** to reorder or to take it out of the album (onto the sidebar, an actor or another album), **↑/↓ or W/S** to move between powers. The header has the level (from 0), duplicate, extract (Referee) and delete.
+
+## Rest and recovery
+
+**Rest (one week)**: the bed icon next to the life label (characters and NPCs) opens the weekly rest. Each week removes one affliction or insult — pick one:
+
+- **Regain all missing life**;
+- **Fully restore one missing ability score** (only abilities below full are listed; characters);
+- **Remove one burden** — "terms and conditions apply": when a player picks it, the Referee is asked to confirm before the burden is deleted.
+
+Options with nothing to recover are greyed out, and a chat line records what was recovered. Macros and modules can rest an actor with `game.sdm.api.rest(actorOrUuid)` (opens the dialog) or `game.sdm.api.rest(actor, { choice: 'life' })`, `{ choice: 'ability', ability: 'str' }`, `{ choice: 'burden', burdenId }`.
+
+**Faster recovery**: the consumables compendium has the book's restoratives — *Healing Unguent* (1d6 life), *Restorative Tonic* (1 ability point; removing a burden instead is up to you), *Medical Pack* (2d6 life or 1d3 ability points) and *Full Heal Treatment* (all life and ability points — a clinic service, weightless, bought and used in town). The portable *Full-Heal Kit* restores all missing life; the limb or organ it rebuilds is a burden you remove by hand. The rarer options (repair parasites, oldtech replacements, divine blessings, relife, augments, builder mods) are narrative. The existing *Full-Heal Kit* is the limb-regeneration item: it rebuilds a lost limb (more organs with upgrades), so removing that burden is up to you; it doesn't restore life or ability points. In a consumable's restore fields, `full` means all missing life or every ability back to full.
+
+## Power cost
+
+Casting a power costs **power cost × level** (the character's *Power Cost*, 2 by default), doubled when overcharged, minus the character's power cost bonus (at least 1; level 0 powers are free). With **Automate power cost** on (Core Rules settings, on by default), characters pay it when they cast:
+
+- The cast dialog shows the cost, with **Pay the cost** (ticked; untick to track it by hand) and a small field per ability for the **ability points** to spend — any abilities, in any mix (1 point = 1 life). Life pays the rest, temporary life first. If life can't cover the rest, or an ability doesn't have those points, the cast is cancelled with a warning and nothing is spent.
+- Casting with Shift (no dialog) pays it all with life; if life isn't enough, use the dialog to add ability points.
+- Life can drop to **0**: the defeat roll opens right after the cast.
+- A chat line says what was paid. NPCs don't pay.
+
+## Resources: usage rolls and charges
+
+The rulebook's resources rules are tracked on the item (the battery icons on its inventory row):
+
+- **Usage roll** (items with replenish): rolled when the item is used — weapon attacks, **Use**, lighting — or from the item's right-click *Usage roll* when you ask for one. A **natural 13** is always *running low* (one use left), even with replenish 13 or higher; a roll **at or under** the replenish score is *run out*. The use itself happens first. A weapon whose replenish isn't spent by attacking (e.g. it only fuels a glow) can untick *Usage roll on attacks* next to its replenish score.
+- **Running low = one use left**: using an item that is already running low is its last use — it is marked *run out* with no roll (a chat line says so).
+- **Charges** (items without replenish): the last charge of several is *running low*; a consumable at 0 charges is *run out* (on other items charges may count something else, so 0 is left alone). Adding charges back (right-click) clears it, except that 1 charge left of several stays running low. **Recharge** fills the charges and clears running low / run out.
+- A broken or run-out item can't roll, be used or be lit until it is repaired or recharged.
+
+## Light from items
+
+Readied gear with the **light** category or the **glowing** feature lights its bearer's token. Light it from the flame button on the Token HUD (a small list appears when several items can light) or from the item's right-click menu; put it out the same way, or click the flame on its inventory row. The light is an effect on the actor (shown in the Effects tab): the token's own light settings come back when it goes out, and the light follows the character to other scenes. Only one light at a time — lighting another item puts the first out.
+
+- **Look**: the item's *Light* field picks a preset — *Auto* (torch for the light category, glow for glowing gear), torch, lantern, candle, glow, or *custom* (bright and dim radii in grid squares, color, animation). Changing it while lit updates the light. The presets themselves (radii, color, color intensity, animation, speed, animation intensity) are set in **Configure Settings → Baseline Settings**, under *Light presets*; lights already lit keep their look until relit.
+- **Cost**: lighting rolls the usage roll for items with replenish (a natural 13 = running low, at or under the score = run out; an item already running low has one use left, so lighting it runs it out with no roll) or spends one charge (running low on the last, run out at 0). Items with neither — lamps, glowing gear — light for free. The light stays on for that lighting.
+- **Powers**: a power (or an album power) with a *Light* preset other than *None* lights the caster's token when cast, until it is put out from the Token HUD flame or the Effects tab. It costs nothing beyond the cast and replaces any other light.
+- **Out**: a broken, run-out or uncharged item can't be lit; breaking it, marking it run out, unreadying or deleting it puts its light out.
+
+## Counters, consumables, boosts and triggers
+
+**Counters** (item Effects tab): anything an item keeps count of. Each has a name, a value, an optional maximum, the value it resets to and *Reset after combat*. On the inventory row, click a counter for +1 and right-click for −1; right-click the item → **Reset counters**. Effects read them as `@item.counters.<key>.value` (the key is shown next to the counter), e.g. Death Hunger: `@item.skill.rank * @item.counters.kills.value`. **Also reset** each round or each turn resets it during combat — at the start of every round, or at the start of its owner's turn — for once-per-round / once-per-turn abilities (Burner, Swift, Devastator, Slayer, Fighting Woman or Man). Once-per-session/day/scene traits carry a *Used* counter (max 1) that you reset by hand (right-click → Reset counters).
+
+Characters, NPCs and caravans have **counters** of their own, managed at the top of the actor's Effects tab. They show as chips under the actor's name (click +1, right-click −1) and effects read them as `@actor.counters.<key>.value`.
+
+**Use** (consumables; not the caravan's Consume Supply): tick the **consumable** feature in the item's **Features** tab and set what it restores (the formula fields appear in the item header, like other feature values) (life and/or ability points, as formulas such as `2d6` or `2d8 + @level`). **Use** (hand icon on the row, or right-click) applies it to the targeted tokens, else the selected ones, else the user's character; when the item has more than one option — restore life, restore an ability (and which), apply its effects — the user ticks which ones this use does (only the first starts ticked; e.g. Black Light Lotus: smoke it to heal, apply it for the charisma, or both). Its effects are copied onto the targets as temporary effects (remove them when they end) and do not apply while it is only carried. Using it spends the usage roll for replenish items (see *Resources* above; charges are left alone), a charge for items with charges (at 0 it has run out), otherwise one of its quantity. Targets the user does not own are changed by the Referee's client.
+
+**Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier and/or extra damage. The damage roll dialog offers it; *Every roll* makes it mandatory.
+
+**Roll triggers** (gear, Effects tab): what happens on a roll result. Attack triggers check the natural d20 (attacks are not tied to a weapon, so the attacker's readied gear is checked); damage triggers check that item's damage roll (total, a die showing a number, maximum, minimum or matching dice). The chat card lists the ones that fire.
+
+**Single-use and caught powers**: a power (in an album or as an item) can be marked **Single use**; after it is used, its user is asked to remove it (from the album, or the power item is deleted). The chat card of a cast power has a **Catch** handle: drag it onto an item with an album (e.g. the Dead God Tooth) to store the power; caught powers arrive single use.

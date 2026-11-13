@@ -58,7 +58,7 @@ See also the [Caravan](Caravan) page.
 |---|---|---|
 | **Count Crew Weight** ⟳ | on | The crew's weight is shown as **Passengers** in the Cargo tab and uses caravan inventory slots. |
 | **Enable integration with the calendar modules** | off | Links the caravan date, week and month to **Calendaria** or **Seasons & Stars**. The date, weeks and month fields in the caravan header become read-only and follow the calendar. |
-| **Automate Caravan Transport** | off | Caravan **capacity** and **speed** are calculated from the mounts and vehicles in the *Mounts & Vehicles* tab, and those header fields become read-only. Off: you set them by hand. |
+| **Automate Caravan Transport** | on | Caravan **capacity** and **speed** are calculated from the mounts and vehicles in the *Mounts & Vehicles* tab, and those header fields become read-only. Off: you set them by hand. |
 
 ---
 
@@ -84,6 +84,7 @@ See also the [Caravan](Caravan) page.
 | **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
 | **Default Hero Dice** ⟳ | d6 | Hero Dice size for every character that does not set its own (d4, d6, d8, d10, d12 or d20). |
 | **Healing House Rule** | off | When rolling Hero Dice for **healing**, roll twice and keep the highest result. |
+| **Automate power cost** | on | Characters pay a power's cost when casting it: life, or ability points by choice (1 point = 1 life). Life at 0 opens the defeat roll. See [Power cost](GM-Guide#power-cost). |
 
 ---
 
@@ -109,6 +110,17 @@ Starting values for **new characters**.
 | **Base Item Slots** ⟳ | 7 |
 | **Base Trait Slots** ⟳ | 7 |
 | **Base Burden Slots** ⟳ | 20 |
+
+### Light presets
+
+The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle* and *glow* presets light a token (for [light items and light powers](GM-Guide#light-from-items)). For each: bright and dim radius (grid squares), color, color intensity, animation, speed and animation intensity. *Custom* lights keep their own settings. Lights already lit keep their look until they are put out and lit again. **Reset** restores the defaults.
+
+| Preset | Bright / dim | Color | Animation |
+|---|---|---|---|
+| Torch | 4 / 8 | #ff9329 | torch (speed 5, intensity 5) |
+| Lantern | 6 / 12 | #ffc46b | torch (speed 2, intensity 2) |
+| Candle | 1 / 2 | #ffb15c | torch (speed 4, intensity 3) |
+| Glow | 4 / 8 | #bfe3ff | pulse (speed 2, intensity 2) |
 
 ---
 

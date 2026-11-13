@@ -84,7 +84,7 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 
 ### Life, defense and money
 
-- **Life** current / maximum. Borrowed and temporary life appear when enabled.
+- **Life** current / maximum. Borrowed and temporary life appear when enabled. The **bed** icon next to the label is a week of rest: regain all life, fully restore one ability, or remove one burden (the Referee confirms).
 - **Defense**: physical, mental and social, plus the **save target**.
 - **Revenue, expense, wealth and debt**. Wealth is calculated; hover it to see cash, inventory value and total.
 
@@ -135,12 +135,17 @@ The inventory has three columns:
 Row controls:
 
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
+- **Hand icon** – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end).
+- **Flame** – the item is lighting your token; click to put it out. Light a readied light or glowing item from the flame button on your token's HUD or the item's right-click menu.
+- **Counters** (e.g. *Kills 2*) – click for +1, right-click for −1; right-click the item to reset them.
+
+Your character can also have counters of its own (Effects tab → add counter); they appear as chips under your name in the header: click for +1, right-click for −1.
 - **Sword / book icons** – extra rolls an item's features add: a **sword** rolls the damage of a non-weapon with the *weapon* feature (e.g. a power album that is also a weapon), a **book** opens the powers of gear with the *album* feature (e.g. a sword with the Projector mod).
 - **Name** – opens the item. **Right-click** the row for more options.
 - **Shield** – equip / unequip.
 - **Arrows** – transfer the item to another actor (character or caravan).
 - **Arrow next to a container** – open/close the container.
-- Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources. A **starting kit** shows how many items are left to unpack, e.g. `(3)`.
+- Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources. A battery icon means **running low** (one use left: the next use runs it out) or **run out** (recharge or replenish it first). Hover an item to see its stats and the start of its description. A **starting kit** shows how many items are left to unpack, e.g. `(3)`.
 - A **ghost** icon marks an [animated item](GM-Guide#animated-items) that is currently a creature on the scene. If it walked away, its row is **greyed out** and it does not count weight until it comes back. You can **Ask to animate** your animated items from the right-click menu.
 - A **pulsing ↑ badge** on a hallmark item means it has a [level-up upgrade](#choosing-level-up-upgrades) to choose.
 - **Right-click** an item inside a container → **Remove from Container** takes it out (same as dragging it to an empty spot).
@@ -207,6 +212,7 @@ Every level your character or one of your hallmarks gains leaves an **upgrade to
 3. **A mod as the upgrade**: drag a mod from the **Mods & Effects** compendium (or from another item). The item gains it as its level upgrade, so it **does not use a mod slot** (it is listed with the hallmark's upgrades). Material cost: **mod cost × number of mods on the item**, or the item's cost if higher. If the item cannot take that kind of mod, or the cost is charged and there is not enough cash, nothing is spent.
 4. **A new item feature**: pick one of the features the item does not have yet (e.g. glowing).
 5. **A new trait**: give it a name and a description, e.g. *Lich-bane: double damage against liches*. It is added to the item as an effect, so the Referee can give it real changes later.
+6. **A power**: drag a power in. It goes into the item's album (the album gains a slot; an item without an album gets one with a single slot).
 
 The hallmark's sheet lists everything it gained (click a trait to read its description); hovering the hallmark star in the inventory shows the same list. Undoing an upgrade in the progress history removes only what that upgrade added.
 
