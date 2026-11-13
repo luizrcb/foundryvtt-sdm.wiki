@@ -248,6 +248,7 @@ Casting a power costs **power cost × level** (the character's *Power Cost*, 2 b
 - Casting with Shift (no dialog) pays it all with life; if life isn't enough, use the dialog to add ability points.
 - Life can drop to **0**: the defeat roll opens right after the cast.
 - A chat line says what was paid. NPCs don't pay.
+- The dialog warns in red when casting is dangerous: a power marked dangerous, a cost above the caster's level, or (when only overcharging is) an overcharge cost above it. The warning shows even with power cost automation off.
 
 ## Resources: usage rolls and charges
 
@@ -269,7 +270,7 @@ Readied gear with the **light** category or the **glowing** feature lights its b
 
 ## Counters, consumables, boosts and triggers
 
-**Counters** (item Effects tab): anything an item keeps count of. Each has a name, a value, an optional maximum, the value it resets to and *Reset after combat*. On the inventory row, click a counter for +1 and right-click for −1; right-click the item → **Reset counters**. Effects read them as `@item.counters.<key>.value` (the key is shown next to the counter), e.g. Death Hunger: `@item.skill.rank * @item.counters.kills.value`. **Also reset** each round or each turn resets it during combat — at the start of every round, or at the start of its owner's turn — for once-per-round / once-per-turn abilities (Burner, Swift, Devastator, Slayer, Fighting Woman or Man). Once-per-session/day/scene traits carry a *Used* counter (max 1) that you reset by hand (right-click → Reset counters).
+**Counters** (item Effects tab): anything an item keeps count of. Each has a name, a value, an optional maximum, the value it resets to and *Reset after combat*. On the inventory row, click a counter for +1 and right-click for −1; right-click the item → **Reset counters**. Effects read them as `@item.counters.<key>.value` (the key is shown next to the counter; renaming the counter renames the key; effects that used the old key are not changed, and you get a warning to update them), e.g. Death Hunger: `@item.skill.rank * @item.counters.kills.value`. **Also reset** each round or each turn resets it during combat — at the start of every round, or at the start of its owner's turn — for once-per-round / once-per-turn abilities (Burner, Swift, Devastator, Slayer, Fighting Woman or Man). Once-per-session/day/scene traits carry a *Used* counter (max 1) that you reset by hand (right-click → Reset counters).
 
 Characters, NPCs and caravans have **counters** of their own, managed at the top of the actor's Effects tab. They show as chips under the actor's name (click +1, right-click −1) and effects read them as `@actor.counters.<key>.value`.
 
@@ -277,6 +278,10 @@ Characters, NPCs and caravans have **counters** of their own, managed at the top
 
 **Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier and/or extra damage. The damage roll dialog offers it; *Every roll* makes it mandatory.
 
-**Roll triggers** (gear, Effects tab): what happens on a roll result. Attack triggers check the natural d20 (attacks are not tied to a weapon, so the attacker's readied gear is checked); damage triggers check that item's damage roll (total, a die showing a number, maximum, minimum or matching dice). The chat card lists the ones that fire.
+**Roll triggers** (gear, traits and burdens, Effects tab): what happens on a roll result. The chat card lists the ones that fire. Rolls not tied to an item (attacks, saves, ability checks, defeat) check the actor's readied gear and all its traits and burdens.
+
+- **Roll:** *Attack* (attacks are not tied to a weapon, so the attacker's readied gear is checked; pick which attacks fire it: any, melee, ranged, fantascience or oldtech), *Save* or *Ability check* (any ability, or one), *Defeat*, *Damage* (that item's damage roll), *Power* (a power item's roll; on an album, optionally only the power with that name), *Usage roll* (that item's usage roll, wherever it happens) or *Counter* (one of the item's own counters: it fires once when the condition becomes true — total =, ≥, ≤ or *reaches its maximum* — and again only after it stops being true).
+- **Condition:** natural d20 = / ≥ / ≤, total = / ≥ / ≤, a die showing a number, maximum, minimum or matching dice; *success* / *failure* for saves (at or above the target), defeat (above 6) and attacks against a target; usage rolls also have *running low* (natural 13) and *runs out*.
+- **Actions when it fires** (optional): draw a **roll table** (drop it on the field), put one of the item's **effects on the targeted tokens or on the roller** as a temporary effect (keep that effect disabled on the item so the bearer doesn't get it), make the **item** notch, break, run low, run out, repair one step, repair fully or recharge, or change one of its **counters** (add, set to a value, or reset). Triggers that change counters can set off other counter triggers, up to a short chain.
 
 **Single-use and caught powers**: a power (in an album or as an item) can be marked **Single use**; after it is used, its user is asked to remove it (from the album, or the power item is deleted). The chat card of a cast power has a **Catch** handle: drag it onto an item with an album (e.g. the Dead God Tooth) to store the power; caught powers arrive single use.

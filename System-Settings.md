@@ -84,6 +84,9 @@ See also the [Caravan](Caravan) page.
 | **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
 | **Default Hero Dice** ⟳ | d6 | Hero Dice size for every character that does not set its own (d4, d6, d8, d10, d12 or d20). |
 | **Healing House Rule** | off | When rolling Hero Dice for **healing**, roll twice and keep the highest result. |
+| **Roll triggers** | on | Items, traits and burdens react to roll results. Off: the triggers section is hidden and nothing fires (triggers are kept). |
+| **Counters** | on | Items and actors keep counters. Off: counters are hidden and not reset automatically (values are kept). |
+| **Damage boost** | on | Weapons can be boosted by paying a resource. Off: the boost section and roll option are hidden, mandatory boosts aren't paid (item settings are kept). |
 | **Automate power cost** | on | Characters pay a power's cost when casting it: life, or ability points by choice (1 point = 1 life). Life at 0 opens the defeat roll. See [Power cost](GM-Guide#power-cost). |
 
 ---
