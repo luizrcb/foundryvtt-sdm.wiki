@@ -259,7 +259,8 @@ The rulebook's resources rules are tracked on the item (the battery icons on its
 - **Running low = one use left**: using an item that is already running low is its last use — it is marked *run out* with no roll (a chat line says so).
 - **Charges** (items without replenish): the last charge of several is *running low*; a consumable at 0 charges is *run out* (on other items charges may count something else, so 0 is left alone). Adding charges back (right-click) clears it, except that 1 charge left of several stays running low. **Recharge** fills the charges and clears running low / run out.
 - **Item uses from a counter** (gear, Effects tab, under the counters): an item can keep its uses in one of its counters instead of charges. *Uses left* counts down (each use takes 1; none left at 0; Recharge fills it to the counter's maximum); *uses spent* counts up (each use adds 1; none left at its maximum; Recharge sets it back to its reset value). Use, lighting and animating spend it, with the same marks as charges: one use left of several is *running low*, none left is *run out*, and getting uses back — the counter reset (after combat, each round or turn), +1 or Recharge — clears them. Items with replenish keep the usage roll. Renaming the counter keeps the link.
-- A broken or run-out item can't roll, be used or be lit until it is repaired or recharged.
+- A broken or run-out item can't roll, be used or be lit until it is repaired or recharged. Exception: a weapon (or an item with the weapon feature) with **Damage when run out** ticked keeps rolling its damage while run out — e.g. a spear whose charges power animating and healing is still a plain spear — with no usage roll; its powers, Use, lighting and animating stay blocked until it is recharged.
+- Spending the last charges or uses (Use, lighting, animating) marks the item *run out*.
 
 ## Light from items
 

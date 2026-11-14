@@ -135,7 +135,7 @@ The inventory has three columns:
 Row controls:
 
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
-- **Hand icon** – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end).
+- **Hand icon** – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it will do, what it spends and on whom.
 - **Flame** – the item is lighting your token; click to put it out. Light a readied light or glowing item from the flame button on your token's HUD or the item's right-click menu.
 - **Counters** (e.g. *Kills 2*) – click for +1, right-click for −1; right-click the item to reset them.
 
