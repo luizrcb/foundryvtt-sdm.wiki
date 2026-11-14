@@ -277,7 +277,19 @@ Readied gear with the **light** category or **glowing** (feature or category) li
 
 Characters, NPCs and caravans have **counters** of their own, managed at the top of the actor's Effects tab. They show as chips under the actor's name (click +1, right-click −1) and effects read them as `@actor.counters.<key>.value`.
 
-**Use** (consumables; not the caravan's Consume Supply): tick the **consumable** feature in the item's **Features** tab and set what it restores (the formula fields appear in the item header, like other feature values) (life and/or ability points, as formulas such as `2d6` or `2d8 + @level`). **Use** (hand icon on the row, or right-click) applies it to the targeted tokens, else the selected ones, else the user's character; when the item has more than one option — restore life, restore an ability (and which), apply its effects — the user ticks which ones this use does (only the first starts ticked; e.g. Black Light Lotus: smoke it to heal, apply it for the charisma, or both). Its effects are copied onto the targets as temporary effects (remove them when they end) and do not apply while it is only carried. Using it spends the usage roll for replenish items (see *Resources* above; charges are left alone), a charge for items with charges (at 0 it has run out), otherwise one of its quantity. Targets the user does not own are changed by the Referee's client.
+**Use** (consumables; not the caravan's Consume Supply): tick the **consumable** feature in the item's **Features** tab and set what it restores (the formula fields appear in the item header, like other feature values) (life and/or ability points, as formulas such as `2d6` or `2d8 + @level`). **Use** (hand icon on the row, or right-click) applies it to the targeted tokens, else the selected ones, else the user's character; when the item has more than one option — restore life, restore an ability (and which), apply its effects — the user ticks which ones this use does (only the first starts ticked; e.g. Black Light Lotus: smoke it to heal, apply it for the charisma, or both). Its effects are copied onto the targets as temporary effects and do not apply while it is only carried.
+
+More consumable fields, all optional:
+
+| Field | What it does | Example |
+|---|---|---|
+| **Abilities** | Which abilities the ability restore can pick: any, only **physical** (strength, endurance, agility) or only **mental** (charisma, aura, thought); with `full` it restores only that group | Violet City Healotion (physical), Cat Coffee (all mental) |
+| **Temporary life** | A formula added to the target's temporary life (an option, like the restores) | `1d8` |
+| **Harm** | Life it costs whoever takes it, every time (not an option; temporary life takes it first) | `1d3`: throwing up |
+| **Roll table** | Drop a table: it is drawn every time the item is used | strange beliefs, vision dreams |
+| **Effects last** | Rounds, minutes, hours, days or weeks: the copied effects are removed when that time passes (game time or combat turns). An effect with its own duration keeps it; empty = until removed by hand | Black Light Lotus: charisma for 1 day |
+
+Hovering the Use icon shows all of this. Using it spends the usage roll for replenish items (see *Resources* above; charges are left alone), a charge for items with charges (at 0 it has run out), otherwise one of its quantity. Targets the user does not own are changed by the Referee's client.
 
 **Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier and/or extra damage. The damage roll dialog offers it; *Every roll* makes it mandatory.
 
