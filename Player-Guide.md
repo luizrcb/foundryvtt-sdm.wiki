@@ -49,7 +49,7 @@ The system has two character sheets:
 
 To switch: open the character sheet → **⋮** menu in the title bar → **Configure Sheet** → pick the sheet. NPCs, caravans and items also use the V2 sheet by default and can switch back to the classic one the same way.
 
-The new character sheet has two sizes; the **compress** button in the title bar toggles between the compact and the expanded layout.
+The new character sheet has two sizes; the **compress** button in the title bar toggles between the compact and the expanded layout. It opens compact. The classic character and caravan sheets also start compact, and remember your choice in your browser for each sheet: it only changes your own view, not what other players see.
 
 ---
 

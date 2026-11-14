@@ -84,10 +84,18 @@ See also the [Caravan](Caravan) page.
 | **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
 | **Default Hero Dice** ⟳ | d6 | Hero Dice size for every character that does not set its own (d4, d6, d8, d10, d12 or d20). |
 | **Healing House Rule** | off | When rolling Hero Dice for **healing**, roll twice and keep the highest result. |
+
+### Optional Automations
+
+The second section of the same menu turns automations off. Data on items and actors is kept and comes back when an option is turned on again.
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Automate power cost** | on | Characters pay a power's cost when casting it: life, or ability points by choice (1 point = 1 life). Life at 0 opens the defeat roll. See [Power cost](GM-Guide#power-cost). |
 | **Roll triggers** | on | Items, traits and burdens react to roll results. Off: the triggers section is hidden and nothing fires (triggers are kept). |
 | **Counters** | on | Items and actors keep counters. Off: counters are hidden and not reset automatically (values are kept). |
 | **Damage boost** | on | Weapons can be boosted by paying a resource. Off: the boost section and roll option are hidden, mandatory boosts aren't paid (item settings are kept). |
-| **Automate power cost** | on | Characters pay a power's cost when casting it: life, or ability points by choice (1 point = 1 life). Life at 0 opens the defeat roll. See [Power cost](GM-Guide#power-cost). |
+| **Item lights** | on | Gear with the light category or glowing lights its bearer's token, and powers can create light. Off: nothing lights a token, the light controls are hidden everywhere (Token HUD, menus, item and power sheets, the *Light presets* table) and lights that are on go out (item settings are kept). |
 
 ---
 
@@ -116,7 +124,7 @@ Starting values for **new characters**.
 
 ### Light presets
 
-The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle* and *glow* presets light a token (for [light items and light powers](GM-Guide#light-from-items)). For each: bright and dim radius (grid squares), color, color intensity, animation, speed and animation intensity. *Custom* lights keep their own settings. Lights already lit keep their look until they are put out and lit again. **Reset** restores the defaults.
+The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle* and *glow* presets light a token (for [light items and light powers](GM-Guide#light-from-items)). For each: bright and dim radius (grid squares), color, color intensity, animation, speed and animation intensity. *Custom* lights keep their own settings. The table is hidden while **Item lights** (Core Rules) is off. Lights already lit keep their look until they are put out and lit again. **Reset** restores the defaults.
 
 | Preset | Bright / dim | Color | Animation |
 |---|---|---|---|
