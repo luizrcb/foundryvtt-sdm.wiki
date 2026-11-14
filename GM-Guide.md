@@ -159,7 +159,7 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 **Players** can click **Ask to animate** (Animation tab or right-click the item). You get a prompt to approve; approving animates the item and you place the token.
 
-**Use an existing NPC**: drop an NPC from the sidebar or a compendium on the Animation tab. It becomes the item's creature (compendium NPCs are imported into the *Animated Items* folder), and its table and stats fill the tab. NPCs not made from a generator table use the **Custom** table.
+**Use an existing NPC**: drop an NPC from the sidebar or a compendium on the Animation tab. It becomes the item's creature (compendium NPCs are imported into the *Animated Items* folder), and its table and stats fill the tab. NPCs not made from a generator table use the **Custom** table. An item that already comes linked to a compendium NPC (e.g. Soul Siphon Spear → Spear Snake) imports its own copy the first time it is animated; only the link changes, the item keeps its attributes.
 
 **Animate** (Animation tab, or right-click the item in the inventory):
 
@@ -284,7 +284,7 @@ More consumable fields, all optional:
 | Field | What it does | Example |
 |---|---|---|
 | **Abilities** | Which abilities the ability restore can pick: any, only **physical** (strength, endurance, agility) or only **mental** (charisma, aura, thought); with `full` it restores only that group | Violet City Healotion (physical), Cat Coffee (all mental) |
-| **Temporary life** | A formula added to the target's temporary life (an option, like the restores) | `1d8` |
+| **Temporary life** | A formula (an option, like the restores): an effect named after the item turns the target's temporary life on and raises it by that much, for as long as *Effects last* (or until removed); when it ends the temporary life goes back down. Doses stack | `1d8` |
 | **Harm** | Life it costs whoever takes it, every time (not an option; temporary life takes it first) | `1d3`: throwing up |
 | **Roll table** | Drop a table: it is drawn every time the item is used | strange beliefs, vision dreams |
 | **Effects last** | Rounds, minutes, hours, days or weeks: the copied effects are removed when that time passes (game time or combat turns). An effect with its own duration keeps it; empty = until removed by hand | Black Light Lotus: charisma for 1 day |
