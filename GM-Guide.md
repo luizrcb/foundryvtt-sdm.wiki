@@ -291,7 +291,7 @@ More consumable fields, all optional:
 
 Hovering the Use icon shows all of this. Using it spends the usage roll for replenish items (see *Resources* above; charges are left alone), a charge for items with charges (at 0 it has run out), otherwise one of its quantity. Targets the user does not own are changed by the Referee's client.
 
-**Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier and/or extra damage. The damage roll dialog offers it; *Every roll* makes it mandatory.
+**Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier, extra damage and/or a different damage formula (*Damage becomes*: Swagger Stick pays 1 life to roll 1d12 instead of 1d4). The damage roll dialog offers it; *Every roll* makes it mandatory. A **cost of 0** makes it free: a situational bonus the player ticks, with a *When* note shown on the option and the roll (Stakehammer ×2 vs vampires, Shipgun ×3 vs unarmored targets, Wire-Ghoul Hammer-Axe ×2 vs heavily armored enemies; the Bane Coat mod adds a free ×2 — edit its note for the bane).
 
 **Roll triggers** (gear, traits and burdens, Effects tab): what happens on a roll result. The chat card lists the ones that fire. Rolls not tied to an item (attacks, saves, ability checks, defeat) check the actor's readied gear and all its traits and burdens.
 
