@@ -159,6 +159,8 @@ Your character can also have counters of its own (Effects tab → add counter); 
 
 Drag items from the sidebar, the compendiums or the Compendium Browser onto the sheet. Drag within the sheet to reorder or to put items in containers.
 
+**Pets** are items (gear or trait) linked to an NPC or character: drop the actor on the pet item's sheet. A pet from the compendium (e.g. Pet Bird) comes with its creature: when you add it to your character, the Referee's game brings in your own copy of the creature (Pets folder, you own it, friendly) and links it. An actor dropped from a compendium is brought in the same way. Deleting the pet item deletes that copy and its tokens, unless another item still uses it; pets you linked by hand are never deleted.
+
 ---
 
 ## 7. Compendium Browser

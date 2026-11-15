@@ -49,6 +49,7 @@ Related world settings:
 - Dropping someone who is already in the crew does not duplicate them.
 - The crew is split into **Characters** and **NPCs** sections; the icon next to each name tells them apart.
 - Each crew card shows level, cash, life, defense and other stats. Click the **name** to open the actor's sheet; click the **trash** icon to remove them from the crew (the actor itself is not deleted).
+- Deleting an actor also removes it from every caravan's crew (done by the Referee's game).
 - **Referee:** the **location pin** at the end of each section header places only that group (only the characters, or only the NPCs).
 
 The crew list is what the two placement tools below use.
