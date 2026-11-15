@@ -91,6 +91,10 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 
 ---
 
+### Portrait and token
+
+Changing the character's image or name also changes its token's image and name (the prototype token), as long as they were the same before. A token with its own art or name keeps it. Tokens already on a scene are not changed.
+
 ## 4. Rolling
 
 Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat.
