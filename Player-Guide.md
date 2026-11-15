@@ -85,6 +85,7 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 ### Life, defense and money
 
 - **Life** current / maximum. Borrowed and temporary life appear when enabled. The **bed** icon next to the label is a week of rest: regain all life, fully restore one ability, or remove one burden (the Referee confirms).
+- **Dead**: when the character dies, the life card becomes a *Dead* card — click **Roll relife** to choose how they come back (body, head, jewel or shattered husk). The portrait turns grey with a skull and a red *Dead* badge sits by the name until they are back.
 - **Defense**: physical, mental and social, plus the **save target**.
 - **Revenue, expense, wealth and debt**. Wealth is calculated; hover it to see cash, inventory value and total.
 
