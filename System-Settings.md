@@ -102,10 +102,6 @@ The second section of the same menu turns automations off. Data on items and act
 | **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
 | **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
 | **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
-| **Import compendium pets** | on | A pet item linked to a compendium actor brings its own copy into the Pets folder when it joins an actor. Off: import and link pets by hand. |
-| **Remove deleted actors from caravan crews** | on | Deleting an actor removes it from every caravan's crew. |
-| **Update money when the currency changes** | on | Changing the currency name or image updates the money items that still had the old ones. |
-| **Token follows the actor's image and name** | on | Changing an actor's image or name changes its prototype token's too, when they were the same. |
 
 ---
 
