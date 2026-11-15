@@ -293,6 +293,16 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 
 **Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier, extra damage and/or a different damage formula (*Damage becomes*: Swagger Stick pays 1 life to roll 1d12 instead of 1d4). The damage roll dialog offers it; *Every roll* makes it mandatory. A **cost of 0** makes it free: a situational bonus the player ticks, with a *When* note shown on the option and the roll (Stakehammer ×2 vs vampires, Shipgun ×3 vs unarmored targets, Wire-Ghoul Hammer-Axe ×2 vs heavily armored enemies; the Bane Coat mod adds a free ×2 — edit its note for the bane).
 
+**Counter values in amounts.** The amount fields of consumables (life, abilities, temporary life, harm), damage boosts (cost, extra, damage becomes) and triggers (value, counter step, charges, cost) take a number or a formula that can read counters and other values with the same references as effects: `@item.counters.<key>.value` (the item's own counter), `@actor.counters.<key>.value`, `@actor.level`, `@items.<type>:<identifier>.<path>`. In dice, put the reference in parentheses for the number of dice — `(@item.counters.hits.value)d6` — or write it after the d for the faces — `1d@actor.level`. A reference that isn't a number counts as 0, with a warning. Trigger values (the number a condition compares with) are read without dice; the counter's reference is shown next to it in the Effects tab, ready to copy.
+
+| Example | Field |
+|---|---|
+| `@item.counters.kills.value` | Boost **extra**: +1 damage per kill |
+| `(@item.counters.hits.value)d6` | Boost **damage becomes** |
+| `@actor.level` | Trigger value: counter *value ≥* your level |
+| `@item.counters.skulls.value` | Trigger **charges** amount: one charge per skull |
+| `(@item.counters.doses.value)d4` | Consumable **life** |
+
 **Roll triggers** (gear, traits and burdens, Effects tab): what happens on a roll result. The chat card lists the ones that fire. Rolls not tied to an item (attacks, saves, ability checks, defeat) check the actor's readied gear and all its traits and burdens.
 
 - **Roll:** *Attack* (attacks are not tied to a weapon, so the attacker's readied gear is checked; pick which attacks fire it: any, melee, ranged, fantascience or oldtech), *Save* or *Ability check* (any ability, or one), *Defeat*, *Damage* (that item's damage roll), *Power* (a power item's roll; on an album, optionally only the power with that name), *Usage roll* (that item's usage roll, wherever it happens) *Counter* (one of the item's own counters, or one of **the character's** counters — traits, burdens and readied gear can watch those) or *Charges* (the item's charges). Conditions — value =, ≥, ≤, *full* (its maximum), *empty* (0), *goes up*, *goes down*, *changes*: *value =* fires when the value lands on the number, *≥* and *≤* fire on every change while they are true (tick **once** to fire only when they become true), *full* and *empty* when they are reached, and the other three on every change. Tick **× change** to multiply the trigger's add and spend actions by how much it changed (+2 kills → +2 charges).
