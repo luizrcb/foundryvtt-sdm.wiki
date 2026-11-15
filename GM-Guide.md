@@ -316,3 +316,12 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 - **Actions when it fires** (optional): draw a **roll table** (drop it on the field), put one of the item's **effects on the targeted tokens or on the roller** as a temporary effect (keep that effect disabled on the item so the bearer doesn't get it), make the **item** notch, break, run low, run out, repair one step, repair fully or recharge, change one of its **counters** or one of the character's (add, set to a value, or reset), **spend, add or set charges** on this item or another (or the uses of its uses counter; never below 0 or above the maximum, with the usual running low / run out marks), **use a power** (a power item or an album, this item or another on the actor; for an album, the power's name or blank for its selected power: the cast dialog opens and the cost is paid, or tick *free* to cast at once with no cost), **use a consumable** (its Use action, spending a usage roll, a charge or one of its quantity) or **light**, put out or toggle an item's **light** (the light rules apply; hidden when *Item lights* is off). Actions can set off other triggers (a counter, a power's roll…), up to a short chain of 3.
 
 **Single-use and caught powers**: a power (in an album or as an item) can be marked **Single use**; after it is used, its user is asked to remove it (from the album, or the power item is deleted). The chat card of a cast power has a **Catch** handle: drag it onto an item with an album (e.g. the Dead God Tooth) to store the power; caught powers arrive single use.
+
+## Item Piles
+
+[Item Piles](https://github.com/fantasycalendar/FoundryVTT-ItemPiles) works with the system on its own (version 3.3.1 or later recommended for Foundry v14); the old *Item Piles: WTF* companion module is no longer needed — if it is still active, the system leaves the setup to it and reminds you to disable it.
+
+- **Money** is the currency: gear whose size is in cash. Its name and image follow the *Currency name* and *Currency image* settings, also when you change them later (Item Piles keeps its own copy; the system updates it).
+- **Loot** is gear; traits and burdens can't be dropped or traded. Items stack by name, type and size unit; quantity is the item's quantity and price its cost.
+- Players looking at a merchant's item see its description.
+- Item Piles applies the system's setup the first time, and again only when the system's setup changes; what you adjust in Item Piles' own settings stays otherwise.

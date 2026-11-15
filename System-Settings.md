@@ -149,8 +149,8 @@ The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Currency name** | cash | Name given to new cash items (Give/Take Cash, cash enrichers…). |
-| **Currency image** | system coin icon | Image for new cash items. |
+| **Currency name** | cash | Name given to new cash items (Give/Take Cash, cash enrichers…). Changing it renames the money already in inventories that still has the old name, and the Item Piles currency. |
+| **Currency image** | system coin icon | Image for new cash items. Changing it updates the money that still has the old image, and the Item Piles currency. |
 | **Currency Weight** ⟳ | standard | How much space cash takes: **standard** – €250 = 1 stone; **weightless** – cash takes no item slots; **single stone** – every cash item takes 1 stone. |
 
 ---
