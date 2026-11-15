@@ -145,6 +145,7 @@ The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle
 | **Base Morale Formula** ⟳ | `2d6` | Morale roll for NPCs. |
 | **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
 | **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Same setting as in [Encounter Settings](#encounter-settings). |
+| **NPC extras: special attacks / oddities / powers table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
 
 ---
 
