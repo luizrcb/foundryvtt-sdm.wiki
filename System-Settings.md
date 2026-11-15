@@ -96,6 +96,9 @@ The second section of the same menu turns automations off. Data on items and act
 | **Counters** | on | Items and actors keep counters. Off: counters are hidden and not reset automatically (values are kept). |
 | **Damage boost** | on | Weapons can be boosted by paying a resource. Off: the boost section and roll option are hidden, mandatory boosts aren't paid (item settings are kept). |
 | **Item lights** | on | Gear with the light category or glowing lights its bearer's token, and powers can create light. Off: nothing lights a token, the light controls are hidden everywhere (Token HUD, menus, item and power sheets, the *Light presets* table) and lights that are on go out (item settings are kept). |
+| **NPC variability (generator)** | none | Default variability in the NPC generator: low (life ±10%, ±1 to defense, bonus and morale) or high (life ±25%, ±2, damage die one step up or down), plus an optional archetype. The NPC keeps this individual profile on top of its table, also when it levels up. None hides these options. |
+| **Unlinked NPC token variability** | none | Unlinked tokens of NPCs without a profile roll their own when placed on a scene. NPCs with a profile are individuals: their tokens copy them. Hold **Shift** while dropping to skip it. |
+| **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
 
 ---
 
