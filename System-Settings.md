@@ -29,8 +29,8 @@ Each user's own preferences.
 | Setting | Default | What it does |
 |---|---|---|
 | **Reverse Shift Key** | off | Normally clicking a roll opens the roll dialog and **Shift+click** rolls immediately. When on, it is the opposite: clicks roll immediately and **Shift+click** opens the dialog. |
-| **Chromatype** ⟳ | teal | Your accent colour for the whole interface: input underlines, active tabs, highlights, scroll bars, the pause icon… (29 colours, listed alphabetically in your language). Also used by the *WTF: Chromatype Dice* theme in Dice So Nice. |
-| **Dice So Nice Chromatype Color** ⟳ | same | A different colour just for your 3D dice. *Same* uses your Chromatype. |
+| **Chromatype** ⟳ | teal | Your accent colour for the whole interface: input underlines, active tabs, highlights, scroll bars, the pause icon… (29 colours, listed alphabetically in your language). The dot next to it shows the colour you picked. Also used by the *WTF: Chromatype Dice* theme in Dice So Nice; the dice button rolls a d20 and a d6 in that colour only on your screen. |
+| **Dice So Nice Chromatype Color** ⟳ | same | A different colour just for your 3D dice. *Same* uses your Chromatype. The dice button previews it. |
 | **Hero Dice color** ⟳ | black | Dice So Nice style for Hero Dice. |
 | **Blood Dice color** ⟳ | crimson | Dice So Nice style for Blood Dice. |
 | **Tourist Dice color** ⟳ | green | Dice So Nice style for Tourist Dice. |
