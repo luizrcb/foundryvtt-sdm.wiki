@@ -99,7 +99,7 @@ Changing the character's image or name also changes its token's image and name (
 
 Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat.
 
-Attack, ability, damage and power dialogs show **what will be rolled** at the top (for a versatile weapon one line per hand; for a power, the overcharge too), and it changes as you pick options: a damage boost that replaces or adds damage shows there before you pay it.
+Roll dialogs show **what will be rolled** at the top (attacks, ability checks, damage, powers, saves, reaction, corruption, defeat, group chase, relife and NPC morale) (for a versatile weapon one line per hand; for a power, the overcharge too; for reaction, one per button), and it changes as you pick options: a damage boost that replaces or adds damage shows there before you pay it.
 
 - **Shift + click** – roll immediately, skipping the dialog. (The client setting *Reverse Shift key* inverts this: rolls skip the dialog by default and Shift opens it.)
 - **Ctrl + click** – blind roll to the Referee.
