@@ -143,6 +143,10 @@ The last oracle you used is remembered for next time.
 
 ---
 
+## Linked and unlinked tokens
+
+On character and NPC sheets (not a token's own sheet), a small **link** icon next to the name shows whether the actor's prototype token is **linked** (closed link: every token is the actor itself, and what happens on the scene changes the sheet) or **unlinked** (broken link: each token placed is its own copy, good for repeated enemies). It turns red on a character that isn't linked, which is almost always a mistake. Hover it for the explanation; **Shift+click** switches it, for the tokens you place from then on (tokens already on scenes keep theirs). Only the Referee sees it.
+
 ## Pets from compendiums
 
 A pet item in a compendium can come ready to use: unlock the compendium and drop a **compendium** actor (NPC or character) on the pet item (a world actor is refused there). Only the link is kept; the item keeps its name and description, and takes the actor's image only if it still has the default paw icon. When a copy of the item joins an actor, your game (the active Referee) imports its own copy of the creature into the **Pets** folder, owned by that actor's owners, with a linked token (friendly for characters), and points the item at it. If no Referee is online, it happens when one logs in. Deleting the item deletes that copy and its tokens unless another item still uses it (moving it to another actor keeps it). Pet Bird and Vicious Bird come linked.
