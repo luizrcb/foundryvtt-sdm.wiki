@@ -29,6 +29,7 @@ Each user's own preferences.
 | Setting | Default | What it does |
 |---|---|---|
 | **Reverse Shift Key** | off | Normally clicking a roll opens the roll dialog and **Shift+click** rolls immediately. When on, it is the opposite: clicks roll immediately and **Shift+click** opens the dialog. |
+| **Show the roll preview** | on | Roll dialogs show the formula each button will roll. |
 | **Chromatype** ⟳ | teal | Your accent colour for the whole interface: input underlines, active tabs, highlights, scroll bars, the pause icon… (29 colours, listed alphabetically in your language). The dot next to it shows the colour you picked. Also used by the *WTF: Chromatype Dice* theme in Dice So Nice; the dice button rolls a d20 and a d6 in that colour only on your screen. |
 | **Dice So Nice Chromatype Color** ⟳ | same | A different colour just for your 3D dice. *Same* uses your Chromatype. The dice button previews it. |
 | **Hero Dice color** ⟳ | black | Dice So Nice style for Hero Dice. The dice button rolls a d6 to preview it. |
@@ -99,6 +100,12 @@ The second section of the same menu turns automations off. Data on items and act
 | **NPC variability (generator)** | none | Default variability in the NPC generator: low (life ±10%, ±1 to defense, bonus and morale) or high (life ±25%, ±2, damage die one step up or down), plus an optional archetype. The NPC keeps this individual profile on top of its table, also when it levels up. None hides these options. |
 | **Unlinked NPC token variability** | none | Unlinked tokens of NPCs without a profile roll their own when placed on a scene. NPCs with a profile are individuals: their tokens copy them. Hold **Shift** while dropping to skip it. |
 | **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
+| **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
+| **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
+| **Import compendium pets** | on | A pet item linked to a compendium actor brings its own copy into the Pets folder when it joins an actor. Off: import and link pets by hand. |
+| **Remove deleted actors from caravan crews** | on | Deleting an actor removes it from every caravan's crew. |
+| **Update money when the currency changes** | on | Changing the currency name or image updates the money items that still had the old ones. |
+| **Token follows the actor's image and name** | on | Changing an actor's image or name changes its prototype token's too, when they were the same. |
 
 ---
 
@@ -145,7 +152,7 @@ The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle
 | **Base Morale Formula** ⟳ | `2d6` | Morale roll for NPCs. |
 | **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
 | **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Same setting as in [Encounter Settings](#encounter-settings). |
-| **NPC extras: special attacks / oddities / powers table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
+| **NPC extras: special attacks / oddities / powers / possessions table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
 
 ---
 
