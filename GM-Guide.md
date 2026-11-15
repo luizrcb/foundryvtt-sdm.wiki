@@ -143,6 +143,37 @@ The last oracle you used is remembered for next time.
 
 ---
 
+## Conditions
+
+The token status list holds the WTF conditions, taken from what the game's texts mention (item features such as *blinding*, *confusing*, *entangling*, *fearsome*, *petrifying*, *slumber*, *mad*; the defeat roll; items, traits and powers). Hover a condition in the Token HUD or the effects panel for its rule.
+
+| Condition | Rule |
+|---|---|
+| Dead | Out of the game: needs relife |
+| Unconscious | Can't act or move; attacks against it have advantage. From the defeat roll: until the end of the fight |
+| Asleep | Can't act; attacks against it have advantage; wakes when hurt |
+| Stunned | Loses its next turn (or an action); attacks against it have advantage |
+| Paralyzed | Can't move or act; attacks against it have advantage |
+| Confused | Disadvantage on its actions for one round |
+| Mad | A character is unplayable until treated |
+| Nauseated | Disadvantage on strength, endurance and agility rolls |
+| Slowed | Half movement, −2 defense |
+| Weakened | Deals half damage |
+| Blinded | Can't see for one round; its attacks have disadvantage |
+| Deafened | Can't hear |
+| Frightened | Humans test morale, animals flee |
+| Prone | Its attacks have disadvantage; melee against it advantage, ranged disadvantage |
+| Grabbed | Immobilized; a save or some work to get free |
+| Invisible | Attacks against it have disadvantage |
+| Petrified | Can't move or act |
+| Poisoned | Disadvantage on attacks and ability rolls |
+| Bleeding | −1 life each round until bandaged |
+| Burning | −1d4 life each round until put out |
+| Corroded | −1 defense until repaired |
+| Flying | Moves over obstacles and out of reach |
+
+With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep and petrified post that they lose the turn; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense; the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules are 5e-inspired.
+
 ## Linked and unlinked tokens
 
 On character and NPC sheets (not a token's own sheet), a small **link** icon next to the name shows whether the actor's prototype token is **linked** (closed link: every token is the actor itself, and what happens on the scene changes the sheet) or **unlinked** (broken link: each token placed is its own copy, good for repeated enemies). It turns red on a character that isn't linked, which is almost always a mistake. Hover it for the explanation; **Shift+click** switches it, for the tokens you place from then on (tokens already on scenes keep theirs). Only the Referee sees it.

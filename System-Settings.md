@@ -101,6 +101,7 @@ The second section of the same menu turns automations off. Data on items and act
 | **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
 | **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
 | **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
+| **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
 
 ---
 
