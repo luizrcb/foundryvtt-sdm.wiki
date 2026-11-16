@@ -172,7 +172,7 @@ The token status list holds the WTF conditions, taken from what the game's texts
 | Corroded | −1 defense until repaired |
 | Flying | Moves over obstacles and out of reach |
 
-With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep and petrified post that they lose the turn; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules are 5e-inspired.
+With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep and petrified post that they lose the turn; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules follow common tabletop conventions.
 
 ## Movement and range zones
 
