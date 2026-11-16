@@ -81,13 +81,13 @@ How many meters each zone is and the optional helpers on the map. See [Movement 
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Default zone scale** | On foot (book standard) | Used by scenes that don't pick their own scale (scene configuration, Grid tab). |
+| **Default zone scale** | Battlemap (d20) | Used by scenes that don't pick their own scale (scene configuration, Grid tab). For theater of the mind or large outdoor maps, *On foot* is the book's standard. |
 | **Target's zone in the roll dialog** | on | With a token targeted, attack, damage and power dialogs show the target's zone and warn when the weapon or power doesn't reach; attacks also list what's readied that reaches. No penalty is applied. |
 | **Free attack reminder** | on | In combat, a token moving out of the close zone of an enemy posts that the enemy may make a free attack. |
 | **Ruler colored by rounds** | on | Dragging a token colors the path green (this round), yellow (next round) or red (3+ rounds) at the token's speed. |
 | **Zones button in the Token HUD** | on | A ruler button in the Token HUD shows the zones around the token, only to the user who clicked. |
 
-The **Zone scales** table below them sets where close, short and medium end, in meters, for indoors, underground, city, on foot, forest, open wilds, vehicles and sea / air. **Reset** restores the defaults.
+The **Zone scales** table below them sets where close, short and medium end, in meters, for battlemap (d20), indoors, underground, forest, on foot, mounted, vehicles, ships and air / fast craft. **Reset** restores the defaults.
 
 ---
 

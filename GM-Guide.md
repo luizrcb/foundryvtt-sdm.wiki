@@ -178,20 +178,26 @@ With **Automate conditions** on (*Optional Automations*, off by default), they a
 
 The book measures distance in zones, not squares: **close** (here, melee), **short** (there, 1 round to reach), **medium** (over there, 2 rounds) and **long** (off-stage, 3+ rounds — reaching it is a chase, see *Group Chase*). How many meters a zone is depends on the scene, so the system keeps **zone scales**:
 
-| Scale | Close up to | Short up to | Medium up to |
-|---|---|---|---|
-| Indoors (house, ship, crypt) | 2 m | 6 m | 15 m |
-| Underground / tunnels | 2 m | 8 m | 25 m |
-| City / streets | 3 m | 15 m | 60 m |
-| On foot (book standard) — default | 3 m | 10 m | 40 m |
-| Forest / thick brush | 3 m | 10 m | 30 m |
-| Open wilds (desert, plains) | 5 m | 30 m | 150 m |
-| Vehicles | 10 m | 50 m | 200 m |
-| Sea / air (ships, airships) | 20 m | 100 m | 500 m |
+| Scale | Use it for | Close / short / medium up to | Grid (m per square) | Zones in squares | Map that shows them all | Tokens |
+|---|---|---|---|---|---|---|
+| **Battlemap (d20)** — default | Tactical d20-style maps: dungeons, taverns, skirmishes on a 5 ft grid | 1.5 / 9 / 18 m | 1.5 m (5 ft) | adjacent / 6 / 12 | 25–40 squares | person 1×1, horse 2×2 |
+| **Indoors** | Houses, ship interiors, crypts, labs: rooms joined by doors | 2 / 6 / 15 m | 1.5 m | adjacent / 4 / 10 | 20–30 squares | person 1×1 |
+| **Underground** | Tunnels, sewers, caves with long corridors | 2 / 8 / 25 m | 1.5 m | adjacent / 5 / 16 | 30–40 squares | person 1×1 |
+| **Forest** | Woods, jungle, thick brush: trees cut sight lines | 3 / 10 / 30 m | 1.5 m | 2 / 6 / 20 | 30–40 squares | person 1×1 |
+| **On foot** (the book) | Fights on foot outdoors: towns, fields, ruins, deserts; sketch maps and theater of the mind | 3 / 10 / 40 m | 1.5–3 m | 2 / 6 / 26 (1.5 m) or adjacent / 3 / 13 (3 m) | 30–50 squares | person 1×1 |
+| **Mounted** | Riders, beasts, cyber centaurs: running fights across plains | 5 / 30 / 150 m | 3–5 m | adjacent / 6–10 / 30–50 | 40–60 squares | rider 1×1, person ½ |
+| **Vehicles** (the book) | Autogolems, cars, hovergolems: road chases, the vehicular action zones | 10 / 50 / 200 m | 10 m | adjacent / 5 / 20 | 30–50 squares | vehicle 1×1, person ¼ |
+| **Ships** | Sailing ships, barges, slow boats: naval actions | 10 / 30 / 150 m | 10 m | adjacent / 3 / 15 | 30–40 squares | ship 1×2 or 2×3, boat 1×1 |
+| **Air / fast craft** | Airships in battle, aircraft, speedboats | 20 / 100 / 500 m | 20 m | adjacent / 5 / 25 | 40–60 squares | craft 1×1 |
+| **None (travel map)** | Overland maps: pointcrawls, regions, the caravan's journey (e.g. a grand map of the Grasslands) | — | any | — | — | — |
 
-Beyond medium is long. Edit the numbers and pick the world default in [System Settings → Zones Settings](System-Settings#zones-settings).
+The square size in **pixels** doesn't matter for zones: set it to your map art (most battlemaps use 70–150 px; Foundry's default is 100). What matters is the scene's **grid distance** (meters per square): close should be about 1–2 squares, so adjacent means melee. Token sizes below 1 (½, ¼) keep a person from taking up 10 m at vehicle scale; a big token reaches further, since distances are measured edge to edge. For a fight that moves from on foot to mounted, change the scene's scale when the chase starts.
 
-**Per scene:** open the scene's configuration, **Grid** tab, *Zones (WTF)*: pick a scale (or leave the world default) and, if the scene needs it, type a different number for close, short or medium (empty uses the scale's value, shown in grey). Numbers are meters; the system converts them to the scene's grid units (ft, m, mi, km, yd). New scenes start with a grid of 1.5 m per square.
+**None (travel map)** turns the zones off on that scene: the ruler keeps Foundry's colors, and there is no range check, free attack note or Zones button. Zones measure seconds of action, not days of travel; travel goes through the caravan's speed and routes, and fights on the way go to a battle scene or stay narrative.
+
+Beyond medium is long. A zone is both a range (a short-range weapon reaches the short zone) and movement (short is one round away), so scales shrink for obstacles and tight places but grow only with how fast the fight moves: a desert or a city crossed on foot is **On foot** — its long sight lines are the long zone, which has no end. Edit the numbers and pick the world default in [System Settings → Zones Settings](System-Settings#zones-settings).
+
+**Per scene:** open the scene's configuration, **Grid** tab, *Zones (WTF)*: pick a scale (or leave the world default) and, if the scene needs it, type a different number for close, short or medium (empty uses the scale's value, shown in grey). Under the list it says what the scale is for, the grid it suits, how many squares each zone is on this scene's grid, and warns in red when the grid doesn't suit the scale. Numbers are meters; the system converts them to the scene's grid units (ft, m, mi, km, yd). New scenes start with a grid of 1.5 m per square.
 
 **Speed** (character and NPC sheets) is zones per round: Normal 1, Fast 2, Very fast 3, Slow 1 every 2 rounds, Very slow 1 every 3, Very very slow 1 every 4. Slowed lowers it by 1 when *Automate conditions* is on. Moving is never blocked: the zones inform, the Referee decides.
 
