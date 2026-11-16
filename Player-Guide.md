@@ -100,7 +100,7 @@ Changing the character's image or name also changes its token's image and name (
 
 Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat.
 
-d20 roll dialogs (attacks, ability checks, saves, relife, group chase) have a **Bonus / penalty** row under the Modifier with the book's typical modifiers: **+1 / −1** (tiny), **+6 / −6** (significant), **+1d6 / −1d6** (random, for muddled situations) and **Adv / Dis** (advantage / disadvantage). A click fills the Modifier (or the roll mode); another click clears it. The Referee decides which applies.
+d20 roll dialogs (attacks, ability checks, saves, relife, group chase) have a **Bonus / penalty** row under the Modifier with the book's typical modifiers: **+1 / −1** (tiny), **+3 / −3** (moderate, as much as a skill), **+6 / −6** (significant), **+1d6 / −1d6** (random, for muddled situations) and **Adv / Dis** (advantage / disadvantage) — bonuses on the first line, penalties under them. A click fills the Modifier (or the roll mode); another click clears it. The Referee decides which applies.
 
 Roll dialogs show **what will be rolled** at the top (attacks, ability checks, damage, powers, saves, reaction, corruption, defeat, group chase, relife and NPC morale) (for a versatile weapon one line per hand; for a power, the overcharge too; for reaction, one per button), and it changes as you pick options: a damage boost that replaces or adds damage shows there before you pay it.
 
