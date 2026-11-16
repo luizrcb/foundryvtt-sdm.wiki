@@ -72,6 +72,7 @@ See also the [Caravan](Caravan) page.
 | **Reroll Group Initiatives Every Round** | on | Group initiative is rolled again at the start of each round. |
 | **Initiative Formula** ⟳ | `2d6 + @abilities.agi.current + @initiative_bonus` | Initiative roll for characters. |
 | **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Initiative roll for NPCs. Also shown in [NPC Related Settings](#npc-related-settings). |
+| **Heavily armored NPC defense** | 14 | Armor-piercing weapons: an NPC with no armor items counts as heavily armored at this defense or more (its defense already counts its armor). 0: only readied heavy or golem armor counts. |
 
 ---
 
