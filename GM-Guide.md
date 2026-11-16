@@ -157,7 +157,7 @@ The token status list holds the WTF conditions, taken from what the game's texts
 | Confused | Disadvantage on its actions for one round |
 | Mad | A character is unplayable until treated |
 | Nauseated | Disadvantage on strength, endurance and agility rolls |
-| Slowed | Half movement, −2 defense |
+| Slowed | Half movement (speed −1), −2 defense |
 | Weakened | Deals half damage |
 | Blinded | Can't see for one round; its attacks have disadvantage |
 | Deafened | Can't hear |
@@ -172,7 +172,37 @@ The token status list holds the WTF conditions, taken from what the game's texts
 | Corroded | −1 defense until repaired |
 | Flying | Moves over obstacles and out of reach |
 
-With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep and petrified post that they lose the turn; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense; the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules are 5e-inspired.
+With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep and petrified post that they lose the turn; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules are 5e-inspired.
+
+## Movement and range zones
+
+The book measures distance in zones, not squares: **close** (here, melee), **short** (there, 1 round to reach), **medium** (over there, 2 rounds) and **long** (off-stage, 3+ rounds — reaching it is a chase, see *Group Chase*). How many meters a zone is depends on the scene, so the system keeps **zone scales**:
+
+| Scale | Close up to | Short up to | Medium up to |
+|---|---|---|---|
+| Indoors (house, ship, crypt) | 2 m | 6 m | 15 m |
+| Underground / tunnels | 2 m | 8 m | 25 m |
+| City / streets | 3 m | 15 m | 60 m |
+| On foot (book standard) — default | 3 m | 10 m | 40 m |
+| Forest / thick brush | 3 m | 10 m | 30 m |
+| Open wilds (desert, plains) | 5 m | 30 m | 150 m |
+| Vehicles | 10 m | 50 m | 200 m |
+| Sea / air (ships, airships) | 20 m | 100 m | 500 m |
+
+Beyond medium is long. Edit the numbers and pick the world default in [System Settings → Zones Settings](System-Settings#zones-settings).
+
+**Per scene:** open the scene's configuration, **Grid** tab, *Zones (WTF)*: pick a scale (or leave the world default) and, if the scene needs it, type a different number for close, short or medium (empty uses the scale's value, shown in grey). Numbers are meters; the system converts them to the scene's grid units (ft, m, mi, km, yd). New scenes start with a grid of 1.5 m per square.
+
+**Speed** (character and NPC sheets) is zones per round: Normal 1, Fast 2, Very fast 3, Slow 1 every 2 rounds, Very slow 1 every 3, Very very slow 1 every 4. Slowed lowers it by 1 when *Automate conditions* is on. Moving is never blocked: the zones inform, the Referee decides.
+
+Optional helpers (each can be turned off in Zones Settings):
+
+- **Target's zone in the roll dialog** — target a token (hover it and press `T`) and open an attack, weapon damage or power dialog: it shows "Target Bob · medium · ~18 m" and warns when the weapon or power doesn't reach (a melee attack reaches close) or a thrown weapon goes beyond short. Attacks are not tied to a weapon, so the attack dialog also lists what the attacker has **readied** that reaches the target and what doesn't (weapons — no range counts as close —, powers with a range, the selected power of an album; unarmed is left out, it fits any attack). No penalty is applied.
+- **Free attack reminder** — in combat, when a token moves out of the close zone of an enemy, a chat note says the enemy may make a free attack if it disengaged carelessly (hidden, neutral and defeated tokens are left out).
+- **Ruler colored by rounds** — dragging a token colors its path by the rounds the move takes at its speed: green this round, yellow next round, red 3+ rounds.
+- **Zones button in the Token HUD** — the ruler icon in the left column shows the zones around the token (close green, short yellow, medium orange), measured the same way as the target's zone. Only you see them; they follow the token and go away when it is released. Gridless scenes and very large scales get rings.
+
+Distances are measured edge to edge, with the scene's grid and diagonal rule: a big token reaches further.
 
 ## Linked and unlinked tokens
 

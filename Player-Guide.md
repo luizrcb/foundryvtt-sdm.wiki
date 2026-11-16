@@ -87,6 +87,7 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 - **Life** current / maximum. Borrowed and temporary life appear when enabled. The **bed** icon next to the label is a week of rest: regain all life, fully restore one ability, or remove one burden (the Referee confirms).
 - **Dead**: when the character dies, the life card becomes a *Dead* card — click **Roll relife** to choose how they come back (body, head, jewel or shattered husk). The portrait turns grey with a skull and a red *Dead* badge sits by the name until they are back.
 - **Defense**: physical, mental and social, plus the **save target**.
+- **Speed** (right of *Defense*): how many zones you cross per round — Normal is 1 zone, Slow 1 zone every 2 rounds. Hover it for the meaning; it turns red when something slows you. Change it in Edit Mode. See [Movement and range zones](GM-Guide#movement-and-range-zones).
 - **Revenue, expense, wealth and debt**. Wealth is calculated; hover it to see cash, inventory value and total.
 
 ---
@@ -105,6 +106,8 @@ Roll dialogs show **what will be rolled** at the top (attacks, ability checks, d
 - **Ctrl + click** – blind roll to the Referee.
 
 Weapons and powers in your inventory can be rolled directly: hover the item image, it turns into a **d20** – click it.
+
+**Range:** target an enemy (hover its token and press `T`) before rolling an attack, weapon damage or power: the dialog shows which zone it is in (close, short, medium, long) and warns if your weapon or power doesn't reach. Attack dialogs also list your readied weapons and powers that reach it. The ruler icon in your token's HUD (right-click the token) shows the zones around you on the map, and dragging your token colors the path by how many rounds the move takes.
 
 ---
 

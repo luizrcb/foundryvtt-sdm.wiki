@@ -1,6 +1,6 @@
 # System Settings
 
-Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** → **When Time Fades** in the left list. The system settings are grouped into 11 menus; click a **Configure …** button to open each one.
+Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** → **When Time Fades** in the left list. The system settings are grouped into 12 menus; click a **Configure …** button to open each one.
 
 - **Client** settings are per user and per browser: each player sets their own.
 - **World** settings are shared and only the Referee can change them.
@@ -12,6 +12,7 @@ Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** →
 | [Player Permissions](#player-permissions) | world | Referee |
 | [Caravan Settings](#caravan-settings) | world | Referee |
 | [Encounter Settings](#encounter-settings) | world | Referee |
+| [Zones Settings](#zones-settings) | world | Referee |
 | [Core Rules Settings](#core-rules-settings) | world | Referee |
 | [Skills Settings](#skills-settings) | world | Referee |
 | [Baseline Settings](#baseline-settings) | world | Referee |
@@ -74,6 +75,22 @@ See also the [Caravan](Caravan) page.
 
 ---
 
+## Zones Settings
+
+How many meters each zone is and the optional helpers on the map. See [Movement and range zones](GM-Guide#movement-and-range-zones).
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Default zone scale** | On foot (book standard) | Used by scenes that don't pick their own scale (scene configuration, Grid tab). |
+| **Target's zone in the roll dialog** | on | With a token targeted, attack, damage and power dialogs show the target's zone and warn when the weapon or power doesn't reach; attacks also list what's readied that reaches. No penalty is applied. |
+| **Free attack reminder** | on | In combat, a token moving out of the close zone of an enemy posts that the enemy may make a free attack. |
+| **Ruler colored by rounds** | on | Dragging a token colors the path green (this round), yellow (next round) or red (3+ rounds) at the token's speed. |
+| **Zones button in the Token HUD** | on | A ruler button in the Token HUD shows the zones around the token, only to the user who clicked. |
+
+The **Zone scales** table below them sets where close, short and medium end, in meters, for indoors, underground, city, on foot, forest, open wilds, vehicles and sea / air. **Reset** restores the defaults.
+
+---
+
 ## Core Rules Settings
 
 | Setting | Default | What it does |
@@ -101,7 +118,7 @@ The second section of the same menu turns automations off. Data on items and act
 | **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
 | **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
 | **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
-| **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
+| **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, slowed lowers speed, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
 
 ---
 
