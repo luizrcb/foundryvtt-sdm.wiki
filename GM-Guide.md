@@ -164,15 +164,19 @@ The token status list holds the WTF conditions, taken from what the game's texts
 | Frightened | Humans test morale, animals flee |
 | Prone | Its attacks have disadvantage; melee against it advantage, ranged disadvantage |
 | Grabbed | Immobilized; a save or some work to get free |
-| Invisible | Attacks against it have disadvantage |
+| Invisible | Its attacks have advantage, attacks against it disadvantage (unless they see invisible) |
 | Petrified | Can't move or act |
 | Poisoned | Disadvantage on attacks and ability rolls |
 | Bleeding | −1 life each round until bandaged |
 | Burning | −1d4 life each round until put out |
 | Corroded | −1 defense until repaired |
 | Flying | Moves over obstacles and out of reach |
+| Hidden | Unseen until it acts: its attacks have advantage, attacks against it disadvantage (unless they see invisible); seen once it attacks |
+| Surprised | Loses its first turn; attacks against it have advantage until then |
+| Controlled | Charmed or commanded: acts as someone else orders |
+| Sees invisible | Invisible and hidden creatures get no advantage against it, and it attacks them without disadvantage. Its tokens also get Foundry's *See Invisibility* vision (invisible tokens show on the map for it) while it lasts |
 
-With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep and petrified post that they lose the turn; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules follow common tabletop conventions.
+With **Automate conditions** on (*Optional Automations*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep, petrified and surprised post that they lose the turn (surprised then ends); a hidden attacker loses Hidden when it attacks; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules follow common tabletop conventions.
 
 **Item features put conditions on.** An attack made with an item (the dialog's *With*) that hits shows a button for each condition its features cause: *blinding* (blinded, 1 round), *confusing* (confused, 1 round), *slumber* (asleep), *entangling* (grabbed, if the target's save fails), *petrifying* (petrified, if the save fails), *mad*, *heat* (burning, if flammable and the save fails) and *fearsome* (an NPC tests its morale, a character is frightened). Anyone who sees the card can press them; targets they don't own are changed by the Referee's game.
 
@@ -329,7 +333,7 @@ Any gear can hold a list of powers with the **album** feature, not only power al
 
 Options with nothing to recover are greyed out, and a chat line records what was recovered.
 
-The week of rest also **ends short-term conditions** put on the actor: stunned, confused, nauseated, slowed, weakened, blinded, deafened, frightened, prone, asleep, unconscious, grabbed, bleeding, burning and poisoned. The dialog lists them under a checkbox, ticked by default (untick it if the story keeps one), and the chat line adds "No longer: …". Dead (relife), mad (treatment), corroded (repair), petrified, invisible and flying stay, and so does any condition given by an item the actor carries. A character who only has conditions to shake off can rest too. With the API, pass `clearConditions: false` to keep them. Macros and modules can rest an actor with `game.sdm.api.rest(actorOrUuid)` (opens the dialog) or `game.sdm.api.rest(actor, { choice: 'life' })`, `{ choice: 'ability', ability: 'str' }`, `{ choice: 'burden', burdenId }`.
+The week of rest also **ends short-term conditions** put on the actor: stunned, confused, nauseated, slowed, weakened, blinded, deafened, frightened, prone, asleep, unconscious, grabbed, bleeding, burning, poisoned, hidden and surprised. The dialog lists them under a checkbox, ticked by default (untick it if the story keeps one), and the chat line adds "No longer: …". Dead (relife), mad (treatment), corroded (repair), petrified, invisible and flying stay, and so does any condition given by an item the actor carries. A character who only has conditions to shake off can rest too. With the API, pass `clearConditions: false` to keep them. Macros and modules can rest an actor with `game.sdm.api.rest(actorOrUuid)` (opens the dialog) or `game.sdm.api.rest(actor, { choice: 'life' })`, `{ choice: 'ability', ability: 'str' }`, `{ choice: 'burden', burdenId }`.
 
 **Faster recovery**: the consumables compendium has the book's restoratives — *Healing Unguent* (1d6 life), *Restorative Tonic* (1 ability point; removing a burden instead is up to you), *Medical Pack* (2d6 life or 1d3 ability points) and *Full Heal Treatment* (all life and ability points — a clinic service, weightless, bought and used in town). The portable *Full-Heal Kit* restores all missing life; the limb or organ it rebuilds is a burden you remove by hand. The rarer options (repair parasites, oldtech replacements, divine blessings, relife, augments, builder mods) are narrative. The existing *Full-Heal Kit* is the limb-regeneration item: it rebuilds a lost limb (more organs with upgrades), so removing that burden is up to you; it doesn't restore life or ability points. In a consumable's restore fields, `full` means all missing life or every ability back to full.
 
