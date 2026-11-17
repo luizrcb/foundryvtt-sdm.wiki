@@ -121,6 +121,7 @@ The second section of the same menu turns automations off. Data on items and act
 | **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
 | **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
 | **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, slowed lowers speed, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
+| **Apply damage automatically** | off | Damage rolled with a token targeted, or from the *Roll damage* button of an attack that hit, is applied to that target at once (by the Referee's game when the player doesn't own it). The card says how much went where, with an *Undo* for whoever rolled and the Referee. |
 
 ---
 
