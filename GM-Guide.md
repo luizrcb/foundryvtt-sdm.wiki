@@ -213,7 +213,7 @@ Beyond medium is long. A zone is both a range (a short-range weapon reaches the 
 
 **Feet or meters:** the *Distance unit* setting (Zones menu) is feet by default, the grid the system always used. Switching it converts every scene in feet or meters (5 ft ↔ 1.5 m, 10 ft ↔ 3 m, 15 ft ↔ 5 m, 30 ft ↔ 10 m, 60 ft ↔ 20 m; other sizes at 1 ft = 0.3 m), the zone scales table and each scene's zone numbers. The zones cover the same squares either way; only the numbers on screen change. Scenes in other units (miles, km) are left alone.
 
-**Speed** (character and NPC sheets) is zones per round: Normal 1, Fast 2, Very fast 3, Slow 1 every 2 rounds, Very slow 1 every 3, Very very slow 1 every 4. Slowed lowers it by 1 when *Automate conditions* is on. Moving is never blocked: the zones inform, the Referee decides.
+**Speed** (character and NPC sheets) is zones per round: Normal 1, Fast 2, Very fast 3, Slow 1 every 2 rounds, Very slow 1 every 3, Very very slow 1 every 4. Slowed lowers it by 1 when *Automate conditions* is on. The ruler counts distance proportionally inside each zone: a Normal token reaches the edge of short in one round, a Slow one gets halfway there in one round and all the way in two; beyond medium every further medium-sized stretch counts as one more zone. Moving is never blocked: the zones inform, the Referee decides.
 
 Optional helpers (each can be turned off in Zones Settings):
 
