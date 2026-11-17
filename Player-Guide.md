@@ -98,7 +98,7 @@ Changing the character's image or name also changes its token's image and name (
 
 ## 4. Rolling
 
-Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat.
+Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat. Roll cards show a title with what went into the roll (ability, skill, modifiers), the total with its dice (click it for the breakdown), and the outcome against the target or save target in a colored strip. The main action (Roll damage) is the filled button; Use Hero Dice sits in the card's footer. Damage cards have buttons to apply the damage to the selected tokens: full, half, double, or as healing.
 
 d20 roll dialogs (attacks, ability checks, saves, relife, group chase) have a **Bonus / penalty** row under the Modifier with the book's typical modifiers: **+1 / −1** (tiny), **+3 / −3** (moderate, as much as a skill), **+6 / −6** (significant), **+1d6 / −1d6** (random, for muddled situations) and **Adv / Dis** (advantage / disadvantage) — bonuses on the first line, penalties under them. A click fills the Modifier (or the roll mode); another click clears it. The Referee decides which applies.
 
