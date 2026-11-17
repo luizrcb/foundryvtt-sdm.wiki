@@ -129,7 +129,7 @@ The dice are spent from **your main character** (see [section 1](#1-set-your-mai
 
 **From the sheet** (click on the Hero Dice):
 
-- **Left-click** – roll Hero Dice for **healing**.
+- **Left-click** – roll Hero Dice for **healing**. The card's **Heal** button gives the life to your character (the Referee can undo it); the −N / ½ / ×2 / heal buttons apply the result to the selected tokens instead.
 - **Right-click** – spend Hero Dice **without rolling**, adding them to the shared **Bonus Hero Dice pool**. The pool is added to the next Hero Dice roll anyone makes, and then resets.
 
 Blood Dice and Tourist Dice, when enabled for a character, have their own counters and buttons.
