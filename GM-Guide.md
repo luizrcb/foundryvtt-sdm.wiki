@@ -254,7 +254,7 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 | **Usage roll to animate** (items with replenish) | Each animation is a use of the item: a usage roll (natural 13 running low, at or under the replenish score run out); an item already running low animates one last time and runs out. Like charges, that is the price: the creature comes back with full life and does not wear the item |
 | **Creature** | Life, defense, morale, bonus, damage, initiative, capacity, size (a number and its unit: the creature's own size, not how much room the item takes) and speed. **Fill from table** sets them from the table at the creature's level; if you never edited them, the first animation fills them |
 
-**Turn back into the item when the combat ends**: tick it in the Animation tab and the creature is deanimated when the combat it fights in ends.
+**Turn back into the item when the combat ends**: tick it in the Animation tab and the creature is deanimated when the combat it fights in ends. Deleting the creature's last token also turns it back into the item.
 
 **Players** can click **Ask to animate** (Animation tab or right-click the item). You get a prompt to approve; approving animates the item and you place the token.
 
