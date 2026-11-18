@@ -319,6 +319,9 @@ Items with the **area** feature have a size (small, medium, large), a **Shape** 
 - **Consumables** with an area (grenades): Use places the area first, and the tokens inside are its targets (each one asked for its save).
 - **Powers** (and each power of an album) have **Area** and **Shape**: attacks with them place the area like weapons, and the power's card has **Place area** — a card lists who is inside and has a button per token to apply the power's roll.
 - **Lingers** (gear and powers) with **Rounds**: the area stays on the map and whoever stands in it has the item's effects (not its mods, nor those it gives its bearer), following **Affects**; in combat it goes after its rounds (0: until removed). It uses the Auras automation.
+  - An effect of the item with *Damage each round* (to the tokens in its aura) hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
+- **Across**: a size of its own in feet or meters (two squares on a 5 ft grid: 10), instead of small / medium / large.
+- The power's area card has a damage and a heal button per token (a healing wave). Consumables: **Life** in an area heals everyone inside (a healing splash), **Harm** hurts them (Bystander takes its level off), effects go to each one (with saves).
 - **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Cones and lines start at the attacker. Placement snaps to square centers, corners and side midpoints (Foundry's grid snapping); hold **Shift** to place freely.
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
