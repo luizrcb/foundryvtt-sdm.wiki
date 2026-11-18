@@ -111,7 +111,7 @@ Weapons and powers in your inventory can be rolled directly: hover the item imag
 
 **Range:** target an enemy (hover its token and press `T`) before rolling an attack, weapon damage or power: the dialog shows which zone it is in (close, short, medium, long) and warns if your weapon or power doesn't reach. Attack dialogs also list your readied weapons and powers that reach it. The ruler icon in your token's HUD (right-click the token) shows the zones around you on the map, and dragging your token colors the path by how many rounds the move takes. In combat, if the path leaves an enemy's reach, the ruler warns you ("leaves Bob's reach"): moving away carelessly can give that enemy a free attack, so go around or tell the Referee you withdraw carefully. It also warns when you step into the reach of an enemy with a reach weapon: it strikes first.
 
-**Zones at a glance:** hold **Z** to see the zones around your selected token (or your character's token); let go and they disappear. Change or remove the key in the system's Client Settings menu.
+**Zones at a glance:** hold **Z** to see the zones around your selected token (or your character's token); let go and they disappear. Change or remove the key in the system's Client Settings menu; hovering the zones button in the Token HUD shows it.
 
 ---
 

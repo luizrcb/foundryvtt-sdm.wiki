@@ -226,7 +226,7 @@ Optional helpers (each can be turned off in Zones Settings):
 - **Free attack note to the Referee** (off) — on a token's own turn, moving out of an enemy's close zone whispers you that the enemy may make a free attack; once per enemy per turn, nothing for moves outside the token's turn (e.g. you repositioning NPCs).
 - **Ruler colored by rounds** — dragging a token colors its path by the rounds the move takes at its speed: green this round, yellow next round, red 3+ rounds.
 - **Zones button in the Token HUD** — the ruler icon in the left column shows the zones around the token (close green, short yellow, medium orange), measured the same way as the target's zone. Only you see them; they follow the token and go away when it is released. Gridless scenes and very large scales get rings.
-- **Show zones (hold)** — each user can hold a key (Z by default) to see the zones of their selected token, or of their main character's token on the scene; releasing it hides them. The key is set in the system's Client Settings menu (or Configure Controls); with no key it is off.
+- **Show zones (hold)** — each user can hold a key (Z by default) to see the zones of their selected token, or of their main character's token on the scene; releasing it hides them. The key is set in the system's Client Settings menu (or Configure Controls); with no key it is off. The Token HUD's zones button names the key on hover.
 
 Distances are measured edge to edge, with the scene's grid and diagonal rule: a big token reaches further.
 
