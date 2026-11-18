@@ -308,7 +308,7 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*).
 
-**Splash** (weapons): damage to the creatures next to the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all) and applies the damage to those hit; a tie gets **Sacrificed** / **No sacrifice** for you (sacrificed: it takes the damage) (Mouth of the Void: 1d6).
+**Splash** (weapons): more creatures than the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all; a tie gets **Sacrificed** / **No sacrifice** for you) and applies the damage to those hit. **Shape**: around the target (adjacent), a cone from the attacker (you place it: a cleave), a line or a cone behind the target (continuing the attack: a piercing shot, a blast through), with a size (small / medium / large or Across) and **Affects**. **Damage**: a formula, the weapon's damage or half of it. The target and the attacker are never included (Mouth of the Void: 1d6 around the target).
 
 ## Areas
 
