@@ -81,7 +81,7 @@ How far each zone reaches, in feet or meters, and the optional helpers on the ma
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Distance unit** | Feet (ft) | Feet or meters for every zone number and the scene settings; new scenes get 5 ft or 1.5 m squares. Changing it converts every scene in feet or meters and the zone numbers (5 ft ↔ 1.5 m, 30 ft ↔ 10 m…): the zones cover the same squares, only the numbers change. Numbers typed in the scales table in the same save are not kept: reopen the menu after switching. |
+| **Distance unit** | Feet (ft) | Feet or meters for every zone number and the scene settings; new scenes get 5 ft or 1.5 m squares. Changing it converts every scene in feet or meters and the zone numbers (5 ft ↔ 1.5 m, 10 ft ↔ 3 m…): the zones cover the same squares, only the numbers change. Numbers typed in the scales table in the same save are not kept: reopen the menu after switching. |
 | **Default zone scale** | Battlemap (d20) | Used by scenes that don't pick their own scale (scene configuration, Grid tab). For theater of the mind or large outdoor maps, *On foot* is the book's standard. |
 | **Target's zone in the roll dialog** | on | With a token targeted, attack, damage and power dialogs show the target's zone and warn when the weapon or power doesn't reach; a Melee attack only reaches close (beyond it the dialog says so). No penalty is applied: disadvantage is only preselected. |
 | **Free attack warning on the ruler** | on | In combat, while a token is dragged, the ruler label warns when the path leaves an enemy's close zone (any other disposition is an adversary; same disposition are allies), or enters the close zone of an adversary with reach (it strikes first). No chat message. |

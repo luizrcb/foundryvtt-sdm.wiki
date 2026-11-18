@@ -149,8 +149,8 @@ The inventory has three columns:
 Row controls:
 
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
-- **Hand icon** – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it does.
-- **Flame** – the item is lighting your token; click to put it out. Light a readied light or glowing item from the flame button on your token's HUD or the item's right-click menu.
+- **Hand icon** (readied items only) – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it does.
+- **Flame** – the item is lighting your token; click to put it out. A light source that isn't lit shows a faded flame: click it to light it (also from the flame button on your token's HUD or the item's right-click menu).
 - **Counters** (e.g. *Kills 2*) – click for +1, right-click for −1; right-click the item to reset them.
 
 Your character can also have counters of its own (Effects tab → add counter); they appear as chips under your name in the header: click for +1, right-click for −1.
@@ -160,9 +160,11 @@ Your character can also have counters of its own (Effects tab → add counter); 
 - **Arrows** – transfer the item to another actor (character or caravan).
 - **Arrow next to a container** – open/close the container.
 - Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources. A battery icon means **running low** (one use left: the next use runs it out) or **run out** (recharge or replenish it first). Hover an item to see its stats and the start of its description. A **starting kit** shows how many items are left to unpack, e.g. `(3)`.
-- A **ghost** icon marks an [animated item](GM-Guide#animated-items) that is currently a creature on the scene. If it walked away, its row is **greyed out** and it does not count weight until it comes back. You can **Ask to animate** your animated items from the right-click menu.
+- A **ghost** icon marks an [animated item](GM-Guide#animated-items) that is currently a creature on the scene. If it walked away, its row is **greyed out** and it does not count weight until it comes back. An item that can be animated shows a **faded ghost** before its charges: click it (or right-click → **Ask to animate**) to ask the Referee.
 - A **pulsing ↑ badge** on a hallmark item means it has a [level-up upgrade](#choosing-level-up-upgrades) to choose.
 - **Right-click** an item inside a container → **Remove from Container** takes it out (same as dragging it to an empty spot).
+
+**Features tab** (item sheet): the features are locked so you don't tick one by mistake; click the pencil to change them. It locks again when you click it or change tab.
 
 Drag items from the sidebar, the compendiums or the Compendium Browser onto the sheet. Drag within the sheet to reorder or to put items in containers.
 
