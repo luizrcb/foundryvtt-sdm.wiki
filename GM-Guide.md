@@ -308,13 +308,13 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*).
 
-**Splash** (weapons): damage to the creatures next to the target, once per attack that hits — a button on the attack card rolls it and applies it to each one (Mouth of the Void: 1d6).
+**Splash** (weapons): damage to the creatures next to the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all) and applies the damage to those hit; a tie gets **Sacrificed** / **No sacrifice** for you (sacrificed: it takes the damage) (Mouth of the Void: 1d6).
 
 ## Areas
 
 Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a band one square wide on its edge — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene: on foot ~3 / 10 / 30 m across, vehicles ~10 / 50 / 150 m.
 
-- **Attacks**: the attack dialog shows the area; the attack's card has **Place area**. The area follows the cursor (wheel rotates, click places, right-click or Esc cancels); cones and lines start at the attacker's token and point at the cursor. A card compares the attack with every defense inside (hit, miss, critical, force or fail) and targets the hits, so condition buttons act on them.
+- **Attacks**: the attack dialog shows the area; the attack's card has **Place area**. The area follows the cursor (wheel rotates, click places, right-click or Esc cancels); cones and lines start at the attacker's token and point at the cursor. A card compares the attack with every defense inside (hit, miss, critical, force or fail) and targets the hits, so condition buttons act on them. A tie (attack equal to the defense) gets **Sacrificed** / **No sacrifice** for you: a sacrifice makes it a hit, added to the hits and to the damage.
 - **Damage**: the area card's **Roll damage** rolls once for the whole area, on the tokens targeted when you click it (the card targets the hits; Shift+T adds or removes). With *Apply damage automatically* every token hit takes it (a line and an Undo each); otherwise a button per token hit applies its share. *Bystander* takes its level off. Hero dice on that damage correct every token.
 - **Consumables** with an area (grenades): Use places the area first, and the tokens inside are its targets (each one asked for its save).
 - **Powers** (and each power of an album) have **Area** and **Shape**: attacks with them place the area like weapons, and the power's card has **Place area** — a card lists who is inside and has a button per token to apply the power's roll.
