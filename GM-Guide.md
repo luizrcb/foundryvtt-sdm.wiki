@@ -16,7 +16,7 @@ Other Referee helpers:
 
 - **Actors tab → Create Random Character / Create Random NPC** buttons, at the top of the Actors directory.
 - **Caravan tools** – see [Caravan](Caravan).
-- **[Experience, levels and upgrades](#experience-levels-and-upgrades)** and **[Animated items](#animated-items)** – see below.
+- **[Experience, levels and upgrades](#experience-levels-and-upgrades)**, **[Animated items](#animated-items)**, **[Auras](#auras)** and **[Areas](#areas)** – see below.
 - **Clickable rewards** in journals with [Text Enrichers](Text-Enrichers) (`[[give 2 hero_dice]]`, `[[award 100xp 50cash]]`…).
 
 > 💡 Players' features act on **their assigned character first, then their selected token**. Make sure each player has a character assigned (Game Settings → Users, or see [Player Guide → Set your main character](Player-Guide#1-set-your-main-character)). As Referee you usually have no assigned character, so **select the token** before using a chat button or enricher.
@@ -288,6 +288,36 @@ Some items come to life. Give the item the **animated** feature (Features tab) a
 
 Deleting the item also removes its creature (tokens and actor), unless another item still uses it. At **0 life** the creature falls and turns back into the item automatically. A **broken** or **run out** item cannot be animated until it is repaired or recharged (right-click in the inventory). Repairing or recharging the item heals its creature back to full life. The item never gets better on its own.
 
+
+## Auras
+
+An active effect can be an **aura**: tick **Aura** on the effect's sheet (actor effects, and item effects given to the bearer). It radiates from its actor's tokens to the tokens in reach; each one inside gets a copy of the effect (marked with the aura icon, "Aura from Bob" on hover), removed when it leaves.
+
+| Option | What it does |
+|---|---|
+| **Reach** | A zone band of the scene (close, short, medium, from the scene's zone scale), or a distance of its own in the world unit |
+| **Affects** | Allies (same disposition), enemies or everyone |
+| **Applies to its actor too** | Off: the aura's own changes don't apply to its actor, only to the tokens around |
+| **Values from the source** | @actor / @item references are read on the source (the Soldier's charisma), not on the one who gets it |
+| **Stacks / Best by** | Auras with the same name that don't stack: only the best applies, by the formula (on the source) or the sum of its values |
+| **Blocked by walls**, **Only in combat**, **Show its reach**, **Color** | Walls that block movement stop it; only while its token is in a started combat; the region shown to everyone (otherwise only on the Regions layer) |
+
+Each source token gets a region (on the Regions layer) that moves with it. Your game does the work, on the scenes people are on; a hidden token radiates nothing. **Auras** can be turned off in Optional Automations, and they stay off while the Aura Effects module is active (you get a warning).
+
+**Soldier**: its *Ally Defense Bonus* is an aura — allies next to the Soldier add its charisma to their defense, the best Soldier only.
+
+**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, Mouth of the Void's *Song of the Void*, both switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*).
+
+## Areas
+
+Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, cone, line, square) and **Vehicle size**. Sizes follow the item, not the scene: on foot ~3 / 10 / 30 m across, vehicles ~10 / 50 / 150 m.
+
+- **Attacks**: the attack dialog shows the area; the attack's card has **Place area**. The area follows the cursor (wheel rotates, click places, right-click or Esc cancels); cones and lines start at the attacker's token and point at the cursor. A card compares the attack with every defense inside (hit, miss, critical, force or fail) and targets the hits, so condition buttons act on them.
+- **Damage**: the area card's **Roll damage** rolls once for the whole area. With *Apply damage automatically* every token hit takes it (a line and an Undo each); otherwise a button per token hit applies its share. *Bystander* takes its level off. Hero dice on that damage correct every token.
+- **Consumables** with an area (grenades): Use places the area first, and the tokens inside are its targets (each one asked for its save).
+- The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
+
+**Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends**: a pet item says what its pet is an expert at; the pet's roll dialog reminds the +6.
 
 ## References in active effects
 
