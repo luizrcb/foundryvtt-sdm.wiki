@@ -101,3 +101,10 @@ One button, chosen automatically:
 | Pack the crew into the caravan while travelling, keeping their tokens as they were | **Gather** (token HUD) |
 | Unpack them around the caravan when you arrive | **Deploy** (token HUD, same button) |
 | Let a player who owns the caravan do it | **Gather / Deploy** (token HUD) |
+
+## Mounts and vehicles in combat
+
+- **Ride stats**: the mount and vehicle sheet has a *Ride stats* card — life, defense, bonus and damage from the book's ride table at the ride's level (a *sentient* ride picks an NPC table and has morale). They follow the level and the ride's mods; you can edit them, and the refresh button fills them again from the table.
+- **Ride mods**: drop mods from the *Ride Mods* folder of the Mods & Effects compendium on a mount or vehicle (up to its level + 1). Mods marked *cost per capacity* cost their price × the ride's capacity.
+- **Deploy / Recall**: the Referee deploys a ride from the flag icon on its transport row, the right-click menu or its sheet, and places its token; it fights as a creature with its ride stats, size and speed. Players who own the caravan click the flag to ask the Referee. Recall it the same way or from its token HUD; tick *Recall when combat ends* on its sheet to do it automatically. At 0 life the ride is broken and goes back to the caravan: repair it before deploying it again.
+- Notched and broken rides show it on their image in the transport rows (right-click: Notched, Broken, Repair).
