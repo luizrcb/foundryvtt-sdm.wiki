@@ -310,10 +310,10 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 ## Areas
 
-Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, cone, line, square) and **Vehicle size**. Sizes follow the item, not the scene: on foot ~3 / 10 / 30 m across, vehicles ~10 / 50 / 150 m.
+Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a band one square wide on its edge — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene: on foot ~3 / 10 / 30 m across, vehicles ~10 / 50 / 150 m.
 
 - **Attacks**: the attack dialog shows the area; the attack's card has **Place area**. The area follows the cursor (wheel rotates, click places, right-click or Esc cancels); cones and lines start at the attacker's token and point at the cursor. A card compares the attack with every defense inside (hit, miss, critical, force or fail) and targets the hits, so condition buttons act on them.
-- **Damage**: the area card's **Roll damage** rolls once for the whole area. With *Apply damage automatically* every token hit takes it (a line and an Undo each); otherwise a button per token hit applies its share. *Bystander* takes its level off. Hero dice on that damage correct every token.
+- **Damage**: the area card's **Roll damage** rolls once for the whole area, on the tokens targeted when you click it (the card targets the hits; Shift+T adds or removes). With *Apply damage automatically* every token hit takes it (a line and an Undo each); otherwise a button per token hit applies its share. *Bystander* takes its level off. Hero dice on that damage correct every token.
 - **Consumables** with an area (grenades): Use places the area first, and the tokens inside are its targets (each one asked for its save).
 - **Powers** (and each power of an album) have **Area** and **Shape**: attacks with them place the area like weapons, and the power's card has **Place area** — a card lists who is inside and has a button per token to apply the power's roll.
 - **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Cones and lines start at the attacker. Placement snaps to square centers, corners and side midpoints (Foundry's grid snapping); hold **Shift** to place freely.
