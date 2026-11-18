@@ -306,7 +306,9 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Soldier**: its *Ally Defense Bonus* is an aura — allies next to the Soldier add its charisma to their defense, the best Soldier only.
 
-**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, Mouth of the Void's *Song of the Void*, both switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*).
+**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*).
+
+**Splash** (weapons): damage to the creatures next to the target, once per attack that hits — a button on the attack card rolls it and applies it to each one (Mouth of the Void: 1d6).
 
 ## Areas
 
@@ -316,10 +318,11 @@ Items with the **area** feature have a size (small, medium, large), a **Shape** 
 - **Damage**: the area card's **Roll damage** rolls once for the whole area, on the tokens targeted when you click it (the card targets the hits; Shift+T adds or removes). With *Apply damage automatically* every token hit takes it (a line and an Undo each); otherwise a button per token hit applies its share. *Bystander* takes its level off. Hero dice on that damage correct every token.
 - **Consumables** with an area (grenades): Use places the area first, and the tokens inside are its targets (each one asked for its save).
 - **Powers** (and each power of an album) have **Area** and **Shape**: attacks with them place the area like weapons, and the power's card has **Place area** — a card lists who is inside and has a button per token to apply the power's roll.
+- **Lingers** (gear and powers) with **Rounds**: the area stays on the map and whoever stands in it has the item's effects (not its mods, nor those it gives its bearer), following **Affects**; in combat it goes after its rounds (0: until removed). It uses the Auras automation.
 - **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Cones and lines start at the attacker. Placement snaps to square centers, corners and side midpoints (Foundry's grid snapping); hold **Shift** to place freely.
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
-**Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends**: a pet item says what its pet is an expert at; the pet's roll dialog reminds the +6.
+**Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
 
 ## References in active effects
 
