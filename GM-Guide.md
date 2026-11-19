@@ -317,11 +317,11 @@ Items with the **area** feature have a size (small, medium, large), a **Shape** 
 | | Small | Medium | Large |
 |---|---|---|---|
 | Circle, square (across) | 2 (4 squares) | 6 (32) | 20 (316) |
-| Ring (across, wall 1 thick) | 5 (16) | 11 (40) | 21 (80) |
+| Ring (across, wall 1 thick) | 3 (8) | 7 (24) | 13 (48) |
 | Cone (length) | 3 (7) | 6 (24) | 11 (71) |
 | Line (length, 1 wide) | 4 | 12 | 24 |
 
-Vehicle weapons: circles ~10 / 50 / 150 m across, cones and lines five times as long. **Across** replaces the length.
+Vehicle weapons: circles ~10 / 50 / 150 m across, rings three times and cones and lines five times as long. **Across** replaces the length.
 
 On square grids an area is made of squares: those it covers more than half of, or whose middle it covers (a 4 × 4 circle leaves out its corner squares). Cones and lines are fixed patterns instead (below). Any token on one of those squares is inside. Gridless and hex scenes use the shape itself and the tokens' centers.
 
