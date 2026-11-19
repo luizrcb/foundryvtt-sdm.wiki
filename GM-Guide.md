@@ -306,7 +306,9 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Soldier**: its *Ally Defense Bonus* is an aura — allies next to the Soldier add its charisma to their defense, the best Soldier only.
 
-**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*).
+**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). It works with a combat not linked to a scene too.
+
+An actor's own auras are in its **Effects** tab (they don't apply to it, but they're its to edit or delete). The **effects panel** shows the auras an actor radiates (round, dashed border) and those it receives ("Aura from …" on hover); your right-click removes an effect there, but not a received aura — it comes back while the token is inside: remove or disable the source's aura instead.
 
 **Splash** (weapons): more creatures than the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all; a tie gets **Sacrificed** / **No sacrifice** for you) and applies the damage to those hit. **Shape**: around the target (adjacent), a cone from the attacker (you place it: a cleave), a line or a cone behind the target (continuing the attack: a piercing shot, a blast through), with a size (small / medium / large or Across) and **Affects**. **Damage**: a formula, the weapon's damage or half of it. The target and the attacker are never included (Mouth of the Void: 1d6 around the target).
 
@@ -333,14 +335,34 @@ On square grids an area is made of squares: those it covers more than half of, o
 - **Powers** (and each power of an album) have **Area** and **Shape**: attacks with them place the area like weapons, and the power's card has **Place area** — a card lists who is inside and has a button per token to apply the power's roll.
   - Attacking with such a power places the area once: **Roll power** on the area card rolls the power's formula (damage or healing) with a damage and a heal button per token hit, without placing the area again. A power that rolls nothing just happens after the attack, on those hit (or everyone inside, for a save).
 - **Lingers** (gear and powers) with **Rounds**: the area stays on the map and whoever stands in it has the item's effects (not its mods, nor those it gives its bearer), following **Affects**; in combat it goes after its rounds (0: until removed). It uses the Auras automation.
-  - An effect of the item with *Damage each round* (to the tokens in its aura) hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
+  - **Damage each round** (none, the item's damage — a weapon's damage, a power's roll, a consumable's Harm — or a formula), **Also on entering** and a **Condition** with its rounds: placing the area puts a [Hazard](#hazards) on its region, with the area's save. Those it just hit aren't hit again for entering; next round they are, if still inside.
+  - An effect of the item with *Damage each round* (to the tokens in its aura) also hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
 - **Across**: a size of its own in feet or meters (two squares on a 5 ft grid: 10), instead of small / medium / large.
 - The power's area card has a damage and a heal button per token (a healing wave). Consumables: **Life** in an area heals everyone inside (a healing splash), **Harm** hurts them (Bystander takes its level off), effects go to each one (with saves).
 - **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Circles and squares always snap to grid intersections; rings to the middle of a square (around a creature), their wall closed at the diagonals so nobody slips through; the squares they cover show while you place them. Cones and lines point in one of eight directions (the nearest to the cursor) as fixed patterns, with Foundry's outline and measurements as a guide: from the side of the attacker's token when straight, from its corner when diagonal. A line is one row of squares (a staircase on the diagonal); a cone is as wide as it is far (rows of 1, 3, 3, 5, 5…; diagonal: a fan from the corner). Click places it, right-click or Esc cancels.
+- **Line of effect**: areas don't go through walls that block movement (closed doors included). A square is in the area only when nothing blocks the line from the area's origin to it: the middle of a circle, square or ring; the user's token for cones, lines and around the user. A circle centered right on a wall reaches both sides — place it one intersection over. Splashes too (around the target: no wall between them).
+- **Applying the damage**: the area card has a button per token hit (its share, Bystander and saves counted; powers also heal) and **Apply to all** / **Heal all**; what was applied stays on the card with an **Undo**. Players apply only to tokens they own; you apply to all.
 - **Draw an area** (scene controls, Tokens layer): pick a shape and a size and place it, with no item, roll or card (cones, lines and around the user start at the selected token). The same button's **Remove drawn areas** removes them (yours; the Referee removes everyone's on the scene).
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
+## Hazards
+
+**Hazard** (*Perigo*) is a region behavior for traps and damaging zones, no item needed: draw a region (Regions layer, or **Draw an area**), open it, add the **Hazard** behavior.
+
+| Setting | What it does |
+|---|---|
+| **Events** | On entering, at the start of the token's turn and/or at the start of the round |
+| **Damage** | A formula rolled each time it fires (blank: none); Bystander takes its level off |
+| **Condition** / **Condition rounds** | Put on whoever it fires on, for some rounds in combat (0: until removed) |
+| **Save** | Each one saves first (NPCs at once, characters on their request card), with the ability (or their choice) and difficulty; **Passed save**: avoids it, half damage, or the condition for 1 round. A tie gets the sacrifice buttons; hero dice correct the result |
+| **Affects** | Everyone, hostile, friendly or neutral tokens (enemies / allies: of whoever placed an item's area) |
+| **Uses** | It switches off after that many triggers (0: unlimited; a trap that fires once: 1) |
+
+In combat a token is hit at most once per round by each hazard. Your game resolves it. Lingering areas of items with damage or a condition each round get one automatically (see Areas).
+
 **Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
+
+**Defense in effects**: use `system.defense_bonus` for characters and NPCs alike (an NPC adds it to the defense you typed; its sheet shows the total beside the input). `system.mental_defense_bonus` and `system.social_defense_bonus` work on both too: NPCs, with a single defense, meet mental and social attacks with it plus those bonuses.
 
 ## References in active effects
 
