@@ -299,7 +299,7 @@ An active effect can be an **aura**: tick **Aura** on the effect's sheet (actor 
 | **Affects** | Allies (same disposition), enemies or everyone |
 | **Applies to its actor too** | Off: the aura's own changes don't apply to its actor, only to the tokens around |
 | **Values from the source** | @actor / @item references are read on the source (the Soldier's charisma), not on the one who gets it |
-| **Stacks / Best by** | Auras with the same name that don't stack: only the best applies, by the formula (on the source) or the sum of its values |
+| **Stacks / Best aura by** | When several auras with the same name reach a token and don't stack, only the one with the highest value applies: the *Best aura by* formula worked out on each aura's source (e.g. `@actor.abilities.cha.current`: the source with the most charisma wins), or, empty, the sum of the effect's change values |
 | **Light** / **Light animation** | The source token sheds light (not those who get the aura): its reach (dim to the edge, bright half), a light preset, or custom (bright / dim in spaces); its color is the aura's. It follows the aura (combat only, off, removed) |
 | **Blocked by walls**, **Only in combat**, **Show its reach**, **Color** | Walls that block movement stop it; only while its token is in a started combat; the region shown to everyone (otherwise only on the Regions layer) |
 
