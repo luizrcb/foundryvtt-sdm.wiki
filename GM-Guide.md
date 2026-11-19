@@ -307,7 +307,7 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Soldier**: its *Ally Defense Bonus* is an aura — allies next to the Soldier add its charisma to their defense, the best Soldier only.
 
-**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). It works with a combat not linked to a scene too.
+**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). It works with a combat not linked to a scene too, and leaves alone tokens at 0 life or defeated.
 
 An actor's own auras are in its **Effects** tab (they don't apply to it, but they're its to edit or delete). The **effects panel** shows the auras an actor radiates (round border: solid when it also applies to its actor, dashed when only to the others) and those it receives ("Aura from …"); hovering an aura also shows the start of its description; your right-click removes an effect there, but not a received aura — it comes back while the token is inside: remove or disable the source's aura instead.
 
@@ -342,7 +342,7 @@ On square grids an area is made of squares: those it covers more than half of, o
 - The power's area card has a damage and a heal button per token (a healing wave). Consumables: **Life** in an area heals everyone inside (a healing splash), **Harm** hurts them (Bystander takes its level off), effects go to each one (with saves).
 - **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Circles and squares always snap to grid intersections; rings to the middle of a square (around a creature), their wall closed at the diagonals so nobody slips through; the squares they cover show while you place them. Cones and lines point in one of eight directions (the nearest to the cursor) as fixed patterns, with Foundry's outline and measurements as a guide: from the side of the attacker's token when straight, from its corner when diagonal. A line is one row of squares (a staircase on the diagonal); a cone is as wide as it is far (rows of 1, 3, 3, 5, 5…; diagonal: a fan from the corner). Click places it, right-click or Esc cancels.
 - **Line of effect**: areas don't go through walls that block movement (closed doors included). A square is in the area only when nothing blocks the line from the area's origin to it: the middle of a circle, square or ring; the user's token for cones, lines and around the user. A circle centered right on a wall reaches both sides — place it one intersection over. Splashes too (around the target: no wall between them).
-- **Applying the damage**: the area card has a button per token hit (its share, Bystander and saves counted; powers also heal) and **Apply to all** / **Heal all**; what was applied stays on the card with an **Undo**. Players apply only to tokens they own; you apply to all.
+- **Applying the damage**: the area card has a button per token hit (its share, Bystander and saves counted; powers also heal) and **Apply to all** / **Heal all** (no −N / ½ / ×2 / heal row there); what was applied stays on the card with an **Undo**. Players apply only to tokens they own; you apply to all. A card with nobody inside says why when *Affects* is set ("Nobody inside (enemies only)").
 - **Draw an area** (scene controls, Tokens layer): pick a shape and a size and place it, with no item, roll or card (cones, lines and around the user start at the selected token). The same button's **Remove drawn areas** removes them (yours; the Referee removes everyone's on the scene).
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
@@ -359,7 +359,7 @@ On square grids an area is made of squares: those it covers more than half of, o
 | **Affects** | Everyone, hostile, friendly or neutral tokens (enemies / allies: of whoever placed an item's area) |
 | **Uses** | It switches off after that many triggers (0: unlimited; a trap that fires once: 1) |
 
-In combat a token is hit at most once per round by each hazard. Your game resolves it. Lingering areas of items with damage or a condition each round get one automatically (see Areas).
+In combat a token is hit at most once per round by each hazard; tokens at 0 life or defeated aren't hit. Your game resolves it. Lingering areas of items with damage or a condition each round get one automatically (see Areas).
 
 **Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
 
