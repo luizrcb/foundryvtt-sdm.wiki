@@ -153,7 +153,7 @@ Row controls:
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
 - **Hand icon** (readied items only) – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it does.
 - **Flame** – the item is lighting your token; click to put it out. A light source that isn't lit shows a faded flame: click it to light it (also from the flame button on your token's HUD or the item's right-click menu).
-  - To leave a lit item where you stand (a torch on the floor), right-click it → **Leave it here (on the map)**, or use the flame on your token's HUD. With Item Piles it becomes a pile that keeps shining and anyone can pick it up; otherwise use **Pick up** on your token's HUD when you're next to it. It comes back lit and costs nothing — only lighting it does.
+  - To leave a lit item where you stand (a torch on the floor), right-click it → **Leave it here (on the map)**, or use the flame on your token's HUD. With Item Piles it becomes a pile that keeps shining and anyone can pick it up; otherwise its image marks the spot, its row in your inventory turns grey (it weighs nothing while there), and **Pick up** on your token's HUD brings it back when you're next to it. It comes back lit and costs nothing — only lighting it does.
 - **Counters** (e.g. *Kills 2*) – click for +1, right-click for −1; right-click the item to reset them.
 
 Your character can also have counters of its own (Effects tab → add counter); they appear as chips under your name in the header: click for +1, right-click for −1.
