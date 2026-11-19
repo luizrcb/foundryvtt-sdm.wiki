@@ -312,7 +312,17 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 ## Areas
 
-Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a band one square wide on its edge — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene: on foot ~3 / 10 / 30 m across, vehicles ~10 / 50 / 150 m.
+Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a band one square wide on its edge — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene, in 1.5 m (5 ft) squares (other grid scales convert by meters):
+
+| | Small | Medium | Large |
+|---|---|---|---|
+| Circle, square, ring (across) | 2 | 6 | 20 |
+| Cone (width, length) | 30°, 3 | 60°, 6 | 90°, 11 |
+| Line (length, 1 wide) | 5 | 21 | 85 |
+
+Vehicle weapons: circles ~10 / 50 / 150 m across, cones and lines five times as long. **Across** replaces the length.
+
+On square grids an area is made of squares: those it covers more than half of, or whose middle it covers (a 4 × 4 circle leaves out its corner squares). Any token on one of those squares is inside. Gridless and hex scenes use the shape itself and the tokens' centers.
 
 - **Attacks**: rolling an attack (or a power) with an area asks you to place the area first, then rolls. The area follows the cursor (wheel rotates, click places, right-click or Esc skips placing — the card then has **Place area**); cones and lines start at the attacker's token and point at the cursor. The card compares the attack with every defense inside (hit, miss, critical, force or fail) and targets the hits, so condition buttons act on them. A tie (attack equal to the defense) gets **Sacrificed** / **No sacrifice** for you: a sacrifice makes it a hit, added to the hits and to the damage.
 - **Reposition area** on the card places the area again (the old one goes) and checks who is inside again; hero dice on the attack check everyone again with the new total.
@@ -324,7 +334,7 @@ Items with the **area** feature have a size (small, medium, large), a **Shape** 
   - An effect of the item with *Damage each round* (to the tokens in its aura) hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
 - **Across**: a size of its own in feet or meters (two squares on a 5 ft grid: 10), instead of small / medium / large.
 - The power's area card has a damage and a heal button per token (a healing wave). Consumables: **Life** in an area heals everyone inside (a healing splash), **Harm** hurts them (Bystander takes its level off), effects go to each one (with saves).
-- **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Cones and lines start at the attacker. Placement snaps to square centers, corners and side midpoints (Foundry's grid snapping); hold **Shift** to place freely.
+- **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Circles, squares and rings always snap to grid intersections, and the squares they cover show while you place them. Cones and lines leave the attacker's token from the middle of a side (straight) or a corner (diagonal) and point at the square under the cursor; the attacker's own squares are never inside.
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
 **Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
