@@ -295,11 +295,12 @@ An active effect can be an **aura**: tick **Aura** on the effect's sheet (actor 
 
 | Option | What it does |
 |---|---|
-| **Reach** | A zone band of the scene (close, short, medium, from the scene's zone scale), or a distance of its own in the world unit |
+| **Reach** | A zone band of the scene (close, short, medium, from the scene's zone scale), or a reach of its own in **spaces** (squares or hexes beyond the token's edge: 1 = the spaces next to it). It is drawn along the grid, following the scene's *Grid Diagonals* (equidistant: a square; alternating: rounder) |
 | **Affects** | Allies (same disposition), enemies or everyone |
 | **Applies to its actor too** | Off: the aura's own changes don't apply to its actor, only to the tokens around |
 | **Values from the source** | @actor / @item references are read on the source (the Soldier's charisma), not on the one who gets it |
 | **Stacks / Best by** | Auras with the same name that don't stack: only the best applies, by the formula (on the source) or the sum of its values |
+| **Light** / **Light animation** | The source token sheds light (not those who get the aura): its reach (dim to the edge, bright half), a light preset, or custom (bright / dim in spaces); its color is the aura's. It follows the aura (combat only, off, removed) |
 | **Blocked by walls**, **Only in combat**, **Show its reach**, **Color** | Walls that block movement stop it; only while its token is in a started combat; the region shown to everyone (otherwise only on the Regions layer) |
 
 Each source token gets a region (on the Regions layer) that moves with it. Your game does the work, on the scenes people are on; a hidden token radiates nothing. **Auras** can be turned off in Optional Automations, and they stay off while the Aura Effects module is active (you get a warning).
@@ -308,7 +309,7 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). It works with a combat not linked to a scene too.
 
-An actor's own auras are in its **Effects** tab (they don't apply to it, but they're its to edit or delete). The **effects panel** shows the auras an actor radiates (round, dashed border) and those it receives ("Aura from …" on hover); your right-click removes an effect there, but not a received aura — it comes back while the token is inside: remove or disable the source's aura instead.
+An actor's own auras are in its **Effects** tab (they don't apply to it, but they're its to edit or delete). The **effects panel** shows the auras an actor radiates (round border: solid when it also applies to its actor, dashed when only to the others) and those it receives ("Aura from …"); hovering an aura also shows the start of its description; your right-click removes an effect there, but not a received aura — it comes back while the token is inside: remove or disable the source's aura instead.
 
 **Splash** (weapons): more creatures than the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all; a tie gets **Sacrificed** / **No sacrifice** for you) and applies the damage to those hit. **Shape**: around the target (adjacent), a cone from the attacker (you place it: a cleave), a line or a cone behind the target (continuing the attack: a piercing shot, a blast through), with a size (small / medium / large or Across) and **Affects**. **Damage**: a formula, the weapon's damage or half of it. The target and the attacker are never included (Mouth of the Void: 1d6 around the target).
 
@@ -446,6 +447,7 @@ Readied gear with the **light** category or **glowing** (feature or category) li
 - **Cost**: lighting rolls the usage roll for items with replenish (a natural 13 = running low, at or under the score = run out; an item already running low has one use left, so lighting it runs it out with no roll) or spends one charge (running low on the last, run out at 0). Items with neither — lamps, glowing gear — light for free. The light stays on for that lighting.
 - **Powers**: a power (or an album power) with a *Light* preset other than *None* lights the caster's token when cast, until it is put out from the Token HUD flame or the Effects tab. It costs nothing beyond the cast and replaces any other light.
 - **Out**: a broken, run-out or uncharged item can't be lit; breaking it, marking it run out, unreadying or deleting it puts its light out.
+- **Leave it here**: a lit item in hand can be left on the token's square (the Token HUD light palette, or the item's right-click menu). With Item Piles it goes into a pile whose token sheds the item's light (it moves with the pile and goes with it); whoever picks it up gets it back readied and lit. Without Item Piles an ambient light marks the spot; the item stays in the inventory, marked as left (it can't be lit), and **Pick up** on the owner's token HUD, on or next to the light, removes it and brings the item back lit. Leaving and picking it up spend nothing — only lighting does.
 
 ## Counters, consumables, boosts and triggers
 
@@ -502,4 +504,5 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 - **Money** is the currency: gear whose size is in cash. Its name and image follow the *Currency name* and *Currency image* settings, also when you change them later (Item Piles keeps its own copy; the system updates it).
 - **Loot** is gear; traits and burdens can't be dropped or traded. Items stack by name, type and size unit; quantity is the item's quantity and price its cost.
 - Players looking at a merchant's item see its description.
+- An item dropped on the map keeps its effects on: an item with an aura radiates it from the pile. A pile created by dropping an item takes its dropper's disposition, so an aura for allies helps the dropper's side (change the pile token's disposition to change that).
 - Item Piles applies the system's setup the first time, and again only when the system's setup changes; what you adjust in Item Piles' own settings stays otherwise.
