@@ -316,7 +316,7 @@ Items with the **area** feature have a size (small, medium, large), a **Shape** 
 
 | | Small | Medium | Large |
 |---|---|---|---|
-| Circle, square (across) | 2 (4 squares) | 6 (32) | 20 (316) |
+| Circle, square (across) | 2 (4 squares) | 6 (32) | 10 (80) |
 | Ring (across, wall 1 thick) | 3 (8) | 7 (24) | 13 (48) |
 | Cone (length) | 3 (7) | 6 (24) | 11 (71) |
 | Line (length, 1 wide) | 4 | 12 | 24 |
