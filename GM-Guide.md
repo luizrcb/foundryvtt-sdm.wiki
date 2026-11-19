@@ -337,6 +337,7 @@ On square grids an area is made of squares: those it covers more than half of, o
   - Attacking with such a power places the area once: **Roll power** on the area card rolls the power's formula (damage or healing) with a damage and a heal button per token hit, without placing the area again. A power that rolls nothing just happens after the attack, on those hit (or everyone inside, for a save).
 - **Lingers** (gear and powers) with **Rounds**: the area stays on the map and whoever stands in it has the item's effects (not its mods, nor those it gives its bearer), following **Affects**; in combat it goes after its rounds (0: until removed). It uses the Auras automation.
   - **Damage each round** (none, the item's damage — a weapon's damage, a power's roll, a consumable's Harm — or a formula), **Also on entering** and a **Condition** with its rounds: placing the area puts a [Hazard](#hazards) on its region, with the area's save. Those it just hit aren't hit again for entering; next round they are, if still inside.
+  - **Light** (none, its reach, torch, lantern, candle, glow): the area sheds light while it lasts — reach lights up to its edge (bright to half), with the item's light color and animation when set; the presets as configured in the light settings. When it follows its user, the user's token lights up instead. Removing the area turns it off.
   - An effect of the item with *Damage each round* (to the tokens in its aura) also hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
 - **Across**: a size of its own in feet or meters (two squares on a 5 ft grid: 10), instead of small / medium / large.
 - The power's area card has a damage and a heal button per token (a healing wave). Consumables: **Life** in an area heals everyone inside (a healing splash), **Harm** hurts them (Bystander takes its level off), effects go to each one (with saves).
@@ -344,11 +345,12 @@ On square grids an area is made of squares: those it covers more than half of, o
 - **Line of effect**: areas don't go through walls that block movement (closed doors included). A square is in the area only when nothing blocks the line from the area's origin to it: the middle of a circle, square or ring; the user's token for cones, lines and around the user. A circle centered right on a wall reaches both sides — place it one intersection over. Splashes too (around the target: no wall between them).
 - **Applying the damage**: the area card has a button per token hit (its share, Bystander and saves counted; powers also heal) and **Apply to all** / **Heal all** (no −N / ½ / ×2 / heal row there); what was applied stays on the card with an **Undo**. Players apply only to tokens they own; you apply to all. A card with nobody inside says why when *Affects* is set ("Nobody inside (enemies only)").
 - **Draw an area** (scene controls, Tokens layer): pick a shape and a size and place it, with no item, roll or card (cones, lines and around the user start at the selected token). The same button's **Remove drawn areas** removes them (yours; the Referee removes everyone's on the scene).
+  - The Referee also has **Hazard** fields there: **When** (entering, turn start, round start), **Damage** (a formula), **Condition** and **Uses** (blank or 0: unlimited). With damage or a condition the area gets a [Hazard](#hazards) (affects everyone, no save; edit the behavior on the region for more).
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
 ## Hazards
 
-**Hazard** (*Perigo*) is a region behavior for traps and damaging zones, no item needed: draw a region (Regions layer, or **Draw an area**), open it, add the **Hazard** behavior.
+**Hazard** (*Perigo*) is a region behavior for traps and damaging zones, no item needed: draw a region (Regions layer, or **Draw an area**), open it, add the **Hazard** behavior — or set it right in **Draw an area**.
 
 | Setting | What it does |
 |---|---|
