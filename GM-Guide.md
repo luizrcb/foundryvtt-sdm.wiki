@@ -312,13 +312,14 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 ## Areas
 
-Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a band one square wide on its edge — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene, in 1.5 m (5 ft) squares (other grid scales convert by meters):
+Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a wall one square thick — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene, in 1.5 m (5 ft) squares (other grid scales convert by meters): the book's area table mixed with the d20 grid rules, checked against the book's numbers of targets (a few / some / many).
 
 | | Small | Medium | Large |
 |---|---|---|---|
-| Circle, square, ring (across) | 2 | 6 | 20 |
-| Cone (width, length) | 30°, 3 | 60°, 6 | 90°, 11 |
-| Line (length, 1 wide) | 5 | 21 | 85 |
+| Circle, square (across) | 2 (4 squares) | 6 (32) | 20 (316) |
+| Ring (across, wall 1 thick) | 5 (16) | 11 (40) | 21 (80) |
+| Cone (length) | 3 (7) | 6 (24) | 11 (71) |
+| Line (length, 1 wide) | 4 | 12 | 24 |
 
 Vehicle weapons: circles ~10 / 50 / 150 m across, cones and lines five times as long. **Across** replaces the length.
 
@@ -334,7 +335,8 @@ On square grids an area is made of squares: those it covers more than half of, o
   - An effect of the item with *Damage each round* (to the tokens in its aura) hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
 - **Across**: a size of its own in feet or meters (two squares on a 5 ft grid: 10), instead of small / medium / large.
 - The power's area card has a damage and a heal button per token (a healing wave). Consumables: **Life** in an area heals everyone inside (a healing splash), **Harm** hurts them (Bystander takes its level off), effects go to each one (with saves).
-- **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Circles, squares and rings always snap to grid intersections, and the squares they cover show while you place them. Cones and lines point in one of eight directions (the nearest to the cursor) as fixed patterns: from the side of the attacker's token when straight, from its corner when diagonal. A line is one row of squares (a staircase on the diagonal); a cone widens symmetrically row by row by its angle — small 3 squares, medium 22 (28 diagonal), large 121. Click places it, right-click or Esc cancels.
+- **Range**: a circle or square whose center is beyond the item's range (its zone) gets a warning, also on the card; nothing blocks it. Circles and squares always snap to grid intersections; rings to the middle of a square (around a creature), their wall closed at the diagonals so nobody slips through; the squares they cover show while you place them. Cones and lines point in one of eight directions (the nearest to the cursor) as fixed patterns, with Foundry's outline and measurements as a guide: from the side of the attacker's token when straight, from its corner when diagonal. A line is one row of squares (a staircase on the diagonal); a cone is as wide as it is far (rows of 1, 3, 3, 5, 5…; diagonal: a fan from the corner). Click places it, right-click or Esc cancels.
+- **Draw an area** (scene controls, Tokens layer): pick a shape and a size and place it, with no item, roll or card (cones, lines and around the user start at the selected token). The same button's **Remove drawn areas** removes them (yours; the Referee removes everyone's on the scene).
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
 **Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
