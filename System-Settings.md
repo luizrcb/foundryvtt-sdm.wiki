@@ -1,25 +1,15 @@
 # System Settings
 
-Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** → **When Time Fades** in the left list. The system settings are grouped into 12 menus; click a **Configure …** button to open each one.
-
-- **Client** settings are per user and per browser: each player sets their own.
-- **World** settings are shared and only the Referee can change them.
-- ⟳ means the world (or the client, for client settings) **reloads** when the value changes.
+Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** → **When Time Fades** in the left list. The system has two menus:
 
 | Menu | Scope | Who |
 |---|---|---|
 | [Client Settings](#client-settings) | client | everyone |
-| [Player Permissions](#player-permissions) | world | Referee |
-| [Caravan Settings](#caravan-settings) | world | Referee |
-| [Encounter Settings](#encounter-settings) | world | Referee |
-| [Zones Settings](#zones-settings) | world | Referee |
-| [Core Rules Settings](#core-rules-settings) | world | Referee |
-| [Skills Settings](#skills-settings) | world | Referee |
-| [Baseline Settings](#baseline-settings) | world | Referee |
-| [NPC Related Settings](#npc-related-settings) | world | Referee |
-| [Money Settings](#money-settings) | world | Referee |
-| [Audio Settings](#audio-settings) | world | Referee |
-| [System Data Settings](#system-data-settings) | world | Referee |
+| [World Settings](#world-settings) | world | Referee |
+
+- **Client** settings are per user and per browser: each player sets their own.
+- **World** settings are shared and only the Referee sees and changes them. They are one window with tabs: [Rules](#rules), [Characters](#characters), [Combat & movement](#combat--movement), [NPCs](#npcs), [Systems](#systems), [Caravan & money](#caravan--money) and [Advanced](#advanced). Each tab has sections (click a section's title to collapse it). **Save** stores every tab; **Reset** only resets the tab in view.
+- ⟳ means the world (or the client, for client settings) **reloads** when the value changes.
 
 ---
 
@@ -36,34 +26,65 @@ Each user's own preferences.
 | **Blood Dice color** ⟳ | crimson | Dice So Nice style for Blood Dice. The dice button rolls a d6 to preview it. |
 | **Tourist Dice color** ⟳ | green | Dice So Nice style for Tourist Dice. The dice button rolls a d6 to preview it. |
 | **Oracle Dice color** ⟳ | oracle | Dice So Nice style for the Dice Oracles. The dice button previews it. |
-| **Play Level Up Sound Effect** | off | Play a sound when one of your characters levels up (the sound is chosen in [Audio Settings](#audio-settings)). |
+| **Play Level Up Sound Effect** | off | Play a sound when one of your characters levels up (the sound is chosen in [World Settings → Characters](#characters)). |
 
 The dice colours only matter if the **Dice So Nice!** module is active.
 
 ---
 
-## Player Permissions
+## World Settings
+
+### Rules
+
+**Core rules**
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Enable Lucky Seven** | off | A natural **7** is highlighted so the Referee can grant a benefit or bonus, even if the roll fails. |
+| **Hero die on a natural 20** | Off | A character's natural 20 on an ability check, save or attack gives 1 Hero Die, up to the maximum: to **the roller**, or to **all players** (each player's assigned character, added by the Referee's game). Results changed by Hero Dice never give one. |
+| **Default Max Powers** ⟳ | 12 | How many powers a **power album** can store by default. Each album can override it. |
+| **Optional Hard Limit Rule** ⟳ | on | Caps the total bonus that can be added to a d20 roll. |
+| **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
+| **Default Hero Dice** ⟳ | d6 | Hero Dice size for every character that does not set its own (d4, d6, d8, d10, d12 or d20). |
+| **Healing House Rule** | off | When rolling Hero Dice for **healing**, roll twice and keep the highest result. |
+
+**Skills**
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Skill Rank Increment** ⟳ | 3 | Bonus per skill rank (Trained = +3, Expert = +6, …). Individual skills can use custom steps. |
+| **Use extra skill ranks** ⟳ | off | Adds a 4th and a 5th skill rank. |
+
+### Characters
+
+**Baselines** — starting values for **new characters**.
+
+| Setting | Default |
+|---|---|
+| **Initial Save Value** ⟳ (target number for saving throws) | 13 |
+| **Base Defense** ⟳ (physical) | 7 |
+| **Base Mental Defense** ⟳ | 7 |
+| **Base Social Defense** ⟳ | 7 |
+| **Base Item Slots** ⟳ | 7 |
+| **Base Trait Slots** ⟳ | 7 |
+| **Base Burden Slots** ⟳ | 20 |
+
+**Player permissions**
 
 | Setting | Default | What it does |
 |---|---|---|
 | **Can reroll character** ⟳ | on | Shows the **reroll character** button (recycle icon) in the title bar of character sheets for players. The Referee always has it. |
 | **Can drag pet items to scene** | on | Players can drag **pet** items from their sheet onto the scene to place the pet's token. |
 
----
-
-## Caravan Settings
-
-See also the [Caravan](Caravan) page.
+**Audio**
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Count Crew Weight** ⟳ | on | The crew's weight is shown as **Passengers** in the Cargo tab and uses caravan inventory slots. |
-| **Enable integration with the calendar modules** | off | Links the caravan date, week and month to **Calendaria** or **Seasons & Stars**. The date, weeks and month fields in the caravan header become read-only and follow the calendar. |
-| **Automate Caravan Transport** | on | Caravan **capacity** and **speed** are calculated from the mounts and vehicles in the *Mounts & Vehicles* tab, and those header fields become read-only. Off: you set them by hand. |
+| **Level Up Sounds Effect** | system sound | The sound played when a character levels up (for users who turned on *Play Level Up Sound Effect* in their [Client Settings](#client-settings)). |
 
----
+### Combat & movement
 
-## Encounter Settings
+**Encounter**
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -71,11 +92,10 @@ See also the [Caravan](Caravan) page.
 | **Group Players with Friendly Tokens on Group Initiative** | on | Player characters and friendly tokens roll initiative as one group. |
 | **Reroll Group Initiatives Every Round** | on | Group initiative is rolled again at the start of each round. |
 | **Initiative Formula** ⟳ | `2d6 + @abilities.agi.current + @initiative_bonus` | Initiative roll for characters. |
-| **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Initiative roll for NPCs. Also shown in [NPC Related Settings](#npc-related-settings). |
+| **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, slowed lowers speed, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
+| **Apply damage automatically** | off | Damage rolled with a token targeted, or from the *Roll damage* button of an attack that hit, is applied to that target at once (by the Referee's game when the player doesn't own it). The card says how much went where, with an *Undo* for whoever rolled and the Referee. |
 
----
-
-## Zones Settings
+**Movement & range zones**
 
 How far each zone reaches, in feet or meters, and the optional helpers on the map. See [Movement and range zones](GM-Guide#movement-and-range-zones).
 
@@ -91,23 +111,30 @@ How far each zone reaches, in feet or meters, and the optional helpers on the ma
 
 The **Zone scales** table below them sets where close, short and medium end, in the distance unit, for battlemap (d20), indoors, underground, forest, on foot, mounted, vehicles, ships and air / fast craft. **Reset** restores the defaults.
 
----
+### NPCs
 
-## Core Rules Settings
+**NPC settings**
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Enable Lucky Seven** | off | A natural **7** is highlighted so the Referee can grant a benefit or bonus, even if the roll fails. |
-| **Hero die on a natural 20** | Off | A character's natural 20 on an ability check, save or attack gives 1 Hero Die, up to the maximum: to **the roller**, or to **all players** (each player's assigned character, added by the Referee's game). Results changed by Hero Dice never give one. |
-| **Default Max Powers** ⟳ | 12 | How many powers a **power album** can store by default. Each album can override it. |
-| **Optional Hard Limit Rule** ⟳ | on | Caps the total bonus that can be added to a d20 roll. |
-| **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
-| **Default Hero Dice** ⟳ | d6 | Hero Dice size for every character that does not set its own (d4, d6, d8, d10, d12 or d20). |
-| **Healing House Rule** | off | When rolling Hero Dice for **healing**, roll twice and keep the highest result. |
+| **Base Morale Formula** ⟳ | `2d6` | Morale roll for NPCs. |
+| **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
+| **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Initiative roll for NPCs. |
+| **NPC extras: special attacks / oddities / powers / possessions table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
 
-### Optional Automations
+**NPC generator**
 
-The second section of the same menu turns automations off. Data on items and actors is kept and comes back when an option is turned on again.
+| Setting | Default | What it does |
+|---|---|---|
+| **NPC variability (generator)** | none | Default variability in the NPC generator: low (life ±10%, ±1 to defense, bonus and morale) or high (life ±25%, ±2, damage die one step up or down), plus an optional archetype. The NPC keeps this individual profile on top of its table, also when it levels up. None hides these options. |
+| **Unlinked NPC token variability** | none | Unlinked tokens of NPCs without a profile roll their own when placed on a scene. NPCs with a profile are individuals: their tokens copy them. Hold **Shift** while dropping to skip it. |
+| **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
+| **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
+| **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
+
+### Systems
+
+Switches for optional systems. Data on items and actors is kept and comes back when a system is turned on again.
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -116,42 +143,11 @@ The second section of the same menu turns automations off. Data on items and act
 | **Counters** | on | Items and actors keep counters. Off: counters are hidden and not reset automatically (values are kept). |
 | **Damage boost** | on | Weapons can be boosted by paying a resource. Off: the boost section and roll option are hidden, mandatory boosts aren't paid (item settings are kept). |
 | **Item lights** | on | Gear with the light category or glowing lights its bearer's token, and powers can create light. Off: nothing lights a token, the light controls are hidden everywhere (Token HUD, menus, item and power sheets, the *Light presets* table) and lights that are on go out (item settings are kept). |
-| **NPC variability (generator)** | none | Default variability in the NPC generator: low (life ±10%, ±1 to defense, bonus and morale) or high (life ±25%, ±2, damage die one step up or down), plus an optional archetype. The NPC keeps this individual profile on top of its table, also when it levels up. None hides these options. |
-| **Unlinked NPC token variability** | none | Unlinked tokens of NPCs without a profile roll their own when placed on a scene. NPCs with a profile are individuals: their tokens copy them. Hold **Shift** while dropping to skip it. |
-| **Random archetype on unlinked NPC tokens** | off | Those tokens also get a random archetype. |
-| **NPC extras in the generator** | on | The NPC generator offers rolled extras. Off: the option is hidden. |
-| **NPCs with natural light enter lit** | on | An NPC with a light trait is lit when its token is placed (needs Item lights). |
-| **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, slowed lowers speed, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
-| **Apply damage automatically** | off | Damage rolled with a token targeted, or from the *Roll damage* button of an attack that hit, is applied to that target at once (by the Referee's game when the player doesn't own it). The card says how much went where, with an *Undo* for whoever rolled and the Referee. |
+| **Auras** | on | Effects can radiate from their token as auras. Off: no aura applies (the aura settings on effects are kept). |
 
----
+**Light presets**
 
-## Skills Settings
-
-| Setting | Default | What it does |
-|---|---|---|
-| **Skill Rank Increment** ⟳ | 3 | Bonus per skill rank (Trained = +3, Expert = +6, …). Individual skills can use custom steps. |
-| **Use extra skill ranks** ⟳ | off | Adds a 4th and a 5th skill rank. |
-
----
-
-## Baseline Settings
-
-Starting values for **new characters**.
-
-| Setting | Default |
-|---|---|
-| **Initial Save Value** ⟳ (target number for saving throws) | 13 |
-| **Base Defense** ⟳ (physical) | 7 |
-| **Base Mental Defense** ⟳ | 7 |
-| **Base Social Defense** ⟳ | 7 |
-| **Base Item Slots** ⟳ | 7 |
-| **Base Trait Slots** ⟳ | 7 |
-| **Base Burden Slots** ⟳ | 20 |
-
-### Light presets
-
-The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle* and *glow* presets light a token (for [light items and light powers](GM-Guide#light-from-items)). For each: bright and dim radius (grid squares), color, color intensity, animation, speed and animation intensity. *Custom* lights keep their own settings. The table is hidden while **Item lights** (Core Rules) is off. Lights already lit keep their look until they are put out and lit again. **Reset** restores the defaults.
+Under the switches, a **Light presets** table shows: how the *torch*, *lantern*, *candle* and *glow* presets light a token (for [light items and light powers](GM-Guide#light-from-items)). For each: bright and dim radius (grid squares), color, color intensity, animation, speed and animation intensity. *Custom* lights keep their own settings. The table is hidden while **Item lights** (above) is off. Lights already lit keep their look until they are put out and lit again. **Reset** restores the defaults.
 
 | Preset | Bright / dim | Color | Animation |
 |---|---|---|---|
@@ -160,20 +156,17 @@ The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle
 | Candle | 1 / 2 | #ffb15c | torch (speed 4, intensity 3) |
 | Glow | 4 / 8 | #bfe3ff | pulse (speed 2, intensity 2) |
 
----
+### Caravan & money
 
-## NPC Related Settings
+**Caravan** — see also the [Caravan](Caravan) page.
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Base Morale Formula** ⟳ | `2d6` | Morale roll for NPCs. |
-| **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
-| **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Same setting as in [Encounter Settings](#encounter-settings). |
-| **NPC extras: special attacks / oddities / powers / possessions table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
+| **Count Crew Weight** ⟳ | on | The crew's weight is shown as **Passengers** in the Cargo tab and uses caravan inventory slots. |
+| **Enable integration with the calendar modules** | off | Links the caravan date, week and month to **Calendaria** or **Seasons & Stars**. The date, weeks and month fields in the caravan header become read-only and follow the calendar. |
+| **Automate Caravan Transport** | on | Caravan **capacity** and **speed** are calculated from the mounts and vehicles in the *Mounts & Vehicles* tab, and those header fields become read-only. Off: you set them by hand. |
 
----
-
-## Money Settings
+**Money**
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -181,17 +174,7 @@ The same menu has a **Light presets** table: how the *torch*, *lantern*, *candle
 | **Currency image** | system coin icon | Image for new cash items. Changing it updates the money that still has the old image, and the Item Piles currency. |
 | **Currency Weight** ⟳ | standard | How much space cash takes: **standard** – €250 = 1 stone; **weightless** – cash takes no item slots; **single stone** – every cash item takes 1 stone. |
 
----
-
-## Audio Settings
-
-| Setting | Default | What it does |
-|---|---|---|
-| **Level Up Sounds Effect** | system sound | The sound played when a character levels up (for users who turned on *Play Level Up Sound Effect* in their [Client Settings](#client-settings)). |
-
----
-
-## System Data Settings
+### Advanced
 
 | Setting | Default | What it does |
 |---|---|---|
