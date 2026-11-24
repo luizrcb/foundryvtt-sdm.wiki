@@ -212,3 +212,7 @@ The first time a Referee loads a new world with this system, a few **core Foundr
 - **Left-click release** on, **chat bubbles pan** off, **token auto-rotate** off.
 
 You can change them back afterwards in the Core settings; they are not applied again.
+
+### Grid Diagonals
+
+The system's default for Foundry's core **Grid Diagonals** setting (*Configure Settings → Core*) is **Alternating 1 / 2 / 1**: diagonal steps count 1, 2, 1, 2… squares (5 / 10 / 5 ft). It is only a default: worlds that picked a value keep it. Range zones, the ruler and movement, auras, lines on a perfect diagonal and the area range warning follow whichever rule is set; circles, squares, rings and cones keep their round shapes (true distance).
