@@ -316,7 +316,7 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 An actor's own auras are in its **Effects** tab (they don't apply to it, but they're its to edit or delete). The **effects panel** shows the auras an actor radiates (round border: solid when it also applies to its actor, dashed when only to the others) and those it receives ("Aura from …"); hovering an aura also shows the start of its description; your right-click removes an effect there, but not a received aura — it comes back while the token is inside: remove or disable the source's aura instead.
 
-**Splash** (weapons): more creatures than the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all; a tie gets **Sacrificed** / **No sacrifice** for you) and applies the damage to those hit. **Shape**: around the target (adjacent), a cone from the attacker (you place it: a cleave), a line or a cone behind the target (continuing the attack: a piercing shot, a blast through), with a size (small / medium / large or Across) and **Affects**. **Damage**: a formula, the weapon's damage or half of it. The target and the attacker are never included (Mouth of the Void: 1d6 around the target).
+**Splash** (weapons): more creatures than the target, once per attack, hit or miss — a button on the attack card compares the attack with each one's defense (natural 1 misses all, natural 20 hits all; a tie gets **Sacrificed** / **No sacrifice** for you) and applies the damage to those hit. Before anything is rolled its squares show on the map and a dialog lists who it reaches (hit, tie, miss): confirm or cancel; the damage lands once the dice finish rolling. **Shape**: around the target (adjacent), a cone from the attacker (you place it: a cleave), a line or a cone behind the target (continuing the attack: a piercing shot, a blast through), with a size (small / medium / large or Across) and **Affects**. **Damage**: a formula, the weapon's damage or half of it. The target and the attacker are never included (Mouth of the Void: 1d6 around the target).
 
 ## Areas
 
@@ -361,15 +361,15 @@ On square grids an area is made of squares: those it covers more than half of, o
 | Setting | What it does |
 |---|---|
 | **Events** | On entering, at the start of the token's turn and/or at the start of the round |
-| **Damage** | A formula rolled each time it fires (blank: none); Bystander takes its level off |
+| **Damage** | A formula rolled each time it fires (blank: none); Bystander takes its level off. The roll goes to the chat for you only (3D dice); right-click the message → *Reveal to everyone* to show it |
 | **Condition** / **Condition rounds** | Put on whoever it fires on, for some rounds in combat (0: until removed) |
 | **Save** | Each one saves first (NPCs at once, characters on their request card), with the ability (or their choice) and difficulty; **Passed save**: avoids it, half damage, or the condition for 1 round. A tie gets the sacrifice buttons; hero dice correct the result |
 | **Affects** | Everyone, hostile, friendly or neutral tokens (enemies / allies: of whoever placed an item's area) |
 | **Uses** | It switches off after that many triggers (0: unlimited; a trap that fires once: 1) |
 
-In combat a token is hit at most once per round by each hazard; tokens at 0 life or defeated aren't hit. Your game resolves it. Lingering areas of items with damage or a condition each round get one automatically (see Areas).
+It fires every time one of its events happens, until its uses run out. In combat a token is hit at most once per round by each hazard; outside combat every entry hits again. Tokens at 0 life or defeated aren't hit. Your game resolves it. Lingering areas of items with damage or a condition each round get one automatically (see Areas).
 
-**Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level. **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
+**Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level (NPCs have temporary life too: on their sheet when on, on the token's life bar and in the Token HUD). **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
 
 **Defense in effects**: use `system.defense_bonus` for characters and NPCs alike (an NPC adds it to the defense you typed; its sheet shows the total beside the input). `system.mental_defense_bonus` and `system.social_defense_bonus` work on both too: NPCs, with a single defense, meet mental and social attacks with it plus those bonuses.
 
@@ -527,6 +527,8 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 
 **Mods with triggers**: an item mod (an effect with *Is Item Mod*) can carry its own roll triggers; while it is installed and enabled they work as the item's, so an "on hit" mod works on whatever weapon it's put on. Atrophic (1 ability damage, the attacker chooses), Stunning (stunned 1 round, save), Crippling (slowed, save) and Saboteur (prone, hard save) are set up. Set them in the mod's effect sheet, **Triggers** tab: the same editor as the item's.
 
+**Seeing an item's mods**: mod effects have a puzzle-piece mark in the item's and the actor's Effects tabs (hover: a mod or a hallmark upgrade, off, the start of its description). On the item sheet the installed-mods track names the mod in each slot (hover) and lists the mods under it (click one to open it; hallmark upgrades dashed, switched-off ones struck through). Mods gained as hallmark upgrades open to their description in the hallmark's list.
+
 **Single-use and caught powers**: a power (in an album or as an item) can be marked **Single use** (an hourglass marks it in the inventory — on an album, when it holds one — and on the cards that cast it or attack with it); after it is used, its user is asked to remove it (from the album, or the power item is deleted). The chat card of a cast power has a **Catch** handle: drag it onto an item with an album (e.g. the Dead God Tooth) to store the power; caught powers arrive single use.
 
 ## Summoning
@@ -540,7 +542,7 @@ The **Summon** action (roll triggers, mod triggers and consumable Use actions) b
 - **Nearby / by hand**: nearby takes the nearest free squares around the summoner (not through walls, not on other tokens); by hand places each one (right-click skips it).
 - **Gone at 0 life**: they leave when the summoner drops to 0 life.
 
-A power summons with a *Power* trigger on *Always* (or on a result); a consumable with a Use action. The summoner needs a token on the scene. Your game makes the creatures (you must be connected): each NPC is copied once per level into a **Summons** folder, and its tokens are unlinked, on the summoner's side and owned by the summoner's players. In a running fight they join it and roll initiative. The card lists who came, with **Target** and **Dismiss all**; the Token HUD of a summoned token has **Dismiss** (you, and the players who own it or its summoner). Costs use what the item already has: uses, charges, the power's cost, a trigger cost.
+A power summons with a *Power* trigger on *Always* (or on a result); a consumable with a Use action. The summoner needs a token on the scene. Your game makes the creatures (you must be connected): each NPC is copied once per level into a **Summons** folder, and its tokens are unlinked, on the summoner's side and owned by the summoner's players. Change the NPC and the next summon brings its copy up to date (stats, token, items, effects). Summoned creatures carry a *Summoned* effect with its own icon (on the token, in the Effects tab and the effects panel: by whom, with what, how long) and a mark next to their name on the sheet. In a running fight they join it and roll initiative. The card lists who came and the rolls for how many and the level, with **Target** and **Dismiss all**; the Token HUD of a summoned token has **Dismiss** (you, and the players who own it or its summoner). Costs use what the item already has: uses, charges, the power's cost, a trigger cost.
 
 ## Item Piles
 

@@ -129,6 +129,8 @@ Hero Dice are shown on the sheet (current / maximum).
    - **Decrease** – suppress the result (dice floor at 1 and never explode).
 3. The Hero Dice result is posted and your Hero Dice are reduced.
 
+**Initiative**: every initiative card of the round (your group's roll, the enemies', a single roll) has **Use Hero Dice** until the round's first turn ends — raise yours, or lower theirs with *Decrease*. The new total goes to everyone that roll set (a group keeps its order), and the tracker re-sorts.
+
 The **Use Hero Dice** button stays on the latest Hero Dice result: you (or another player) can spend more on it, and the new dice act on the dice as the previous ones left them.
 
 **Natural 20** (if the Referee turns it on): a natural 20 on an ability check, save or attack gives a Hero Die — to you, or to every player's character — up to the maximum. The card says "+1 hero die".
