@@ -107,6 +107,8 @@ Roll dialogs show **what will be rolled** at the top (attacks, ability checks, d
 - **Shift + click** – roll immediately, skipping the dialog. (The client setting *Reverse Shift key* inverts this: rolls skip the dialog by default and Shift opens it.)
 - **Ctrl + click** – blind roll to the Referee.
 
+Messages that not everyone sees say so: **Blind** (only the Referee sees the result), **Referee only** or **Private** — in a card's title, or next to the sender's name on other messages. Public messages show nothing.
+
 Weapons and powers in your inventory can be rolled directly: hover the item image, it turns into a **d20** – click it.
 
 **Range:** target an enemy (hover its token and press `T`) before rolling an attack, weapon damage or power: the dialog shows which zone it is in (close, short, medium, long) and warns if your weapon or power doesn't reach. Attack dialogs also list your readied weapons and powers that reach it. The ruler icon in your token's HUD (right-click the token) shows the zones around you on the map, and dragging your token colors the path by how many rounds the move takes. In combat, if the path leaves an enemy's reach, the ruler warns you ("leaves Bob's reach"): moving away carelessly can give that enemy a free attack, so go around or tell the Referee you withdraw carefully. It also warns when you step into the reach of an enemy with a reach weapon: it strikes first.

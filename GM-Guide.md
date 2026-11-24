@@ -436,6 +436,7 @@ Casting a power costs **power cost × level** (the character's *Power Cost*, 2 b
 
 - The cast dialog shows the cost, with **Pay the cost** (ticked; untick to track it by hand) and a small field per ability for the **ability points** to spend — any abilities, in any mix (1 point = 1 life). Life pays the rest, temporary life first. If life can't cover the rest, or an ability doesn't have those points, the cast is cancelled with a warning and nothing is spent.
 - Casting with Shift (no dialog) pays it all with life; if life isn't enough, use the dialog to add ability points.
+- **Attacking with a power** (a power, power trait or album power chosen in the attack dialog's *With*) casts it: the cost is paid on the attack, hit or miss, with the same cost box in the attack dialog (shown while a power is chosen). **Roll power** on that attack's card (or its hero dice result) then costs nothing more; overcharging there pays only the difference.
 - Life can drop to **0**: the defeat roll opens right after the cast.
 - A chat line says what was paid. NPCs don't pay.
 - The dialog warns in red when casting is dangerous: a power marked dangerous, a cost above the caster's level, or (when only overcharging is) an overcharge cost above it. The warning shows even with power cost automation off.
