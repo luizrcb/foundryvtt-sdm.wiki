@@ -84,7 +84,7 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 
 ### Life, defense and money
 
-- **Life** current / maximum. Borrowed and temporary life appear when enabled. The **bed** icon next to the label is a week of rest: regain all life, fully restore one ability, or remove one burden (the Referee confirms).
+- **Life** current / maximum. Borrowed and temporary life appear when enabled. On the map, temporary life is a blue segment after life on the token's life bar; the Token HUD has a small blue box to change it (a number sets it, +N / −N changes it), and the combat tracker shows it as "+N". The **bed** icon next to the label is a week of rest: regain all life, fully restore one ability, or remove one burden (the Referee confirms).
 - **Dead**: when the character dies, the life card becomes a *Dead* card — click **Roll relife** to choose how they come back (body, head, jewel or shattered husk). The portrait turns grey with a skull and a red *Dead* badge sits by the name until they are back.
 - **Defense**: physical, mental and social, plus the **save target**.
 - **Speed** (right of *Defense*): how many zones you cross per round — Normal is 1 zone, Slow 1 zone every 2 rounds. Hover it for the meaning; it turns red when something slows you. Change it in Edit Mode. See [Movement and range zones](GM-Guide#movement-and-range-zones).
@@ -128,6 +128,10 @@ Hero Dice are shown on the sheet (current / maximum).
    - **Increase** – boost the result;
    - **Decrease** – suppress the result (dice floor at 1 and never explode).
 3. The Hero Dice result is posted and your Hero Dice are reduced.
+
+The **Use Hero Dice** button stays on the latest Hero Dice result: you (or another player) can spend more on it, and the new dice act on the dice as the previous ones left them.
+
+**Natural 20** (if the Referee turns it on): a natural 20 on an ability check, save or attack gives a Hero Die — to you, or to every player's character — up to the maximum. The card says "+1 hero die".
 
 The dice are spent from **your main character** (see [section 1](#1-set-your-main-character)). Tourist Dice, when enabled, can be spent the same way.
 
@@ -183,7 +187,8 @@ Open it from the **book** button in the sheet title bar, or with **Shift+B** (ch
 - Search by name, description, features and categories.
 - Filters in the sidebar; active filters appear as chips above the results (click **×** to remove one, or **Clear filters**).
 - **Sort by** name, cost, size or source.
-- **Click** a card to open the item, **drag** it onto a sheet to add it, **right-click** to view or share it in the chat.
+- Search runs when you press **Enter**, click the search button or leave the field (not while typing).
+- **Click** a card to open the item, **drag** it onto a sheet to add it, **right-click** to view or share it in the chat. The Referee's right-click also has **Add to selected token**: name, image and a price (the item's cost, editable; empty is free) taken from that actor's cash.
 
 ---
 

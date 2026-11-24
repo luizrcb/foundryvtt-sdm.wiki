@@ -98,6 +98,7 @@ The **Zone scales** table below them sets where close, short and medium end, in 
 | Setting | Default | What it does |
 |---|---|---|
 | **Enable Lucky Seven** | off | A natural **7** is highlighted so the Referee can grant a benefit or bonus, even if the roll fails. |
+| **Hero die on a natural 20** | Off | A character's natural 20 on an ability check, save or attack gives 1 Hero Die, up to the maximum: to **the roller**, or to **all players** (each player's assigned character, added by the Referee's game). Results changed by Hero Dice never give one. |
 | **Default Max Powers** ⟳ | 12 | How many powers a **power album** can store by default. Each album can override it. |
 | **Optional Hard Limit Rule** ⟳ | on | Caps the total bonus that can be added to a d20 roll. |
 | **Hard Limit Value** ⟳ | 13 | The maximum bonus on d20 rolls when the hard limit rule is on. |
