@@ -610,6 +610,8 @@ A power summons with a *Power* trigger on *Always* (or on a result); a consumabl
 
 ## Token Action HUD and the item API
 
-**Token Action HUD SDM** (0.7.0 or later) has an **Item actions** group in the inventory: the item's usage roll, add / remove a charge, recharge, recharge with a hero die, animate / deanimate (players: request), deploy / recall a ride and the hallmark upgrade. Item rows are marked when single use, lit or upgradable, and consumables show what their Use does on hover.
+**Token Action HUD SDM** (0.7.0 or later) has an **Item actions** group in the inventory: the item's usage roll, add / remove a charge, recharge, recharge with a hero die, animate / deanimate (players: request), deploy / recall a ride and the hallmark upgrade. Item rows are marked when single use, lit, upgradable or giving the current form (a paw), and consumables show what their Use does on hover. From 0.8.0, a **Forms** group (Inventory) ends the current form or takes one of the actor's forms; existing HUD layouts may need *Reset layout* to show it.
 
 Modules and macros get the same through `game.sdm.api.items`: `actions(item)` (a list of `{ id, label, icon, run }`), `markers(item)` (`{ singleUse, lit, upgrade, form }`) and `describeUse(item)` (the Use tooltip text).
+
+Forms through `game.sdm.api.forms`: `current(actor)` (`{ effect, name, img }` or null), `available(actor)` (the switched-off form effects it can take), `take(effect)` and `end(actor)`.
