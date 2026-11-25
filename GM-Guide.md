@@ -412,6 +412,13 @@ A change value in an active effect (on an item or on the actor) can use values f
 
 **Errors.** A reference that can't be resolved is left as it is (Foundry does not apply that change) and the browser console shows the effect, the reference and a hint.
 
+## Compendium powers
+
+- **Levels** follow the books, the newest edition first (Vastlands Guidebook, then the Magitecnica Codex, then UVG 2e): the UVG 2e and Magitecnica Codex 2 powers are level 2. A power you convert from an OSR spell takes **twice the spell's level** (a cantrip is 1): Fireball (3) → Pyreball 6, Hold Person (2) → Hlod Person 4.
+- **Roll** and **Overcharge roll** hold dice only (`1d8`, `2d4x` for exploding dice, `{2d4,2d4,2d4}` for three at once, `@level + 2`); a power with no overcharge roll can't be overcharged from the roll dialog.
+- **Areas from their text**, resolved by attack against each defense: Pyreball (a circle 10 across), Yellow Cloud (a 9 m square) and Green Haven (a 7 m circle), both lingering, Thornstone Obelisk (a ring around the tree), Cut the Sky and Gem Bomb (small circles). The area doesn't grow when overcharged; Across is in the world's unit (meters).
+- **Weapon's Eternal Purpose** (Vastlands Guidebook): its six powers are in the *Weapon Trait* folder — Sense Allegiance, Viridian Sun, Caustic Purification, Lay In Wires, Cut the Sky, Ha-Ka-Ba Short Circuit (level 2, short, one, instant).
+
 ## Powers on regular items
 
 Any gear can hold a list of powers with the **album** feature, not only power albums:
