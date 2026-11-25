@@ -174,7 +174,7 @@ The token status list holds the WTF conditions, taken from what the game's texts
 | Hidden | Unseen until it acts: its attacks have advantage, attacks against it disadvantage (unless they see invisible); seen once it attacks |
 | Surprised | Loses its first turn; attacks against it have advantage until then |
 | Controlled | Charmed or commanded: acts as someone else orders |
-| Sees invisible | Invisible and hidden creatures get no advantage against it, and it attacks them without disadvantage. Its tokens also get Foundry's *See Invisibility* vision (invisible tokens show on the map for it) while it lasts |
+| Sees invisible | Invisible and hidden creatures get no advantage against it, and it attacks them without disadvantage. Its tokens also get Foundry's *See Invisibility* vision (invisible tokens show on the map for it) while it lasts. A [vision](#vision-from-effects) sense that perceives the invisible counts the same, within its range |
 
 With **Automate conditions** on (*World Settings → Combat & movement*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep, petrified and surprised post that they lose the turn (surprised then ends); a hidden attacker loses Hidden when it attacks; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules follow common tabletop conventions.
 
@@ -313,6 +313,8 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 **Soldier**: its *Ally Defense Bonus* is an aura — allies next to the Soldier add its charisma to their defense, the best Soldier only.
 
 **Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). It works with a combat not linked to a scene too, and leaves alone tokens at 0 life or defeated.
+
+**Heal each turn** (any effect): life at the start of each of its actor's turns in combat — a formula (`1d6`, `@actor.level`) rolled by your game, the life card naming the effect. **Not while** lists conditions that stop it that turn (the chat says so). It doesn't heal at 0 life or defeated. *Regenerates* (NPC extras): 1d6 each turn, not while burning or corroded.
 
 An actor's own auras are in its **Effects** tab (they don't apply to it, but they're its to edit or delete). The **effects panel** shows the auras an actor radiates (round border: solid when it also applies to its actor, dashed when only to the others) and those it receives ("Aura from …"); hovering an aura also shows the start of its description; your right-click removes an effect there, but not a received aura — it comes back while the token is inside: remove or disable the source's aura instead.
 
@@ -474,7 +476,7 @@ Foundry's effects can't change a token, so the **Vision** tab of an effect (any 
 |---|---|
 | **Vision mode** | Basic, darkvision, monochromatic, tremorsense or light amplification (blank: the token's own) |
 | **Range (spaces)** | How far the tokens see, in squares or hexes (blank: their own range) |
-| **Senses** | Feel tremors, sense invisibility, see all, sense all — up to the range, or the whole scene when there is none |
+| **Senses** | Feel tremors, sense invisibility, see all, sense all — up to the range, or the whole scene when there is none. Sense invisibility, see all and sense all also count in attacks like *Sees invisible*: no disadvantage attacking an invisible or hidden creature within the range, and no advantage for it against this one (feel tremors doesn't: flying or still creatures) |
 
 While the effect is on, your game gives its actor's tokens (linked: on every scene) that vision; when no effect gives any, each token gets its own sight and senses back. Several at once: the longest range wins, with its mode, and the senses add up. A form can take its NPC's token vision (*Takes its* → **vision**). Seeing the invisible is the *Sees invisible* condition (it also changes rolls). Compendium: Dark-Vision Goggles (darkvision, 12 spaces, while readied), Twilight Shades (light amplification, 12), Octarine Oil (Use: light amplification and sense invisibility, removed by hand), Eerie Sense (sense all, 6), Alter Self (*Low-Light Vision*: switch it on in the Effects tab when the wizard picks it).
 
