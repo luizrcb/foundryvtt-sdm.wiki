@@ -135,6 +135,8 @@ Hero Dice are shown on the sheet (current / maximum).
 
 The **Use Hero Dice** button stays on the latest Hero Dice result: you (or another player) can spend more on it, and the new dice act on the dice as the previous ones left them.
 
+**Save requests**: when something lets you save against a condition, a card asks you to roll, with a button per ability (★ the suggested one) and a difficulty list (Standard by default). If the Referee says the save is easier or harder, pick it in the list before you roll; the save card shows the difficulty you rolled at.
+
 **Natural 20** (if the Referee turns it on): a natural 20 on an ability check, save or attack gives a Hero Die — to you, or to every player's character — up to the maximum. The card says "+1 hero die".
 
 The dice are spent from **your main character** (see [section 1](#1-set-your-main-character)). Tourist Dice, when enabled, can be spent the same way.
