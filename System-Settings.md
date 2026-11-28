@@ -27,6 +27,8 @@ Each user's own preferences.
 | **Tourist Dice color** ⟳ | green | Dice So Nice style for Tourist Dice. The dice button rolls a d6 to preview it. |
 | **Oracle Dice color** ⟳ | oracle | Dice So Nice style for the Dice Oracles. The dice button previews it. |
 | **Play Level Up Sound Effect** | off | Play a sound when one of your characters levels up (the sound is chosen in [World Settings → Characters](#characters)). |
+| **Lasting effects** | on | Loops for lingering areas and rings for visible auras, on your screen (heavier on weak machines). See [Visual effects](GM-Guide#visual-effects). |
+| **Effect intensity** | Full | *Full*; *Reduced* (no damage flashes, no aura rings); *Off*. Sounds follow Sequencer's own settings. |
 
 The dice colours only matter if the **Dice So Nice!** module is active.
 
@@ -144,6 +146,9 @@ Switches for optional systems. Data on items and actors is kept and comes back w
 | **Damage boost** | on | Weapons can be boosted by paying a resource. Off: the boost section and roll option are hidden, mandatory boosts aren't paid (item settings are kept). |
 | **Item lights** | on | Gear with the light category or glowing lights its bearer's token, and powers can create light. Off: nothing lights a token, the light controls are hidden everywhere (Token HUD, menus, item and power sheets, the *Light presets* table) and lights that are on go out (item settings are kept). |
 | **Auras** | on | Effects can radiate from their token as auras. Off: no aura applies (the aura settings on effects are kept). |
+| **Visual effects** | on when Sequencer is active | Attacks, powers, areas, consumables, hazards and auras animate with Sequencer and Automated Animations. Off: nothing plays, also with the modules installed (visual settings are kept. See [Visual effects](GM-Guide#visual-effects)). |
+| **Play misses** | on | A missed attack plays Automated Animations' miss version. |
+| **Condition filters** | off | Token Magic FX filters for a few conditions: outline for invisible/hidden, distortion for confused/mad, flames for burning, fumes for poisoned/nauseated, red glow for bleeding. Needs Token Magic FX; the active Referee applies them. |
 
 **Light presets**
 

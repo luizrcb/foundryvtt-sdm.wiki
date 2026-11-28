@@ -365,6 +365,26 @@ On square grids an area is made of squares: those it covers more than half of, o
   - The Referee also has **Hazard** fields there: **When** (entering, turn start, round start), **Damage** (a formula), **Condition** and **Uses** (blank or 0: unlimited). With damage or a condition the area gets a [Hazard](#hazards) (affects everyone, no save; edit the behavior on the region for more).
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
+## Visual effects
+
+Optional. With **Sequencer** and **Automated Animations** active, attacks, powers, area attacks, consumables, splashes, hazards, lingering areas, auras, damage and healing, deploy/recall and left lights animate by themselves. **JB2A** (free or Patreon) supplies the animations. Without those modules nothing loads or plays, and the system plays exactly as before.
+
+**Install** — Add-on Modules: Sequencer, JB2A (free), Automated Animations. Optional: **PSFX — Peri's Sound Effects** (free sounds) and **Token Magic FX** (condition filters).
+
+**Presets** — On the Referee's first load with AA, *Add WTF animations* offers to merge the system's presets into AA's global menu (Settings → Configure Settings → *Add WTF animations* runs it again). It adds 260 entries for the compendium's weapons, powers, consumables, acting gadgets and areas, with English and Portuguese names; entries the Referee already has or changed are kept. Every power and acting gadget has a hand-picked animation. After compendium changes, `npm run build:animations` rebuilds the pack and `tools/animation-review.csv`. AA's own menus (the *Automated Animations* button on an item sheet, or its global menu) change any animation.
+
+**Theme** — Items have a **Visual theme** (fire, cold, acid, poison, electric, radiant, necrotic, psychic, void, healing, physical, tech, nature). Empty: guessed from the item's name, description and categories. The theme chooses the animation and sound; a lingering area or an aura can name its own Sequencer **Animation** path in its sheet.
+
+**Areas** — An area is one animation over it, not one per square. Circle, square and ring go through AA with the area's shape; cones, lines and around-the-user get one Sequencer burst.
+
+**Sounds** — With **PSFX** active, weapons swing and shoot, powers cast, areas burst, splashes hit, damage and healing sound, and deploy/recall, lights and auras have their own sounds. **Sequencer's own** per-player *Enable sounds* and *Sound volume* control them. Without PSFX everything is silent.
+
+**Condition filters** — Optional (off) and needs **Token Magic FX**: outline for invisible/hidden, distortion for confused/mad, flames for burning, fumes for poisoned/nauseated, red glow for bleeding. The active Referee's game applies them.
+
+**Client options** — *Lasting effects* (area loops and aura rings; heavier on weak machines) and *Effect intensity* (full, reduced — no damage flashes, no aura rings — or off) are in Client Settings. *Play misses* (world) plays AA's miss version.
+
+**For macros** — Every moment is announced as a Foundry hook on the game where it resolved: `sdm.attack`, `sdm.power`, `sdm.use`, `sdm.splash`, `sdm.areaPlaced`, `sdm.areaRemoved`, `sdm.hazard`, `sdm.damageApplied`, `sdm.auraEnter`, `sdm.auraLeave`, `sdm.deploy`, `sdm.recall`, `sdm.lightLeft`, `sdm.lightPickedUp` (payloads: actor, token, item, targets, hits, region, message…). `game.sdm.api.visuals.importPresets()` merges the pack again.
+
 ## Hazards
 
 **Hazard** (*Perigo*) is a region behavior for traps and damaging zones, no item needed: draw a region (Regions layer, or **Draw an area**), open it, add the **Hazard** behavior — or set it right in **Draw an area**.
