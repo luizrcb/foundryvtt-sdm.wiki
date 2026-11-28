@@ -377,6 +377,8 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Areas** — An area is one animation over it, not one per square. Circle, square and ring go through AA with the area's shape; cones, lines and around-the-user get one Sequencer burst.
 
+**Generic attacks** — Unarmed attacks and NPC attacks without a weapon or power item get a standard animation by attack type: close (unarmed strike), ranged, fantascience (energy), oldtech (bullet) and magitech (laser). Magielectronic weapons use the tech look.
+
 **Sounds** — With **PSFX** active, weapons swing and shoot, powers cast, areas burst, splashes hit, damage and healing sound, and deploy/recall, lights and auras have their own sounds. **Sequencer's own** per-player *Enable sounds* and *Sound volume* control them. Without PSFX everything is silent.
 
 **Condition filters** — Optional (off) and needs **Token Magic FX**: outline for invisible/hidden, distortion for confused/mad, flames for burning, fumes for poisoned/nauseated, red glow for bleeding. The active Referee's game applies them.
