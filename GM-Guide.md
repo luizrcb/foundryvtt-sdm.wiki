@@ -385,7 +385,7 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Client options** — *Lasting effects* (area loops and aura rings; heavier on weak machines) and *Effect intensity* (full, reduced — no damage flashes, no aura rings — or off) are in Client Settings. *Play misses* (world) plays AA's miss version.
 
-**For macros** — Every moment is announced as a Foundry hook on the game where it resolved: `sdm.attack`, `sdm.power`, `sdm.use`, `sdm.splash`, `sdm.areaPlaced`, `sdm.areaRemoved`, `sdm.hazard`, `sdm.damageApplied`, `sdm.auraEnter`, `sdm.auraLeave`, `sdm.deploy`, `sdm.recall`, `sdm.lightLeft`, `sdm.lightPickedUp`, `sdm.noosphereEnter`, `sdm.noosphereLeave`, `sdm.summon`, `sdm.dismiss` (payloads: actor, token, item, targets, hits, region, message…). `game.sdm.api.visuals.importPresets()` merges the pack again.
+**For macros** — Every moment is announced as a Foundry hook on the game where it resolved: `sdm.attack`, `sdm.power`, `sdm.use`, `sdm.damage`, `sdm.splash`, `sdm.areaPlaced`, `sdm.areaRemoved`, `sdm.hazard`, `sdm.damageApplied`, `sdm.auraEnter`, `sdm.auraLeave`, `sdm.deploy`, `sdm.recall`, `sdm.lightLeft`, `sdm.lightPickedUp`, `sdm.noosphereEnter`, `sdm.noosphereLeave`, `sdm.summon`, `sdm.dismiss` (payloads: actor, token, item, targets, hits, region, message…). `game.sdm.api.visuals.importPresets()` merges the pack again.
 
 ## Hazards
 
