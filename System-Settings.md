@@ -185,6 +185,8 @@ Under the switches, a **Light presets** table shows: how the *torch*, *lantern*,
 | Setting | Default | What it does |
 |---|---|---|
 | **Display Categories tab in Item sheets** ⟳ | off | **Use at your own discretion.** Shows a *Categories* tab on item sheets (Referee only) to classify items for the Compendium Browser. Meant for maintaining compendium data. |
+| **Display Visual theme in Item sheets** | on | Shows the *Visual theme* field on gear, trait and power sheets. Off for tables that don't use per-item looks. See [Visual effects](GM-Guide#visual-effects). |
+| **Display Sound in Item sheets** | on | Shows the *Sound* field (a PSFX path) on those sheets. |
 
 ---
 
