@@ -206,7 +206,7 @@ It is applied wherever damage lands, once: the damage card's buttons and right-c
 
 Consumables use them: **Targets** (in the *Use* section) takes one or more tags, and a Use only reaches targets with one of them — the others are named in a warning and left alone, and with nobody left nothing is used (no dose, no charge, nothing spent). Healmachine is for machines, Injectable Fodder for pack animals and Synthetic Blood for vampires.
 
-**Where tags act**: a consumable's **Targets** (who it is for) and **Except** (who it never reaches, even among those); an item's *Damage against* (the multiplier applies against a target with the tag); a roll trigger's **Targets**; an aura's **Affects → Tags** and an area's **Only tags** (the hazard a lingering area leaves on its region keeps them). For macros, `game.sdm.api.tags` has `of(actor)`, `hasAny(actor, tags)`, `label(slug)` and `vocabulary()`.
+**Where tags act**: a consumable's **Targets** (who it is for) and **Except** (who it never reaches, even among those); an item's *Damage against* (the multiplier applies against a target with the tag); a roll trigger's **Targets**; an aura's **Affects → Tags** and an area's **Only tags** (the hazard a lingering area leaves on its region keeps them). For macros, `game.sdm.api.tags` has `of(actor)`, `hasAny(actor, tags)`, `label(slug)` and `vocabulary()`. In the compendium: the *Zunkwaffel Wandgun*'s knockout only hits the undead, the *Control Choke* reaches humans (never wizards) and the *Portable EM Pulser* golems and synthetics.
 
 ## Movement and range zones
 
