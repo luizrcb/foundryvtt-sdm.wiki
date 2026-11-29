@@ -383,6 +383,8 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Condition filters** — Optional (off) and needs **Token Magic FX**: outline for invisible/hidden, distortion for confused/mad, flames for burning, fumes for poisoned/nauseated, red glow for bleeding. The active Referee's game applies them.
 
+**Troubleshooting** — *Add WTF animations* has **Test animation** (selected token) to check AA → JB2A → Sequencer in one click. `game.sdm.api.visuals.status()` reports modules, settings, imported entries, broken/missing paths and the last error.
+
 **Client options** — *Lasting effects* (area loops and aura rings; heavier on weak machines) and *Effect intensity* (full, reduced — no damage flashes, no aura rings — or off) are in Client Settings. *Play misses* (world) plays AA's miss version.
 
 **For macros** — Every moment is announced as a Foundry hook on the game where it resolved: `sdm.attack`, `sdm.power`, `sdm.use`, `sdm.damage`, `sdm.splash`, `sdm.areaPlaced`, `sdm.areaRemoved`, `sdm.hazard`, `sdm.damageApplied`, `sdm.auraEnter`, `sdm.auraLeave`, `sdm.deploy`, `sdm.recall`, `sdm.lightLeft`, `sdm.lightPickedUp`, `sdm.noosphereEnter`, `sdm.noosphereLeave`, `sdm.summon`, `sdm.dismiss` (payloads: actor, token, item, targets, hits, region, message…). `game.sdm.api.visuals.importPresets()` merges the pack again.
