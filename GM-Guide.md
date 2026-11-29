@@ -206,6 +206,8 @@ It is applied wherever damage lands, once: the damage card's buttons and right-c
 
 Consumables use them: **Targets** (in the *Use* section) takes one or more tags, and a Use only reaches targets with one of them — the others are named in a warning and left alone, and with nobody left nothing is used (no dose, no charge, nothing spent). Healmachine is for machines, Injectable Fodder for pack animals and Synthetic Blood for vampires.
 
+**Where tags act**: a consumable's **Targets** (who it is for) and **Except** (who it never reaches, even among those); an item's *Damage against* (the multiplier applies against a target with the tag); a roll trigger's **Targets**; an aura's **Affects → Tags** and an area's **Only tags** (the hazard a lingering area leaves on its region keeps them). For macros, `game.sdm.api.tags` has `of(actor)`, `hasAny(actor, tags)`, `label(slug)` and `vocabulary()`.
+
 ## Movement and range zones
 
 The book measures distance in zones, not squares: **close** (here, melee), **short** (there, 1 round to reach), **medium** (over there, 2 rounds) and **long** (off-stage, 3+ rounds — reaching it is a chase, see *Group Chase*). How far a zone reaches depends on the scene, so the system keeps **zone scales**:
@@ -317,7 +319,7 @@ An active effect can be an **aura**: tick **Aura** on the effect's sheet (actor 
 | Option | What it does |
 |---|---|
 | **Reach** | A zone band of the scene (close, short, medium, from the scene's zone scale), or a reach of its own in **spaces** (squares or hexes beyond the token's edge: 1 = the spaces next to it). It is drawn along the grid, following the scene's *Grid Diagonals* (equidistant: a square; alternating: rounder) |
-| **Affects** | Allies (same disposition), enemies or everyone |
+| **Affects** | Allies (same disposition), enemies or everyone; and **Tags**: only the tokens with one of them (a holy aura and the undead) |
 | **Applies to its actor too** | Off: the aura's own changes don't apply to its actor, only to the tokens around |
 | **Values from the source** | @actor / @item references are read on the source (the Soldier's charisma), not on the one who gets it |
 | **Stacks / Best aura by** | When several auras with the same name reach a token and don't stack, only the one with the highest value applies: the *Best aura by* formula worked out on each aura's source (e.g. `@actor.abilities.cha.current`: the source with the most charisma wins), or, empty, the sum of the effect's change values |
@@ -343,7 +345,7 @@ An actor's own auras are in its **Effects** tab (they don't apply to it, but the
 
 ## Areas
 
-Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a wall one square thick — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set) and **Vehicle size**. Sizes follow the item, not the scene, in 1.5 m (5 ft) squares (other grid scales convert by meters): the book's area table mixed with the d20 grid rules, checked against the book's numbers of targets (a few / some / many).
+Items with the **area** feature have a size (small, medium, large), a **Shape** (circle, square, cone, line, ring — a wall one square thick — or around the user — a burst around its token, nothing to place), **Affects** (everyone, enemies only, allies only — by disposition, so no friendly fire when set), **Only tags** (just the creatures with one of them, for a blast against the undead) and **Vehicle size**. Sizes follow the item, not the scene, in 1.5 m (5 ft) squares (other grid scales convert by meters): the book's area table mixed with the d20 grid rules, checked against the book's numbers of targets (a few / some / many).
 
 | | Small | Medium | Large |
 |---|---|---|---|
@@ -598,7 +600,7 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 | `(@item.counters.doses.value)d4` | Consumable **life** |
 | `1 + @overcharged` | Trigger **summon** count: one more when the power was overcharged (`@overcharged` is 1 then, else 0; any trigger formula) |
 
-**Roll triggers** (gear, traits and burdens, Effects tab): what happens on a roll result. The chat card lists the ones that fire. Rolls not tied to an item (attacks, saves, ability checks, defeat) check the actor's readied gear and all its traits and burdens.
+**Roll triggers** (gear, traits and burdens, Effects tab): what happens on a roll result. The chat card lists the ones that fire. **Targets** (under the trigger) limits it to targets with one of those [creature tags](#damage-types-resistances-and-tags) — a hit against the undead — and leaves it out otherwise. Rolls not tied to an item (attacks, saves, ability checks, defeat) check the actor's readied gear and all its traits and burdens.
 
 - **Roll:** *Attack* (the attacker's readied gear, traits and burdens are checked; pick which attacks fire it — any, melee, ranged, fantascience or oldtech — and **From**, by what the attack is made with (the attack dialog's **With**): *from this item* (default: on a weapon or power, attacks made with it or with nothing chosen; on other gear, traits and burdens, any attack), *from any item*, *from the item…* (one item, by its identifier) or *unarmed* (Unarmed Damage). So a trait can fire on "a ranged attack with the Rifle" or "an unarmed melee attack"), *Save* or *Ability check* (any ability, or one), *Defeat*, *Damage* (that item's damage roll), *Power* (a power item's roll; on an album, optionally only the power with that name — attacks too: an attack trigger with a power name fires only for attacks made with the album while that power is selected), *Usage roll* (that item's usage roll, wherever it happens) *Counter* (one of the item's own counters, or one of **the character's** counters — traits, burdens and readied gear can watch those) or *Charges* (the item's charges). Conditions — value =, ≥, ≤, *full* (its maximum), *empty* (0), *goes up*, *goes down*, *changes*: *value =* fires when the value lands on the number, *≥* and *≤* fire on every change while they are true (tick **once** to fire only when they become true), *full* and *empty* when they are reached, and the other three on every change. Tick **× change** to multiply the trigger's add and spend actions by how much it changed (+2 kills → +2 charges).
 - **From** (damage, power and usage rolls): *this item* (the default), *any item* on the same actor, or *one item*, picked from the actor's items. A trait or a readied item can then react to another item's rolls, e.g. a trait that fires on Blood Drinker's damage. Items are found by their name, so the trigger keeps working on copies and in compendiums; triggers on other gear only fire while it is readied (traits and burdens always).
