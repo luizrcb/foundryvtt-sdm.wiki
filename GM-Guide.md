@@ -190,6 +190,22 @@ With **Automate conditions** on (*World Settings → Combat & movement*, off by 
 
 **Ending conditions.** Remove them in the Token HUD, by a trigger's Condition action set to *take off*, by a consumable's **Cures** (see *Counters, consumables, boosts and triggers*), or with a week of rest (short-term ones).
 
+## Damage types, resistances and tags
+
+**Damage types** are optional. A weapon's **Damage** row, a power's **Roll formula** row and an NPC's own **Damage** (in its header) each have a **Type**: blunt, slashing, piercing, fire, cold, electric, acid, radiant, necrotic, psychic. Empty is the default and changes nothing — no type is checked against the target. A weapon or a power also has **Ignores** (none, resistances, immunities, or both): a blade that cuts through resistances still stops at an immunity, and the other way round.
+
+The type shows on the damage card and on an area's card, in the *Roll damage* button and the attack dialog's *With* list ("Goblin Cleaver (short, 1d8, Slashing)"), in the line of what was applied ("4 fire damage applied to Goblin (Half)"), in the NPC's own damage in that list ("Damage (1d8 Slashing)") and on the caravan crew's damage. How it looks and sounds is in [Visual effects](#visual-effects).
+
+**Resistances** are set on the item — Effects tab, gear while readied and traits — and on active effects: four rows, **Immune**, **Minimum**, **Half** and **Double**, each a list of damage types and groups. Groups cover several types: **physical** (blunt, slashing, piercing) and **energy** (fire, cold, electric, acid). *Minimum* is the roll's minimum: 1 per die plus the fixed bonuses (2d6+3 is 5). When more than one applies to a type the most protective wins — Immune > Minimum > Half > Double.
+
+Actors have no resistances of their own: an actor resists what its readied gear, its traits and its effects say (the older `resistant` feature, with a type in its value, still counts as Half). The attack card's *Resistances* chip lists them; there is no field on the sheet.
+
+It is applied wherever damage lands, once: the damage card's buttons and right-click menu, an area's buttons and *Apply to all*, damage applied automatically, an aura's *Damage each round*, a lingering area, a hazard and a splash. The order is the multiplier first (½, ×2, critical), then the resistance, then Bystander's level. The line of what was applied says the type and the mode, and the **Undo** gives back exactly what was applied.
+
+**Creature tags** are what an actor is: machine, animal, vampire, undead, ghost, plant, robot, ooze… On the character and NPC sheets they sit under the name (the whole width of the sheet); on a trait they are in its header. Type a tag and press Enter; the list offers 256 known tags in six axes — nature, body, state, material, culture, role — alphabetical in the game's language, and any other word is kept as typed. A trait's tags count for whoever bears it: they show in italics on the actor and are removed only from the trait. On a character sheet the tags are read only in play mode; **edit mode** adds and removes them. The trait and NPC sheets are editable for their owner.
+
+Consumables use them: **Targets** (in the *Use* section) takes one or more tags, and a Use only reaches targets with one of them — the others are named in a warning and left alone, and with nobody left nothing is used (no dose, no charge, nothing spent). Healmachine is for machines, Injectable Fodder for pack animals and Synthetic Blood for vampires.
+
 ## Movement and range zones
 
 The book measures distance in zones, not squares: **close** (here, melee), **short** (there, 1 round to reach), **medium** (over there, 2 rounds) and **long** (off-stage, 3+ rounds — reaching it is a chase, see *Group Chase*). How far a zone reaches depends on the scene, so the system keeps **zone scales**:
@@ -313,7 +329,7 @@ Each source token gets a region (on the Regions layer) that moves with it. Your 
 
 **Soldier**: its *Ally Defense Bonus* is an aura — allies next to the Soldier add its charisma to their defense, the best Soldier only.
 
-**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). It works with a combat not linked to a scene too, and leaves alone tokens at 0 life or defeated.
+**Damage each round** (any effect): a formula dealt at the start of each combat round, either to the tokens in its aura (Glowing Skeleton's *Radiant Bones*, switched on by hand) or to the last foe its actor attacked, hit or miss (*Irresistible*). Its **Damage type** says what it is (blank: the type of the item the effect is on); each target resists it on its own. It works with a combat not linked to a scene too, and leaves alone tokens at 0 life or defeated.
 
 **Active while** (any effect): *always*, *hurt* (below max life), *below half life* or *at 0 life*; otherwise the effect doesn't apply, and it comes back by itself as life changes (Rockblood: double defense below half life).
 
@@ -352,7 +368,7 @@ On square grids an area is made of squares: those it covers more than half of, o
 - **Powers** (and each power of an album) have **Area** and **Shape**: attacks with them place the area like weapons, and the power's card has **Place area** — a card lists who is inside and has a button per token to apply the power's roll.
   - Attacking with such a power places the area once: **Roll power** on the area card rolls the power's formula (damage or healing) with a damage and a heal button per token hit, without placing the area again. A power that rolls nothing just happens after the attack, on those hit (or everyone inside, for a save).
 - **Lingers** (gear and powers) with **Rounds**: the area stays on the map and whoever stands in it has the item's effects (not its mods, nor those it gives its bearer), following **Affects**; in combat it goes after its rounds (0: until removed). It uses the Auras automation.
-  - **Damage each round** (none, the item's damage — a weapon's damage, a power's roll, a consumable's Harm — or a formula), **Also on entering** and a **Condition** with its rounds: placing the area puts a [Hazard](#hazards) on its region, with the area's save. Those it just hit aren't hit again for entering; next round they are, if still inside.
+  - **Damage each round** (none, the item's damage — a weapon's damage, a power's roll, a consumable's Harm — or a formula), **Also on entering** and a **Condition** with its rounds: placing the area puts a [Hazard](#hazards) on its region, with the area's save and the item's damage type (so a fire wall burns less on something that resists fire). Those it just hit aren't hit again for entering; next round they are, if still inside.
   - **Light** (none, its reach, torch, lantern, candle, glow): the area sheds light while it lasts — reach lights up to its edge (bright to half), with the item's light color and animation when set; the presets as configured in the light settings. When it follows its user, the user's token lights up instead. Removing the area turns it off.
   - An effect of the item with *Damage each round* (to the tokens in its aura) also hurts whoever is in the lingering area at the start of each round: a wall of fire (a line or ring), burning ground. **Follows the user** ties the area to its user's token (a blessing around you).
 - **Across**: a size of its own in feet or meters (two squares on a 5 ft grid: 10), instead of small / medium / large.
@@ -362,7 +378,7 @@ On square grids an area is made of squares: those it covers more than half of, o
 - **Line of effect**: areas don't go through walls that block movement (closed doors included). A square is in the area only when nothing blocks the line from the area's origin to it: the middle of a circle, square or ring; the user's token for cones, lines and around the user. A circle centered right on a wall reaches both sides — place it one intersection over. Splashes too (around the target: no wall between them).
 - **Applying the damage**: the area card has a button per token hit (its share, Bystander and saves counted; powers also heal) and **Apply to all** / **Heal all** (no −N / ½ / ×2 / heal row there); what was applied stays on the card with an **Undo**. Players apply only to tokens they own; you apply to all. A card with nobody inside says why when *Affects* is set ("Nobody inside (enemies only)").
 - **Draw an area** (scene controls, Tokens layer): pick a shape and a size (it remembers your last shape, size, width and color; **Color** picks the area's color, your user color the first time) and place it, with no item, roll or card (cones, lines and around the user start at the selected token). The same button's **Remove drawn areas** removes them (yours; the Referee removes everyone's on the scene).
-  - The Referee also has **Hazard** fields there: **When** (entering, turn start, round start), **Damage** (a formula), **Condition** and **Uses** (blank or 0: unlimited). With damage or a condition the area gets a [Hazard](#hazards) (affects everyone, no save; edit the behavior on the region for more).
+  - The Referee also has **Hazard** fields there: **When** (entering, turn start, round start), **Damage** (a formula), **Damage type**, **Condition** and **Uses** (blank or 0: unlimited). With damage or a condition the area gets a [Hazard](#hazards) (affects everyone, no save; edit the behavior on the region for more).
 - The area stays on the map: **Remove area** on the card, or delete it on the Regions layer. Players' areas are created by them (the *Create Regions* permission, on by default for players) or by your game.
 
 ## Visual effects
@@ -375,7 +391,9 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Per-item look and sound** — Besides the theme, an item's sheet has a **Sound** field (a PSFX path; empty: its theme/weapon sound; typing suggests PSFX's own paths, and any path still works). An item's **Visual theme** is the source of truth: with one set, the system plays its theme cast/impact (and its area's theme burst) and does not hand the item to AA, so a preset can't override it; the Sound field still wins over the theme's sound. With no theme, AA's preset plays, else a theme guessed from the name (homebrew items and album powers included). Gear, traits and powers have both fields; the Referee can hide them in World Settings → Advanced.
 
-**Theme** — Items have a **Visual theme** (fire, cold, acid, poison, electric, radiant, necrotic, psychic, void, healing, physical, tech, nature); powers have one too (Pyreball says fire). Empty: guessed from the item's name, description and categories, in English and Portuguese names alike. The theme chooses the animation and sound; a lingering area or an aura can name its own Sequencer **Animation** path in its sheet.
+**Theme** — Items have a **Visual theme** (fire, cold, acid, poison, electric, radiant, necrotic, psychic, void, healing, physical, tech, nature); powers have one too (Pyreball says fire). Empty: the item's [damage type](#damage-types-resistances-and-tags) when it has a look of its own (a gun typed radiant, a mace typed electric — the physical types keep the weapon's look), else guessed from the item's categories, name and description, in English and Portuguese names alike. An area, an aura and a lasting effect take the type of the item they came from. The theme chooses the animation and sound; a lingering area or an aura can name its own Sequencer **Animation** path in its sheet.
+
+**When damage animates** — Once, when the damage is applied, never on the roll: an item's own damage, an area's share (each token it was applied to), an aura's damage each round, a lingering area, a hazard and a splash. Rolling damage only rolls dice and posts the card.
 
 **Areas** — An area is one animation over it, not one per square, masked to the placed region so it stops at the area's edge. Circle, square and ring go through AA with the area's shape; cones, lines and around-the-user get one Sequencer burst.
 
@@ -399,6 +417,7 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 |---|---|
 | **Events** | On entering, at the start of the token's turn and/or at the start of the round |
 | **Damage** | A formula rolled each time it fires (blank: none); Bystander takes its level off. The roll goes to the chat for you only (3D dice); right-click the message → *Reveal to everyone* to show it |
+| **Damage type** | What that damage is (blank: no type). Whoever resists it takes less — see [Damage types, resistances and tags](#damage-types-resistances-and-tags). A lingering item area takes its item's type |
 | **Condition** / **Condition rounds** | Put on whoever it fires on, for some rounds in combat (0: until removed) |
 | **Save** | Each one saves first (NPCs at once, characters on their request card), with the ability (or their choice) and difficulty; **Passed save**: avoids it, half damage, or the condition for 1 round. A tie gets the sacrifice buttons; hero dice correct the result |
 | **Affects** | Everyone, hostile, friendly or neutral tokens (enemies / allies: of whoever placed an item's area) |
@@ -555,7 +574,7 @@ More consumable fields, all optional:
 | **Goes on** | Its effects go on an **item** instead of the targets: anything, a weapon, armor, a machine or a small item, picked among the targets' items on Use. They change that item (oil on a blade, a charm on armor) and last *Effects last* (rounds with combat, minutes to weeks with world time; blank: the effect's own, or until removed); their roll triggers work as the item's | — |
 | **Not used up** | Use spends only what it costs — Harm, a usage roll, charges or uses — never the item itself | Field Glove |
 | **On the user only** | Its targets are the user, whoever is targeted | Field Glove |
-| **Meant for** | Who it is for, shown when used as a reminder; not checked | Healmachine (machines), Injectable Fodder (pack animals) |
+| **Targets** | Who it is for, by [creature tags](#damage-types-resistances-and-tags): only targets with one of them are reached, the others are named in a warning, and with nobody left nothing is used or spent | Healmachine (machines), Injectable Fodder (pack animals), Synthetic Blood (vampires) |
 | **Overdose** | A condition (or one of the item's effects, which then isn't one of its normal effects) the target saves against once it took more than the free doses in the period (per day, per week, or ever); the save's ability and difficulty; **escalating** makes each dose beyond one step harder. Doses are counted on each target | You Go (petrified: easy save from the 2nd can a day, then harder), Injectable Fodder (carnivorous zombie: easy save past one dose a week) |
 | **Roll table** | Drop a table: it is drawn every time the item is used | strange beliefs, vision dreams |
 | **Effects last** | Rounds, minutes, hours, days or weeks: the copied effects are removed when that time passes (game time or combat turns). An effect with its own duration keeps it; empty = until removed by hand | Black Light Lotus: charisma for 1 day |

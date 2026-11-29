@@ -60,7 +60,9 @@ The new character sheet has two sizes; the **compress** button in the title bar 
 The **gear** button in the title bar toggles **Edit Mode / Play Mode**.
 
 - **Play mode:** labels and icons roll; values used during play (life, current ability scores, cash, revenue…) stay editable.
-- **Edit mode:** change base values: ability base scores, player and character XP, save target, power cost, attack configuration, and (new sheet) name, species and profile fields.
+- **Edit mode:** change base values: ability base scores, player and character XP, save target, power cost, attack configuration, your **tags** (see below), and (new sheet) name, species and profile fields.
+
+**Tags** under your name say what your character *is* — machine, animal, vampire, undead, ghost, plant, and 250 more in the list, or any word you type. Tags your traits give show in italics (they go away when you remove the trait). In play mode they are only shown; edit mode adds and removes them. They matter when you use a consumable aimed at a kind of creature (only targets with one of its tags are affected — see the Referee's guide).
 
 ### Abilities
 
@@ -100,6 +102,8 @@ Changing the character's image or name also changes its token's image and name (
 
 Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat. Roll cards show a title with what went into the roll (ability, skill, modifiers), the total with its dice (click it for the breakdown), and the outcome against the target or save target in a colored strip. The main action (Roll damage) is the filled button; Use Hero Dice sits in the card's footer. Damage cards have buttons to apply the damage to your targeted tokens (or, with none targeted, the selected ones): full, half, double, or as healing — only tokens you own; the Referee applies to the others. With *Apply damage automatically* on (the Referee's choice), damage rolled from the Roll damage button of an attack that hit — or with a token targeted — is applied to that target at once; the card says so and you (or the Referee) can Undo it.
 
+**Damage types** — Your weapon's damage and your powers' rolls can say what they are: blunt, slashing, piercing, fire, cold, electric, acid, radiant, necrotic, psychic. The card shows it (`1d8 · Slashing`), the *Roll damage* button of an attack too, and the line of what was applied says "4 fire damage applied to Goblin". A target that resists the type takes less (half), only the roll's minimum, or nothing at all — or twice as much; the card's numbers and its Undo already come with the final amount, and your attack card's *Resistances* chip shows what the enemy resists. Your readied gear, your traits and your effects can resist types too: on an item's **Effects** tab, *Immune*, *Minimum*, *Half* and *Double* take a type or a group (*physical*: blunt, slashing, piercing; *energy*: fire, cold, electric, acid) — see the Referee's guide.
+
 d20 roll dialogs (attacks, ability checks, saves, relife, group chase) have a **Bonus / penalty** row under the Modifier with the book's typical modifiers: **+1 / −1** (tiny), **+3 / −3** (moderate, as much as a skill), **+6 / −6** (significant), **+1d6 / −1d6** (random, for muddled situations) and **Adv / Dis** (advantage / disadvantage) — bonuses on the first line, penalties under them. A click fills the Modifier (or the roll mode); another click clears it. The Referee decides which applies.
 
 Roll dialogs show **what will be rolled** at the top (attacks, ability checks, damage, powers, saves, reaction, corruption, defeat, group chase, relife and NPC morale) (for a versatile weapon one line per hand; for a power, the overcharge too; for reaction, one per button), and it changes as you pick options: a damage boost that replaces or adds damage shows there before you pay it.
@@ -133,7 +137,7 @@ Hero Dice are shown on the sheet (current / maximum).
 
 **Initiative**: every initiative card of the round (your group's roll, the enemies', a single roll) has **Use Hero Dice** until the round's first turn ends — raise yours, or lower theirs with *Decrease*. The new total goes to everyone that roll set (a group keeps its order), and the tracker re-sorts.
 
-The **Use Hero Dice** button stays on the latest Hero Dice result: you (or another player) can spend more on it, and the new dice act on the dice as the previous ones left them.
+Every roll card keeps its own **Use Hero Dice** button — an attack and the use that follows it are changed independently — and a card keeps it until its dice are changed: the result card then takes over, and more dice can be spent on it, acting on the dice as the previous ones left them.
 
 **Save requests**: when something lets you save against a condition, a card asks you to roll, with a button per ability (★ the suggested one) and a difficulty list (Standard by default). If the Referee says the save is easier or harder, pick it in the list before you roll; the save card shows the difficulty you rolled at.
 
