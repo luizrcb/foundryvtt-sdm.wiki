@@ -373,6 +373,8 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Presets** — On the Referee's first load with AA, *Add WTF animations* offers to merge the system's presets into AA's global menu (Settings → Configure Settings → *Add WTF animations* runs it again). It adds 260 entries for the compendium's weapons, powers, consumables, acting gadgets and areas, with English and Portuguese names; entries the Referee already has or changed are kept. Every power and acting gadget has a hand-picked animation. A newer pack updates only the WTF entries the Referee didn't change; **Reset WTF presets** removes them and imports the current pack again. After compendium changes, `npm run build:animations` rebuilds the pack and `tools/animation-review.csv`. AA's own menus (the *Automated Animations* button on an item sheet, or its global menu) change any animation.
 
+**Per-item look and sound** — Besides the theme, an item's sheet has a **Sound** field (a PSFX path; empty: its theme/weapon sound). Items animate through AA when it has a preset; if AA is absent, off, or has no preset, Sequencer plays a theme cast/impact instead (homebrew items and album powers included).
+
 **Theme** — Items have a **Visual theme** (fire, cold, acid, poison, electric, radiant, necrotic, psychic, void, healing, physical, tech, nature). Empty: guessed from the item's name, description and categories. The theme chooses the animation and sound; a lingering area or an aura can name its own Sequencer **Animation** path in its sheet.
 
 **Areas** — An area is one animation over it, not one per square. Circle, square and ring go through AA with the area's shape; cones, lines and around-the-user get one Sequencer burst.

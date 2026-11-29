@@ -29,6 +29,7 @@ Each user's own preferences.
 | **Play Level Up Sound Effect** | off | Play a sound when one of your characters levels up (the sound is chosen in [World Settings → Characters](#characters)). |
 | **Lasting effects** | on | Loops for lingering areas and rings for visible auras, on your screen (heavier on weak machines). See [Visual effects](GM-Guide#visual-effects). |
 | **Effect intensity** | Full | *Full*; *Reduced* (no damage flashes, no aura rings); *Off*. Sounds follow Sequencer's own settings. |
+| **Ambient area sounds** | off | A soft repeating sound while a lingering area lasts, on this client (needs PSFX). |
 
 The dice colours only matter if the **Dice So Nice!** module is active.
 
