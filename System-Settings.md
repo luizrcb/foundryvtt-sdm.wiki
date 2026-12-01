@@ -7,6 +7,8 @@ Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** →
 | [Client Settings](#client-settings) | client | everyone |
 | [World Settings](#world-settings) | world | Referee |
 
+Two more menus there are the Referee's: **Add WTF animations** (the [visual effects](GM-Guide#visual-effects) presets, with the list of effects modules) and **FXMaster looks** ([FXMaster](GM-Guide#fxmaster): particles, flashes and weather).
+
 - **Client** settings are per user and per browser: each player sets their own.
 - **World** settings are shared and only the Referee sees and changes them. They are one window with tabs: [Rules](#rules), [Characters](#characters), [Combat & movement](#combat--movement), [NPCs](#npcs), [Systems](#systems), [Caravan & money](#caravan--money) and [Advanced](#advanced). Each tab has sections (click a section's title to collapse it). **Save** stores every tab; **Reset** only resets the tab in view.
 - ⟳ means the world (or the client, for client settings) **reloads** when the value changes.
@@ -30,6 +32,7 @@ Each user's own preferences.
 | **Lasting effects** | on | Loops for lingering areas and rings for visible auras, on your screen (heavier on weak machines). See [Visual effects](GM-Guide#visual-effects). |
 | **Effect intensity** | Full | *Full*; *Reduced* (no damage flashes, no aura rings); *Off*. Sounds follow Sequencer's own settings. |
 | **Ambient area sounds** | off | A soft repeating sound while a lingering area lasts, on this client (needs PSFX). |
+| **Measure to targets (hold)** | M | Hold the key to draw a line, with its distance, from your selected token (or your main character's token) to each targeted token. With no key it is off. |
 
 The dice colours only matter if the **Dice So Nice!** module is active.
 
@@ -78,6 +81,7 @@ The dice colours only matter if the **Dice So Nice!** module is active.
 |---|---|---|
 | **Can reroll character** ⟳ | on | Shows the **reroll character** button (recycle icon) in the title bar of character sheets for players. The Referee always has it. |
 | **Can drag pet items to scene** | on | Players can drag **pet** items from their sheet onto the scene to place the pet's token. |
+| **Can draw areas** | on | Shows **Draw an area** to players, in the WTF tab and in the token controls. |
 
 **Audio**
 
@@ -96,6 +100,7 @@ The dice colours only matter if the **Dice So Nice!** module is active.
 | **Reroll Group Initiatives Every Round** | on | Group initiative is rolled again at the start of each round. |
 | **Initiative Formula** ⟳ | `2d6 + @abilities.agi.current + @initiative_bonus` | Initiative roll for characters. |
 | **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, slowed lowers speed, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
+| **Hide enemy defense from players on attack cards** | off | Players don't see the target's defense or how much the attack hit or missed by, when the target isn't an ally. You still see them. |
 | **Apply damage automatically** | off | Damage rolled with a token targeted, or from the *Roll damage* button of an attack that hit, is applied to that target at once (by the Referee's game when the player doesn't own it). The card says how much went where, with an *Undo* for whoever rolled and the Referee. |
 
 **Movement & range zones**
@@ -124,6 +129,8 @@ The **Zone scales** table below them sets where close, short and medium end, in 
 | **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
 | **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Initiative roll for NPCs. |
 | **NPC extras: special attacks / oddities / powers / possessions table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
+| **Hide unowned actors' life from players** | off | Players don't see the life of actors no player owns — on the token, in the HUD, in the combat tracker and in the damage and healing cards. You still see it. |
+| **Table view** | off | Your screen also hides what players don't see (unowned life, enemy defenses on attack cards), for a screen shared with the table. Your client only (also a keybinding, unbound by default). |
 
 **NPC generator**
 
@@ -185,8 +192,8 @@ Under the switches, a **Light presets** table shows: how the *torch*, *lantern*,
 | Setting | Default | What it does |
 |---|---|---|
 | **Display Categories tab in Item sheets** ⟳ | off | **Use at your own discretion.** Shows a *Categories* tab on item sheets (Referee only) to classify items for the Compendium Browser. Meant for maintaining compendium data. |
-| **Display Visual theme in Item sheets** | on | Shows the *Visual theme* field on gear, trait and power sheets. Off for tables that don't use per-item looks. See [Visual effects](GM-Guide#visual-effects). |
-| **Display Sound in Item sheets** | on | Shows the *Sound* field (a PSFX path) on those sheets. |
+| **Display Visual theme in Item sheets** | on | Shows the *Visual theme* field on gear, trait and power sheets (the Referee only; players never see it). Off for tables that don't use per-item looks. See [Visual effects](GM-Guide#visual-effects). |
+| **Display Sound in Item sheets** | on | Shows the *Sound* field (a PSFX path) on those sheets, the Referee only. |
 
 ---
 

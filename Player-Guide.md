@@ -166,6 +166,7 @@ Row controls:
 
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
 - **Hand icon** (readied items only) – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it does.
+  - A **trait with a Use** (Fleshburn, Bone Affinity, Enthrall Human…) has the hand icon too: it costs your life (never below 1), hero dice or ability points, as it says, and its uses counter limits it. It is never used up.
 - **Flame** – the item is lighting your token; click to put it out. A light source that isn't lit shows a faded flame: click it to light it (also from the flame button on your token's HUD or the item's right-click menu).
   - To leave a lit item where you stand (a torch on the floor), right-click it → **Leave it here (on the map)**, or use the flame on your token's HUD. With Item Piles it becomes a pile that keeps shining and anyone can pick it up; otherwise its image marks the spot, its row in your inventory turns grey (it weighs nothing while there), and **Pick up** on your token's HUD brings it back when you're next to it. It comes back lit and costs nothing — only lighting it does.
 - **Counters** (e.g. *Kills 2*) – click for +1, right-click for −1; right-click the item to reset them. An **hourglass** and a number: it is cooling down, back in that many rounds or turns (also in the effects panel).
@@ -205,7 +206,7 @@ Open it from the **book** button in the sheet title bar, or with **Shift+B** (ch
 
 ## 8. Dice Oracles
 
-The **dice** button in the **Token Controls** (left toolbar) opens the Dice Oracles. Players and the Referee can use it. See [GM Guide → Dice Oracles](GM-Guide#dice-oracles).
+The **dice** button in the **Token Controls** (left toolbar), or **Dice Oracles** in the WTF tab of the sidebar, opens the Dice Oracles. Players and the Referee can use it. The answer is the card's heading, and on every oracle higher is better. For **Skilled d20**, put your ability or skill in the modifier. See [GM Guide → Dice Oracles](GM-Guide#dice-oracles).
 
 ---
 

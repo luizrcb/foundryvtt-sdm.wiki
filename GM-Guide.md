@@ -17,9 +17,21 @@ Other Referee helpers:
 - **Actors tab → Create Random Character / Create Random NPC** buttons, at the top of the Actors directory.
 - **Caravan tools** – see [Caravan](Caravan).
 - **[Experience, levels and upgrades](#experience-levels-and-upgrades)**, **[Animated items](#animated-items)**, **[Auras](#auras)** and **[Areas](#areas)** – see below.
+- **[The WTF tab](#the-wtf-tab)** in the sidebar: time, weather, the Referee's buttons and tools in one place.
 - **Clickable rewards** in journals with [Text Enrichers](Text-Enrichers) (`[[give 2 hero_dice]]`, `[[award 100xp 50cash]]`…).
 
 > 💡 Players' features act on **their assigned character first, then their selected token**. Make sure each player has a character assigned (Game Settings → Users, or see [Player Guide → Set your main character](Player-Guide#1-set-your-main-character)). As Referee you usually have no assigned character, so **select the token** before using a chat button or enricher.
+
+---
+
+## The WTF tab
+
+The **WTF** tab in the sidebar (the WTF logo, before Settings) gathers the system's buttons. The Referee sees all of them; players only the ones they can use.
+
+- **Time** (Referee) — **New day** moves world time one day forward: day counters reset, and doses and timed effects count the day. **New week** moves it a week and everyone (characters and NPCs) rests. **New session** resets the counters that reset each session and gives every player character 1 hero die (shown when *Counters* is on). Each asks first.
+- **Weather** (Referee, optional) — with **Gambit's FXMaster** active, a dropdown sets FXMaster's weather on the scene you're viewing (rain, fog, blizzard, ashfall…; *Clear* removes it). It is hidden while **Calendaria** is active, since Calendaria (with the WTF companion module) keeps the weather, and can be turned off in [FXMaster looks](#fxmaster).
+- **Referee** — Give Hero Dice, Give/Take Cash, Give Experience, Group Check.
+- **Tools** — **Draw an area** (players too, when *Can draw areas* is on) and **Dice Oracles** (everyone).
 
 ---
 
@@ -113,15 +125,15 @@ Ask the dice a yes/no or "how does it go?" question. Available to **everyone** f
 
 | Oracle | Dice | Use |
 |---|---|---|
-| **Quick d6** | 1d6 | fast yes/no with nuance |
-| **Bell Curve 2d6** | 2d6 | most results are "middle of the road" |
-| **d10 Oracle** | 1d10 | more varied answers |
-| **2d10 Fate** | 2d10 | fate-style answers |
+| **Quick d6** | 1d6 | fast yes/no: 1 exceptional no, 2–3 no, 4–5 yes, 6 exceptional yes |
+| **Bell Curve 2d6** | 2d6 | most answers are mild; 7 is mixed |
+| **d10 Oracle** | 1d10 | yes/no with unusual twists; 5–6 mixed |
+| **2d10 Fate** | 2d10 | shades of no and yes around a mixed 11 |
 | **2d12 Order & Chaos** | yellow d12 − teal d12 | order vs chaos, from −11 to +11, with a grade |
-| **Skilled d20** | 1d20 | when a character's skill matters (use the modifier) |
+| **Skilled d20** | 1d20 | when a character's skill matters: put the ability or skill in the modifier. A bare roll is harsh (15% *Nay and woe*, 5% *Yea and more*); skill makes it safer and great results likelier |
 
 4. Optional: **modifier** and **roll mode** (normal, advantage = roll twice and keep the highest, disadvantage = keep the lowest).
-5. Roll. The chat card shows the dice, the **outcome**, a short **description** and, for some oracles, a **grade**. Results above or below the table are clamped to its first/last entry (the card says so).
+5. Roll. The chat card shows the dice and the **answer** as its heading (yes, no, mixed…), with how likely it was below it. On every oracle **higher is better**. Results above or below the table are clamped to its first/last entry (the card says so). An oracle's card has no damage buttons.
 
 The last oracle you used is remembered for next time.
 
@@ -203,6 +215,8 @@ Actors have no resistances of their own: an actor resists what its readied gear,
 
 It is applied wherever damage lands, once: the damage card's buttons and right-click menu, an area's buttons and *Apply to all*, damage applied automatically, an aura's *Damage each round*, a lingering area, a hazard and a splash. The order is the multiplier first (½, ×2, critical), then the resistance, then Bystander's level. The line of what was applied says the type and the mode, and the **Undo** gives back exactly what was applied.
 
+**Only against hazards** (an item's Effects tab, and the effect sheet): its resistances and condition immunities count only against hazards — [hazard regions](#hazards), lingering areas and auras' damage each round — and show as "(hazards)" in the list. A sealed suit keeps out radiation and gas around it, not a laser or a poisoned blade: *Sealed* is set this way (radiant and poison damage, poisoned and nauseated).
+
 **Creature tags** are what an actor is: machine, animal, vampire, undead, ghost, plant, robot, ooze… On the character and NPC sheets they sit under the name (the whole width of the sheet); on a trait they are in its header. Type a tag and press Enter; the list offers 257 known tags in six axes — nature, body, state, material, culture, role — alphabetical in the game's language, and any other word is kept as typed. A trait's tags count for whoever bears it: they show in italics on the actor and are removed only from the trait. The NPC extras that turn a creature into something carry theirs (Chaos Skeleton, Undying, Deathless, Living Skull and Rises Again: undead; Vampiric Metabolism: vampire; Swarm Body: swarm; the corruption mutations: corrupted), so a generated NPC is recognised for what it is. On a character sheet the tags are read only in play mode; **edit mode** adds and removes them. The trait and NPC sheets are editable for their owner.
 
 Consumables use them: **Targets** (in the *Use* section) takes one or more tags, and a Use only reaches targets with one of them — the others are named in a warning and left alone, and with nobody left nothing is used (no dose, no charge, nothing spent). Healmachine is for machines, Injectable Fodder for pack animals and Synthetic Blood for vampires.
@@ -238,7 +252,7 @@ Beyond medium is long. A zone is both a range (a short-range weapon reaches the 
 
 **Feet or meters:** the *Distance unit* setting (Zones menu) is feet by default, the grid the system always used. Switching it converts every scene in feet or meters (5 ft ↔ 1.5 m, 10 ft ↔ 3 m, 15 ft ↔ 5 m, 30 ft ↔ 10 m, 60 ft ↔ 20 m; other sizes at 1 ft = 0.3 m), the zone scales table and each scene's zone numbers. The zones cover the same squares either way; only the numbers on screen change. Scenes in other units (miles, km) are left alone.
 
-**Speed** (character and NPC sheets) is zones per round: Normal 1, Fast 2, Very fast 3, Slow 1 every 2 rounds, Very slow 1 every 3, Very very slow 1 every 4. Slowed lowers it by 1 when *Automate conditions* is on. The ruler counts distance proportionally inside each zone: a Normal token reaches the edge of short in one round, a Slow one gets halfway there in one round and all the way in two; beyond medium every further medium-sized stretch counts as one more zone. Moving is never blocked: the zones inform, the Referee decides.
+**Speed** (character and NPC sheets) is zones per round: Normal 1, Fast 2, Very fast 3, Slow 1 every 2 rounds, Very slow 1 every 3, Very very slow 1 every 4. A single step faster is twice the practical movement (Fast goes twice as far as Normal), so the compendium keeps Fast and above for creatures that really outpace a person: people, servants and most constructs are Normal, birds and quick beasts Fast, hounds and hunters Very fast. Mounts, vehicles and the caravan have a scale of their own. Slowed lowers it by 1 when *Automate conditions* is on. The ruler counts distance proportionally inside each zone: a Normal token reaches the edge of short in one round, a Slow one gets halfway there in one round and all the way in two; beyond medium every further medium-sized stretch counts as one more zone. Moving is never blocked: the zones inform, the Referee decides.
 
 Optional helpers (each can be turned off in World Settings → Combat & movement):
 
@@ -390,11 +404,11 @@ On square grids an area is made of squares: those it covers more than half of, o
 
 Optional. With **Sequencer** and **Automated Animations** active, attacks, powers, area attacks, consumables, splashes, hazards, lingering areas, auras, damage and healing, deploy/recall and left lights animate by themselves. **JB2A** (free or Patreon) supplies the animations. Without those modules nothing loads or plays, and the system plays exactly as before.
 
-**Install** — Add-on Modules: Sequencer, JB2A (free), Automated Animations. Optional: **PSFX — Peri's Sound Effects** (free sounds) and **Token Magic FX** (condition filters).
+**Install** — Add-on Modules: Sequencer, JB2A (free), Automated Animations. Optional: **PSFX — Peri's Sound Effects** (free sounds), **Token Magic FX** (condition filters) and **Gambit's FXMaster** ([particles, flashes and weather](#fxmaster)). The *WTF animations* window (Settings → *Add WTF animations*) starts with a **Modules** list: each one active, installed but off, or not installed, with what WTF uses it for and a link.
 
 **Presets** — On the Referee's first load with AA, *Add WTF animations* offers to merge the system's presets into AA's global menu (Settings → Configure Settings → *Add WTF animations* runs it again). It adds 260 entries for the compendium's weapons, powers, consumables, acting gadgets and areas, with English and Portuguese names; entries the Referee already has or changed are kept. Every power and acting gadget has a hand-picked animation. A newer pack updates only the WTF entries the Referee didn't change; **Reset WTF presets** removes them and imports the current pack again. After compendium changes, `npm run build:animations` rebuilds the pack and `tools/animation-review.csv`. AA's own menus (the *Automated Animations* button on an item sheet, or its global menu) change any animation.
 
-**Per-item look and sound** — Besides the theme, an item's sheet has a **Sound** field (a PSFX path; empty: its theme/weapon sound; typing suggests PSFX's own paths, and any path still works). An item's **Visual theme** is the source of truth: with one set, the system plays its theme cast/impact (and its area's theme burst) and does not hand the item to AA, so a preset can't override it; the Sound field still wins over the theme's sound. With no theme, AA's preset plays, else a theme guessed from the name (homebrew items and album powers included). Gear, traits and powers have both fields; the Referee can hide them in World Settings → Advanced.
+**Per-item look and sound** — Besides the theme, an item's sheet has a **Sound** field (a PSFX path; empty: its theme/weapon sound; typing suggests PSFX's own paths, and any path still works). An item's **Visual theme** is the source of truth: with one set, the system plays its theme cast/impact (and its area's theme burst) and does not hand the item to AA, so a preset can't override it; the Sound field still wins over the theme's sound. With no theme, AA's preset plays, else a theme guessed from the name (homebrew items and album powers included). Gear, traits and powers have both fields, and only the Referee sees them (World Settings → Advanced hides them from the Referee too).
 
 **Theme** — Items have a **Visual theme** (fire, cold, acid, poison, electric, radiant, necrotic, psychic, void, healing, physical, tech, nature); powers have one too (Pyreball says fire). Empty: the item's [damage type](#damage-types-resistances-and-tags) when it has a look of its own (a gun typed radiant, a mace typed electric — the physical types keep the weapon's look), else guessed from the item's categories, name and description, in English and Portuguese names alike. An area, an aura and a lasting effect take the type of the item they came from. The theme chooses the animation and sound; a lingering area or an aura can name its own Sequencer **Animation** path in its sheet.
 
@@ -402,9 +416,11 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Areas** — An area is one animation over it, not one per square, masked to the placed region so it stops at the area's edge. Circle, square and ring go through AA with the area's shape; cones, lines and around-the-user get one Sequencer burst.
 
-**Generic attacks** — Unarmed attacks and NPC attacks without a weapon or power item get a standard animation by attack type: close (unarmed strike), ranged, fantascience (energy), oldtech (bullet) and magitech (laser). Magielectronic weapons use the tech look.
+**Generic attacks** — Unarmed attacks and NPC attacks without a weapon or power item get a standard animation by attack type: close (unarmed strike), ranged, fantascience (energy, with a hum), oldtech (a bolt of light, with a crackle — Long Ago machinery, never gunfire) and magitech (laser). Magielectronic weapons use the tech look.
 
-**Sounds** — With **PSFX** active, weapons swing and shoot, powers cast, areas burst, splashes hit, damage and healing sound (by the source's theme), and deploy/recall, lights and auras have their own sounds. Cues play for the whole table (Foundry's positional audio), even when no token is selected. **Sequencer's own** per-player *Enable sounds* and *Sound volume* control them. Without PSFX everything is silent.
+**Sounds** — With **PSFX** active, weapons swing and shoot, powers cast, areas burst, splashes hit, damage and healing sound (by the source's theme), and deploy/recall, lights and auras have their own sounds. Cues play for the whole table (Foundry's positional audio), even when no token is selected. **Sequencer's own** per-player *Enable sounds* and *Sound volume* control them. Without PSFX everything is silent. A hit sounds like its **damage type**: slashing, piercing (a thrust), acid (a splash), poison (a spray), sonic (a thunderclap), stuckforce (a force blast) and necrotic (a cold, ghostly touch) each have their own; blunt, fire, cold, electric, psychic and radiant use their theme's. An item's own Sound, then its Visual theme, come first.
+
+**Photosensitivity** — With Foundry's *Photosensitivity Mode* on (Core settings, per player), a warning names the system's effects that still flash on that screen and where to turn them down: *Effect intensity* (Reduced drops damage flashes and aura rings), *Condition filters* and FXMaster's *Moments* (the Referee's).
 
 **Condition filters** — Optional (off) and needs **Token Magic FX**: outline for invisible/hidden, distortion for confused/mad, flames for burning, fumes for poisoned/nauseated, red glow for bleeding. The active Referee's game applies them.
 
@@ -413,6 +429,19 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 **Client options** — *Lasting effects* (area loops and aura rings; heavier on weak machines) and *Effect intensity* (full, reduced — no damage flashes, no aura rings — or off) are in Client Settings. *Play misses* (world) plays AA's miss version.
 
 **For macros** — Every moment is announced as a Foundry hook on the game where it resolved: `sdm.attack`, `sdm.power`, `sdm.use`, `sdm.damage`, `sdm.splash`, `sdm.areaPlaced`, `sdm.areaRemoved`, `sdm.hazard`, `sdm.damageApplied`, `sdm.auraEnter`, `sdm.auraLeave`, `sdm.deploy`, `sdm.recall`, `sdm.lightLeft`, `sdm.lightPickedUp`, `sdm.noosphereEnter`, `sdm.noosphereLeave`, `sdm.summon`, `sdm.dismiss` (payloads: actor, token, item, targets, hits, region, message…). `game.sdm.api.visuals.importPresets()` merges the pack again.
+
+### FXMaster
+
+Optional, with **Gambit's FXMaster**. It adds to the system's animations, never in their place. **Settings → Configure Settings → FXMaster looks** (Referee) sets what plays; its sections fold on their title.
+
+| Section | What it does |
+|---|---|
+| **Looks** | Particles while things last, by their damage type's theme: **Hazards**, **Lingering areas**, **Placed areas** and **Visible auras**, each *Off*, *Always* or *Without animations* (only while the system's visual effects are off, so two loops don't stack: the default for areas and auras, which already have one; hazards default to *Always*). **Noösphere**: a look on every Noösphere level (a violet drift by default). **Density**: light, normal or heavy |
+| **Moments** | A short flash on the whole scene: **critical hits**, **heavy hits** (a shake when one hit takes half a creature's life), **area bursts** and, off by default, **every hit** |
+| **Themes** | Each visual theme's look and flash: fire embers and a fiery tint, cold frost, poison toxic fog, electric and tech sparks and lightning, necrotic darkness, psychic violet haze… 17 looks and 10 flashes to choose from |
+| **Weather** | The weather picker in [the WTF tab](#the-wtf-tab) (hidden while Calendaria is active) |
+
+A **hazard** has its own **Look** (in its behavior, under *Damage type*): by its damage type, none, or any of the looks. A region where you added your own FXMaster behaviors is left alone. Looks and flashes are scene effects: your game plays them, and players' rolls send their moments to you.
 
 ## Hazards
 
@@ -429,6 +458,8 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 | **Uses** | It switches off after that many triggers (0: unlimited; a trap that fires once: 1) |
 
 It fires every time one of its events happens, until its uses run out. In combat a token is hit at most once per round by each hazard; outside combat every entry hits again. Tokens at 0 life or defeated aren't hit. Your game resolves it. Lingering areas of items with damage or a condition each round get one automatically (see Areas).
+
+**Clear regions** (GM macro, Macros compendium, or `sdm.api.gm.clearRegions()`): deletes every region of the scene and level you're viewing — placed and drawn areas, hazards — with their behaviors, after asking. Aura regions stay (the auras would draw them again).
 
 **Colonist**: drop up to five creatures on the trait's sheet (the hexad); *Night with the hexad* gives each one temporary life equal to the colonist's level (NPCs have temporary life too: on their sheet when on, on the token's life bar and in the Token HUD). **Expert Friends** stays manual: give the pet or sidekick a skill trait at the expert rank.
 
@@ -547,6 +578,20 @@ Foundry's effects can't change a token, so the **Vision** tab of an effect (any 
 
 While the effect is on, your game gives its actor's tokens (linked: on every scene) that vision; when no effect gives any, each token gets its own sight and senses back. Several at once: the longest range wins, with its mode, and the senses add up. A form can take its NPC's token vision (*Takes its* → **vision**). Seeing the invisible is the *Sees invisible* condition (it also changes rolls). Compendium: Dark-Vision Goggles (darkvision, 12 spaces, while readied), Twilight Shades (light amplification, 12), Octarine Oil (Use: light amplification and sense invisibility, removed by hand), Eerie Sense (sense all, 6), Alter Self (*Low-Light Vision*: switch it on in the Effects tab when the wizard picks it).
 
+## The Noösphere
+
+The **Noösphere** is the mental plane, built on Foundry's **Scene Levels**: a level over the same room with its own background, walls and lights, whose tokens are apart from the material world, the **Hylosphere**.
+
+**Setting it up** — open a level's sheet and tick **This level is the Noösphere** (it gets a violet look). **Mirrors the level** picks the floor this echo sits over: each floor can have its own echo, or one echo on *Any floor* serves the whole scene.
+
+**Who can enter** — an effect with **Opens the Noösphere** (effect sheet) lets its bearer in while it is on: Noösphere Native, Dreamwalker, Noösphere Priest, Holy Diver, Noömagus, the Noöjack and the Cordwood jumpsuit; Access Noötree grants it for 10 minutes. You can move anyone. An effect marked **Only in the Noösphere** switches on when its bearer enters and off when it leaves (Noösphere Native's defense).
+
+**Entering and leaving** — the brain button in the Token HUD (every selected token of the floor moves together: into its floor's echo, and back), Token Action HUD's *Other* group, a trigger or Use action (*Noösphere*), or `game.sdm.api.noosphere` (`enter`, `leave`, `toggle`). Right-click the Noösphere mark in the effects panel to leave.
+
+**Seeing across** — tokens see their own plane. The senses **Sees the Noösphere** and **Sees the Hylosphere** ([Vision from effects](#vision-from-effects); the Noösphere Goggles and All-Seeing Eye give the first) show the other plane's tokens ghosted and violet, labelled above them. With a token selected you see through its senses; with nothing selected, both planes. **Switch plane** toggles your own view.
+
+**The mind's rules** — in the plane attacks are mental and the abilities are Charisma, Aura and Thought: Strength, Endurance and Agility (and the physical defense) fade on the sheet, and the Token HUD shows mental defense. A Dreamwalker uses the better of CHA/STR, AUR/END and THO/AGI. A token on one plane can't target one on the other.
+
 ## Counters, consumables, boosts and triggers
 
 **Counters** (item Effects tab): anything an item keeps count of. Each has a name, a value, an optional maximum, the value it resets to and *Reset after combat*. On the inventory row, click a counter for +1 and right-click for −1; right-click the item → **Reset counters**. Effects read them as `@item.counters.<key>.value` (the key is shown next to the counter; renaming the counter renames the key; effects that used the old key are not changed, and you get a warning to update them), e.g. Death Hunger: `@item.skill.rank * @item.counters.kills.value`. **Also reset** each round or each turn resets it during combat — at the start of every round, or at the start of its owner's turn — for once-per-round / once-per-turn abilities (Burner, Swift, Devastator, Slayer, Fighting Woman or Man); **on rest** resets it when its owner rests, **each day** when the game date changes (a calendar module, or Foundry's own time), **each session** when you click **New session** (Actors sidebar, or `game.sdm.api.newSession()`), which also gives 1 hero die to every player character. Once-per-session/day/scene traits carry a *Used* counter (max 1): Personal Daimon, Informant and Legal Immunity reset each session, Hexad Member, Ducky and Old Friend's Head each day, the others by hand (right-click → Reset counters). A counter marked **Hero die** can be recharged by spending one (right-click the item → *Recharge with a hero die*). **Cooldown**: in combat, a counter comes back to its reset value N **rounds** (or its owner's **turns**) **after each use** or **after it runs out** — an hourglass shows what is left, and it's back at once when the fight ends (a weapon with "re 3": its uses counter with a cooldown of 3 rounds after it runs out). What is cooling down shows on its chip (hourglass and number) and in the effects panel (the item's image, faded, with what is left). A weapon usable every few rounds: a counter *Ready* (value, max and reset 1, cooldown N rounds after each use) and a roll trigger on its attacks (*every roll*: counter Ready −1). It reminds; it doesn't stop the attack.
@@ -622,6 +667,12 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 **Seeing an item's mods**: mod effects have a puzzle-piece mark in the item's and the actor's Effects tabs (hover: a mod or a hallmark upgrade, off, the start of its description). On the item sheet the installed-mods track names the mod in each slot (hover) and lists the mods under it (click one to open it; hallmark upgrades dashed, switched-off ones struck through). Mods gained as hallmark upgrades open to their description in the hallmark's list.
 
 **Single-use and caught powers**: a power (in an album or as an item) can be marked **Single use** (an hourglass marks it in the inventory — on an album, when it holds one — and on the cards that cast it or attack with it); after it is used, its user is asked to remove it (from the album, or the power item is deleted). The chat card of a cast power has a **Catch** handle: drag it onto an item with an album (e.g. the Dead God Tooth) to store the power; caught powers arrive single use.
+
+## Uses on traits
+
+A trait can have a **Use** (*Has a Use*, on its sheet), paid with its bearer's own resources — **life** (keeping at least 1), **hero dice** (characters only) or **ability points**, each a formula — and limited by its own uses counter. It is never used up, never runs out or runs low; a Use that only costs something is still a Use. Its passive effects stay on; its other effects are what the Use gives. It is used from the trait's row (the hand icon) or its menu, and from Token Action HUD's *Trait Uses* group.
+
+Compendium: **Fleshburn** (1d6 − 1 life: Fast for a day), **Bone Affinity** (1 life: a stone's worth of bone shaped for an hour), **Enthrall Human** (a human target is controlled, hard Aura save).
 
 ## Shapeshifting (forms)
 
