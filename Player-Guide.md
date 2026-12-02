@@ -82,6 +82,7 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 ### Attacks, Defeat and Corruption
 
 - **Melee, Ranged, Fantascience, Oldtech** – click to roll that attack. The dialog's **With** list picks what you attack with: a readied weapon or power, a power trait (traits are always readied), an album's selected power, or **Unarmed Damage**, which fits any of the four attacks (close in melee — fists; short in the others — something thrown, a gesture, a device at hand) (left on —, the attack works as before). It sets the range warning and shows in the roll's title; if your target is one zone beyond its range, the dialog suggests disadvantage (you can change it). After the roll, the chat card has a **Roll damage** (or **Roll power**) button for that item; if you spend hero dice on the attack, the hero dice result has the button too. Rolled natural 20s in a row? The button shows the multiplier (×2, ×4…) and the damage dialog starts with it. Hero dice that bump a die to 20 count as natural 20s, so the hero dice result's button can show a bigger multiplier. In **Edit Mode** the gear icon on each attack opens its configuration: **default ability**, **favorite skill** and **favorite weapon or power** (preselected while it's readied; without one, the dialog suggests a readied item that fits the attack and reaches your target). On the new sheet the attack icon takes the colour of its configured ability.
+- A ranged weapon with a **melee mode** (a gun that works as a club) is listed in a **Melee** attack as "Gun (club)": swing it with its melee damage, no ammo spent. Its damage dialog from the sheet has a **Melee (club)** button too.
 - **Defeat** and **Corruption** roll on their tables. A corruption roll is 2d6 plus your Aura and any trait's bonus — *Glowing Skeleton* adds 3 × its rank (+3 at rank 1) — and your burdens count against it.
 
 ### Life, defense and money
@@ -166,6 +167,7 @@ Row controls:
 
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
 - **Hand icon** (readied items only) – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it does.
+  - A **golem**'s trait Use encodes a **skill lemma**: type the activity you observed and "Lemma: <activity>" goes to your inventory (one slot). While you carry it you are skilled (+3) in it — it shows with your skills in every roll — and it can't be improved. Any gear can grant a skill like this (skill chips, manuals).
   - A **trait with a Use** (Fleshburn, Bone Affinity, Enthrall Human…) has the hand icon too: it costs your life (never below 1), hero dice or ability points, as it says, and its uses counter limits it. It is never used up.
 - **Flame** – the item is lighting your token; click to put it out. A light source that isn't lit shows a faded flame: click it to light it (also from the flame button on your token's HUD or the item's right-click menu).
   - To leave a lit item where you stand (a torch on the floor), right-click it → **Leave it here (on the map)**, or use the flame on your token's HUD. With Item Piles it becomes a pile that keeps shining and anyone can pick it up; otherwise its image marks the spot, its row in your inventory turns grey (it weighs nothing while there), and **Pick up** on your token's HUD brings it back when you're next to it. It comes back lit and costs nothing — only lighting it does.
@@ -240,7 +242,7 @@ Every level your character or one of your hallmarks gains leaves an **upgrade to
 **Character** – pick one:
 
 1. **A new trait, power or pet**: drag a trait (powers and pets too; a power or pet item is gained as a trait) from a compendium, the sidebar or another sheet into the dialog, tick **Random trait**, or type the name of a **brand new one** and pick its type (Trait, Power or Pet). It is created empty; open it afterwards to write its description, or link the pet's NPC.
-2. **Improve a trait**: skilled → expert → master (up to builder if the Referee enabled the extended skill ranks). A plain trait counts as skilled, so it becomes an **expert** skill.
+2. **Improve a trait**: skilled → expert → master (up to builder if the Referee enabled the extended skill ranks). A plain trait counts as skilled, so it becomes an **expert** skill. Gear that grants a skill is listed too when it can be improved (a manual; never a lemma).
 3. **+1 to an ability score**.
 
 **Hallmark** – pick one:

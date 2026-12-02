@@ -18,6 +18,7 @@ Other Referee helpers:
 - **Caravan tools** – see [Caravan](Caravan).
 - **[Experience, levels and upgrades](#experience-levels-and-upgrades)**, **[Animated items](#animated-items)**, **[Auras](#auras)** and **[Areas](#areas)** – see below.
 - **[The WTF tab](#the-wtf-tab)** in the sidebar: time, weather, the Referee's buttons and tools in one place.
+- **[Import content](#import-content)** (WTF tab): book text pasted in, items, powers, traits and creatures out.
 - **Clickable rewards** in journals with [Text Enrichers](Text-Enrichers) (`[[give 2 hero_dice]]`, `[[award 100xp 50cash]]`…).
 
 > 💡 Players' features act on **their assigned character first, then their selected token**. Make sure each player has a character assigned (Game Settings → Users, or see [Player Guide → Set your main character](Player-Guide#1-set-your-main-character)). As Referee you usually have no assigned character, so **select the token** before using a chat button or enricher.
@@ -30,8 +31,34 @@ The **WTF** tab in the sidebar (the WTF logo, before Settings) gathers the syste
 
 - **Time** (Referee) — **New day** moves world time one day forward: day counters reset, and doses and timed effects count the day. **New week** moves it a week and everyone (characters and NPCs) rests. **New session** resets the counters that reset each session and gives every player character 1 hero die (shown when *Counters* is on). Each asks first.
 - **Weather** (Referee, optional) — with **Gambit's FXMaster** active, a dropdown sets FXMaster's weather on the scene you're viewing (rain, fog, blizzard, ashfall…; *Clear* removes it). It is hidden while **Calendaria** is active, since Calendaria (with the WTF companion module) keeps the weather, and can be turned off in [FXMaster looks](#fxmaster).
-- **Referee** — Give Hero Dice, Give/Take Cash, Give Experience, Group Check.
+- **Referee** — Give Hero Dice, Give/Take Cash, Give Experience, Group Check, [Import content](#import-content).
 - **Tools** — **Draw an area** (players too, when *Can draw areas* is on) and **Dice Oracles** (everyone).
+
+---
+
+## Import content
+
+**Import content** (WTF tab, Referee) turns text copied from the books into world items and actors.
+
+1. Pick what the text is: weapon, armor, ward, gear, consumable, implant, starting kit, power, trait, burden, ride (mount or vehicle), mount, vehicle, creature, or creatures in text (`violet detectives (L2, educated)`). A pasted table that names its kind ("→ Weapons: VLG p68") picks it for you.
+2. Choose **one** or **many** (a whole table) and the world folder they go to (new or existing).
+3. Paste and **Read**. The preview lists each row with what was read (damage, range, armor, size, cost, features…) and a ⚠ for what to check (a guessed name, a local price, no cost). Rename rows, untick the ones you don't want, and switch a row's kind (a ward in an armor table, a mount in a ride table).
+4. **Create**.
+
+It reads both layouts of the books — stats at the end of the row (Our Golden Age, Vastlands) and stats right after the name (UVG 2E) — copied flowing or in columns, several tables pasted together (even on one line) and rows whose number was lost. Local prices (₧, albs, mlbs) use their euro price.
+
+| Kind | What it reads |
+|---|---|
+| Weapons | Damage (`*` explodes: `x` in Foundry; versatile `1d6/1d8`), range, size, features, damage type (from the features, what it is — "sonic blaster" — or the text), triggers ("stuns on natural 20", "save or …"), boosts ("spend 1 life to deal +1d6"), *Damage against* creature tags ("double damage to fairies and cats": `fairy`, `cat` — tags are always singular), [melee mode](#melee-mode) ("works as a club (1d8) in melee"), oldtech and fantascience from the text |
+| Armor and wards | Value and type (a 2E shield is light armor), powered, cumbersome, golem armor, abbreviations (`Ar +2`, `wrd +4`), resistances ("electrical immunity", "resist energy attacks"), conditions it keeps off its bearer ("prevents blindness") |
+| Gear | Size, restricted ("illegal"), area, glowing, a Use that costs life and keeps the item ("spend 1 life and 5 minutes to…"), quantity ("sold in packs of 10"); rows that heal or cure become consumables |
+| Consumables | Life and abilities (a choice when it restores both), cures, overdose, duration, doses as charges ("contains 3.75 cups": 3), who it is for ("feeds a vampire": *Targets* `vampire`; "not for constructs": *Except*) |
+| Starting kits | A kit of 1 stone with 10 packed items per sack the book gives |
+| Implants | Augments; one with damage is also a weapon |
+| Rides | Level, capacity, speed, supply, weekly cost; mount or vehicle by its words and supply (grazing, necromancy, pulled by animals), cart and sled, golem, solar, sentient, flying, water, all-terrain |
+| Powers, traits, creatures | 1E and 2E powers; trait bonuses as effects, paid uses and once-per counters; creature stat blocks with their special abilities as traits |
+
+What it can't tell stays in the description (flavor, conditional bonuses, life an item holds). Check the ⚠ rows before creating.
 
 ---
 
@@ -224,6 +251,16 @@ Consumables use them: **Targets** (in the *Use* section) takes one or more tags,
 **Where tags act**: a consumable's **Targets** (who it is for) and **Except** (who it never reaches, even among those); an item's *Damage against* (the multiplier applies against a target with the tag); a roll trigger's **Targets**; an aura's **Affects → Tags** and an area's **Only tags** (the hazard a lingering area leaves on its region keeps them). For macros, `game.sdm.api.tags` has `of(actor)`, `hasAny(actor, tags)`, `label(slug)` and `vocabulary()`. In the compendium: the *Zunkwaffel Wandgun*'s knockout only hits the undead, the *Control Choke* reaches humans (never wizards) and the *Portable EM Pulser* golems and synthetics.
 
 **Bestiary peoples** (compendium, the **Extra** folder): each people of the Bestiary has a `0.` trait that says what it is, what it resists and what it weighs — a Cat Lord a tenth of a human (1 stone, the same as the *Small Actor* effect), a Quarterling a quarter (2.5 stones), a Half-Ling or a Fetish half (5), a Skeleton 3, the Golem path and its Undying Synthetic 2 sacks, a Radiation Ghost and an Ultra weightless (the ghost's close aura deals 1 radiant damage a round — radiation is radiant —, and resistance applies), an Autofac 5 sacks, a Vech 20, the Synthetic golem 2 — and some carry less (a cat and a quarterling 2 item slots fewer: the inventory header shows the smaller number). Its tags are what the system reads: a machine consumable reaches the Autofac, the Vome and the Vech, a cure for the undead reaches the Post-Mortal and every halfling (the Quarterling, the Orange Half-Ling, the Orangelander) is a `ling`, and the five Rainbowlander origins are `human`. The numbered traits in each folder are the book's PC options — the Cat Lord's telepathy, ventriloquism, enthralling gaze and narcotic bite; the Marmotfolk's insulated fur, bone affinity, bone sickness and scars; the Quarterling's little body and leather hide; the Spectrum Satrap's sealed suit, crystal bodies, endosymbionts and light magic; the Ultra's borrowed bodies, astral walking and cannot-die; the Vome's upgrades; the Synthetic golem's Expert System and Hunted.
+
+## Melee mode
+
+A ranged weapon can be used another way in close combat — a gun swung as a club, a beam-spear's blade. Its sheet's **Melee mode** (Weapon section) has the melee **damage**, its **type** (blank: none) and what it is **used as** ("club").
+
+- In a **melee** attack the weapon is listed as "RLD Revolutionary (club)", close, with that damage: an ordinary melee attack (melee ability and bonuses, no range warning). Its card's **Roll damage** rolls the melee damage and type, with no usage roll, area, splash or weapon features.
+- Ranged attacks use the weapon as before.
+- Rolling its damage from the sheet, the dialog has a **Melee (club)** button besides the normal roll.
+
+Compendium: **Hunting Lance** (1d8 as a spear in melee, no charge). The [importer](#import-content) reads "works as a club (1d8) in melee", "its bayonet (1d6) in melee" and "in melee it deals 1d8".
 
 ## Movement and range zones
 
@@ -418,7 +455,7 @@ Optional. With **Sequencer** and **Automated Animations** active, attacks, power
 
 **Generic attacks** — Unarmed attacks and NPC attacks without a weapon or power item get a standard animation by attack type: close (unarmed strike), ranged, fantascience (energy, with a hum), oldtech (a bolt of light, with a crackle — Long Ago machinery, never gunfire) and magitech (laser). Magielectronic weapons use the tech look.
 
-**Sounds** — With **PSFX** active, weapons swing and shoot, powers cast, areas burst, splashes hit, damage and healing sound (by the source's theme), and deploy/recall, lights and auras have their own sounds. Cues play for the whole table (Foundry's positional audio), even when no token is selected. **Sequencer's own** per-player *Enable sounds* and *Sound volume* control them. Without PSFX everything is silent. A hit sounds like its **damage type**: slashing, piercing (a thrust), acid (a splash), poison (a spray), sonic (a thunderclap), stuckforce (a force blast) and necrotic (a cold, ghostly touch) each have their own; blunt, fire, cold, electric, psychic and radiant use their theme's. An item's own Sound, then its Visual theme, come first.
+**Sounds** — With **PSFX** active, weapons swing and shoot, powers cast, areas burst, splashes hit, damage and healing sound (by the source's theme), and deploy/recall, lights and auras have their own sounds. Cues play for the whole table (Foundry's positional audio), even when no token is selected. **Sequencer's own** per-player *Enable sounds* and *Sound volume* control them. Without PSFX everything is silent. A hit sounds like its **damage type**: slashing, piercing (a thrust), acid (a splash), poison (a spray), sonic (a thunderclap), stuckforce (the thud of a force bolt), radiant (a crackling beam) and necrotic (a cold, ghostly touch) each have their own; blunt, fire, cold, electric and psychic use their theme's. An item's own Sound, then its Visual theme, come first.
 
 **Photosensitivity** — With Foundry's *Photosensitivity Mode* on (Core settings, per player), a warning names the system's effects that still flash on that screen and where to turn them down: *Effect intensity* (Reduced drops damage flashes and aura rings), *Condition filters* and FXMaster's *Moments* (the Referee's).
 
@@ -631,7 +668,7 @@ More consumable fields, all optional:
 
 Hovering the Use icon shows all of this. Using it spends the usage roll for replenish items (see *Resources* above; charges are left alone), a charge for items with charges (at 0 it has run out), otherwise one of its quantity. Targets the user does not own are changed by the Referee's client.
 
-**Use actions** (the Use section, *Actions*): the same action list as triggers (condition, effect, counters, charges, power, light, life, ability damage, purge, roll, hero dice, animate, table, summon), run on the Use's targets every time the item is used. Handy when a consumable does something the fields above don't cover, without setting up a trigger.
+**Use actions** (the Use section, *Actions*): the same action list as triggers (condition, effect, counters, charges, power, light, life, ability damage, purge, roll, hero dice, animate, table, summon, create item), run on the Use's targets every time the item is used. Handy when a consumable does something the fields above don't cover, without setting up a trigger.
 
 **Damage boost** (weapons, Effects tab): pay a cost (life, an ability or hero dice; fixed or a formula) for a damage multiplier, extra damage and/or a different damage formula (*Damage becomes*: Swagger Stick pays 1 life to roll 1d12 instead of 1d4). The damage roll dialog offers it; *Every roll* makes it mandatory. A **cost of 0** makes it free: a situational bonus the player ticks, with a *When* note shown on the option and the roll (Stakehammer ×2 vs vampires, Shipgun ×3 vs unarmored targets, Wire-Ghoul Hammer-Axe ×2 vs heavily armored enemies; the Bane Coat mod adds a free ×2 — edit its note for the bane). It can also be paid with the item's **charges** (or uses) or a **usage roll**, and raise the damage dice some **steps** (d4 → d6 → d8 → d10 → d12 → d20, up to a limit). **Lasts**: *each roll* (as above), or a temporary boost — **Empower** (the item's right-click menu and item actions) pays it once and damage rolls get it free for some **rounds** or **until the next attack** (a missed attack uses it up); the dialog shows it ticked, already paid.
 
@@ -668,11 +705,24 @@ Hovering the Use icon shows all of this. Using it spends the usage roll for repl
 
 **Single-use and caught powers**: a power (in an album or as an item) can be marked **Single use** (an hourglass marks it in the inventory — on an album, when it holds one — and on the cards that cast it or attack with it); after it is used, its user is asked to remove it (from the album, or the power item is deleted). The chat card of a cast power has a **Catch** handle: drag it onto an item with an album (e.g. the Dead God Tooth) to store the power; caught powers arrive single use.
 
+## Skills from gear
+
+Any gear can **grant a skill** (its sheet's **Skill** card): a golem's skill lemma, a skill chip, a manual.
+
+- **Skill** (blank: the item's name), **rank** (skilled +3, expert, master), an **extra bonus**, and **active when** carried or only readied.
+- While active, the skill is listed with the skills in every roll dialog.
+- **Can be improved**: a level-up can raise its rank (a manual you study). Off, it never can (a lemma, a chip).
+- **Removing it** (any gear): what removing it takes, said in the chat when the item is removed from an actor ("Removing a skill lemma takes 10 minutes").
+
+**Create item** (a roll trigger or Use action): drop an item; the one who rolled gets a copy. Its **name** can ask for one: `Lemma: {name}` asks, and the answer also names the skill the item grants (blank: the item's own name).
+
+Compendium: the **0. Golem** trait's Use creates "Lemma: <activity>", a **Skill Lemma** (Trait Items) in an inventory slot — skilled, can't be improved, removing it takes 10 minutes.
+
 ## Uses on traits
 
 A trait can have a **Use** (*Has a Use*, on its sheet), paid with its bearer's own resources — **life** (keeping at least 1), **hero dice** (characters only) or **ability points**, each a formula — and limited by its own uses counter. It is never used up, never runs out or runs low; a Use that only costs something is still a Use. Its passive effects stay on; its other effects are what the Use gives. It is used from the trait's row (the hand icon) or its menu, and from Token Action HUD's *Trait Uses* group.
 
-Compendium: **Fleshburn** (1d6 − 1 life: Fast for a day), **Bone Affinity** (1 life: a stone's worth of bone shaped for an hour), **Enthrall Human** (a human target is controlled, hard Aura save).
+Compendium: **Fleshburn** (1d6 − 1 life: Fast for a day), **Bone Affinity** (1 life: a stone's worth of bone shaped for an hour), **Enthrall Human** (a human target is controlled, hard Aura save), **0. Golem** (a [skill lemma](#skills-from-gear) for an activity you observed).
 
 ## Shapeshifting (forms)
 
