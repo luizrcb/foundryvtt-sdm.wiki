@@ -99,6 +99,14 @@ Click the **ability label** to make an ability check. Each **icon** next to it m
 
 Changing the character's image or name also changes its token's image and name (the prototype token), as long as they were the same before. A token with its own art or name keeps it. Tokens already on a scene are not changed.
 
+### Playing a weapon and its bearer
+
+You play two characters: the weapon (the mind) and its bearer (the body). Once your Referee pairs them, play from the **bearer**: its sheet and token roll the weapon's charisma, aura and thought, and attack with the weapon's form (a copy in its inventory). Cast the weapon's powers and spend its XP from the **weapon**'s sheet — the bar at the top of either sheet opens the other. When the bearer dies, another character can carry you: drop them on the weapon's sheet.
+
+### After death
+
+When your character dies, the chat may offer **Continue as…**: pay for relife, or go on as what death left — a **ba-zombie** (your body walks), an **echo** (only your personality, in an object someone carries) or an **Ultra** (a body-hopping spirit). You keep your level and XP, and roll how death changed you.
+
 ## 4. Rolling
 
 Clicking a roll usually opens a dialog where you can add modifiers, choose advantage/disadvantage, etc. Results go to the chat. Roll cards show a title with what went into the roll (ability, skill, modifiers), the total with its dice (click it for the breakdown), and the outcome against the target or save target in a colored strip. The main action (Roll damage) is the filled button; Use Hero Dice sits in the card's footer. Damage cards have buttons to apply the damage to your targeted tokens (or, with none targeted, the selected ones): full, half, double, or as healing — only tokens you own; the Referee applies to the others. With *Apply damage automatically* on (the Referee's choice), damage rolled from the Roll damage button of an attack that hit — or with a token targeted — is applied to that target at once; the card says so and you (or the Referee) can Undo it.
@@ -154,14 +162,6 @@ The dice are spent from **your main character** (see [section 1](#1-set-your-mai
 Blood Dice and Tourist Dice, when enabled for a character, have their own counters and buttons.
 
 ---
-
-### Playing a weapon and its bearer
-
-You play two characters: the weapon (the mind) and its bearer (the body). Once your Referee pairs them, play from the **bearer**: its sheet and token roll the weapon's charisma, aura and thought, and attack with the weapon's form (a copy in its inventory). Cast the weapon's powers and spend its XP from the **weapon**'s sheet — the bar at the top of either sheet opens the other. When the bearer dies, another character can carry you: drop them on the weapon's sheet.
-
-### After death
-
-When your character dies, the chat may offer **Continue as…**: pay for relife, or go on as what death left — a **ba-zombie** (your body walks), an **echo** (only your personality, in an object someone carries) or an **Ultra** (a body-hopping spirit). You keep your level and XP, and roll how death changed you.
 
 ## 6. Items, traits and burdens
 
