@@ -155,6 +155,14 @@ Blood Dice and Tourist Dice, when enabled for a character, have their own counte
 
 ---
 
+### Playing a weapon and its bearer
+
+You play two characters: the weapon (the mind) and its bearer (the body). Once your Referee pairs them, play from the **bearer**: its sheet and token roll the weapon's charisma, aura and thought, and attack with the weapon's form (a copy in its inventory). Cast the weapon's powers and spend its XP from the **weapon**'s sheet — the bar at the top of either sheet opens the other. When the bearer dies, another character can carry you: drop them on the weapon's sheet.
+
+### After death
+
+When your character dies, the chat may offer **Continue as…**: pay for relife, or go on as what death left — a **ba-zombie** (your body walks), an **echo** (only your personality, in an object someone carries) or an **Ultra** (a body-hopping spirit). You keep your level and XP, and roll how death changed you.
+
 ## 6. Items, traits and burdens
 
 The inventory has three columns:

@@ -156,6 +156,7 @@ Switches for optional systems. Data on items and actors is kept and comes back w
 | **Auras** | on | Effects can radiate from their token as auras. Off: no aura applies (the aura settings on effects are kept). |
 | **Visual effects** | on when Sequencer is active | Attacks, powers, areas, consumables, hazards and auras animate with Sequencer and Automated Animations. Off: nothing plays, also with the modules installed (visual settings are kept. See [Visual effects](GM-Guide#visual-effects)). |
 | **Play misses** | on | A missed attack plays Automated Animations' miss version. |
+| **Continue after death** | on | A character who dies gets *Continue as…* in the chat: relife, or a ba-zombie, an echo or an Ultra. See [After death](GM-Guide#after-death). |
 | **Condition filters** | off | Token Magic FX filters for a few conditions: outline for invisible/hidden, distortion for confused/mad, flames for burning, fumes for poisoned/nauseated, red glow for bleeding. Needs Token Magic FX; the active Referee applies them. |
 
 **Light presets**

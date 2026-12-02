@@ -17,6 +17,7 @@ Other Referee helpers:
 - **Actors tab → Create Random Character / Create Random NPC** buttons, at the top of the Actors directory.
 - **Caravan tools** – see [Caravan](Caravan).
 - **[Experience, levels and upgrades](#experience-levels-and-upgrades)**, **[Animated items](#animated-items)**, **[Auras](#auras)** and **[Areas](#areas)** – see below.
+- **[A weapon and its bearer](#a-weapon-and-its-bearer)** and **[After death](#after-death)** – two characters for one path, and going on after dying.
 - **[The WTF tab](#the-wtf-tab)** in the sidebar: time, weather, the Referee's buttons and tools in one place.
 - **[Import content](#import-content)** (WTF tab): book text pasted in, items, powers, traits and creatures out.
 - **Clickable rewards** in journals with [Text Enrichers](Text-Enrichers) (`[[give 2 hero_dice]]`, `[[award 100xp 50cash]]`…).
@@ -740,6 +741,38 @@ A **form** is an effect with **Form** ticked (the effect sheet's *Form* tab): wh
 The effect's own changes can still add to the numbers (a +2 bonus, −2 defense). The values from *Becomes* and *Stats* are taken when the form starts: edit the effect, then take the form again. The sheet shows a banner with the form, its temporary life and **End form**; forms show in the effects panel, and the combat tracker shows the form's image and name. Ending — switched off, deleted, expired, temporary life gone or End form — puts the look, gear and items back. A duration counts from when the form is taken (in combat, on its user's turns). One form at a time: a new one ends the old. Your game does the work (you must be connected).
 
 **A trait that shapeshifts**: put the form effect on the trait (or a hide, a mask) with *Transfer to actor* and switched off. The item's right-click menu and item actions (Token Action HUD) have **Take form** (a picker when it has several) and **End form**; a paw by its name while its form is on. The token's HUD has a **paw** too: it ends the current form, or takes one of the actor's forms. When a form from an item runs out, the effect is switched off, ready to be taken again.
+
+## A weapon and its bearer
+
+The Weapon path is two characters: the **weapon** (the hero: charisma, aura, thought) and its **bearer** (the sidekick: strength, endurance, agility). Each has its own XP, level, life, hero dice and traits.
+
+1. **The weapon**: a character with **0. Weapon** — its *Weapon body* effect makes it 1 stone, takes away strength, endurance and agility (0 and faded) and its item slots, and gives one more pet slot. Drag its **Weapon Form** from *Trait Items → Weapon Form* (no slot, readied) and edit the damage if the d6 gave a variant (a rod 2d10, a jade spear 1d10, a shovel 1d6). For a Ring or a Tooth set the body to 1 soap, for a Great Weapon to 3 stones, on the effect.
+2. **The bearer**: a character with **0. Bearer** (no charisma, aura or thought: 0 and faded) and the bearer table's strength, endurance, agility, level and life.
+3. **Pair them**: drag the bearer from the Actors sidebar onto the **weapon's** sheet and confirm.
+
+Paired:
+
+- Each borrows what the other has: the bearer's mind is the weapon's, the weapon's body is the bearer's — live, shown *From …* (not editable there), used for checks, saves and defenses. Spending or losing a borrowed ability changes it on the one that has it (*Demolisher* spends the bearer's strength). Borrowed strength and thought give no item or trait slots.
+- The weapon has a pet item for the bearer; the bearer has a **copy of the form**, readied, weighing its size: it attacks with it (its own strength or agility, the form's damage and triggers — Ur Gun's critical on 13). Edit the form on the weapon's sheet; the copy follows. It can't be deleted while they're paired (you can).
+- A bar on each sheet — *Bears Ur Gun* / *Borne by Kesh* — opens the other; so does the link by the bearer's form copy.
+- **Corruption**: a paired weapon's corruption dialog has *Channel it onto …*: the card is the bearer's.
+- **Another carrier**: drop any character on the weapon's sheet and the pairing moves (the old bearer's copy goes). An ordinary character keeps its own mind and lends its body. The drop needs someone who owns both — you, if the carrier belongs to another player.
+- Deleting the bearer's pet item ends the pairing; deleting either actor leaves the other on its own, back to its 0 and faded effects.
+
+**Faded abilities** are any effect's: `system.abilities.<key>.faded` (override, true) fades the ability on the sheet and makes a paired character borrow it.
+
+## After death
+
+The setting splits a person into body (ha), soul (ka) and personality (ba). With **Continue after death** on (*World Settings → Systems*), a character who gets the dead condition gets a **Continue as…** button in the chat. Its owner picks:
+
+| Choice | What is left | What it does |
+|---|---|---|
+| **Relife** | — | The paid relife roll (body, head, jewel, shattered husk) |
+| **Ba-zombie** | body + personality | *0. Ba-Zombie*: undead, post-mortal, immune to bleeding and poisoned; heals only by necromancy, oils, stitches and repairs |
+| **Echo** | personality, in an anchor | *0. Echo*: no body (0 and faded, weightless, no items, one more pet slot). Pair it with whoever carries its anchor (drop them on its sheet), as a weapon and its bearer |
+| **Ultra** | soul + personality | *0. Ultra*: body-hopping, cannot die |
+
+A remnant keeps its level, XP, traits and items, gets its trait (Traits → **Death**), loses the dead and unconscious conditions, gets full life and rolls **This Returned Is Changed** (1d8). A 1 adds **Marked by the Rotting God** (Burdens): its *Marks* counter climbs through the seven marks with every new mark. Raise Dead, Animate Corpse and Supplicate the Rotting God don't roll the table on their own: roll it from the compendium.
 
 ## Summoning
 
