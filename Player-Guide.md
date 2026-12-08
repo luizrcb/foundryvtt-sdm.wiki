@@ -174,7 +174,7 @@ The inventory has three columns:
 Row controls:
 
 - **Image** – for weapons, powers and power albums, hover → d20 → roll (readied items).
-- **Hand icon** (readied items only) – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and copies its effects (remove them from the effects list when they end). Hover the icon to see what it does.
+- **Hand icon** (readied items only) – **Use** a consumable: it applies to your targeted tokens (or the selected ones, or yourself), restores what it restores and sends the effects its Use actions name (remove them from the effects list when they end). Hover the icon to see what it does.
   - A **golem**'s trait Use encodes a **skill lemma**: type the activity you observed and "Lemma: <activity>" goes to your inventory (one slot). While you carry it you are skilled (+3) in it — it shows with your skills in every roll — and it can't be improved. Any gear can grant a skill like this (skill chips, manuals).
   - A **trait with a Use** (Fleshburn, Bone Affinity, Enthrall Human…) has the hand icon too: it costs your life (never below 1), hero dice or ability points, as it says, and its uses counter limits it. It is never used up.
 - **Flame** – the item is lighting your token; click to put it out. A light source that isn't lit shows a faded flame: click it to light it (also from the flame button on your token's HUD or the item's right-click menu).
@@ -186,6 +186,7 @@ Your character can also have counters of its own (Effects tab → add counter); 
 - **Sword / book icons** – extra rolls an item's features add: a **sword** rolls the damage of a non-weapon with the *weapon* feature (e.g. a power album that is also a weapon), a **book** opens the powers of gear with the *album* feature (e.g. a sword with the Projector mod).
 - **Name** – opens the item. **Right-click** the row for more options.
 - **Shield** – equip / unequip.
+- **Hands** – the hand count in the inventory header is what your readied gear takes of the hands you have (edit your own hands in Edit Mode; it turns red when over). Two-handed weapons take 2 and shields 1; equipping over the limit offers to unequip just what's needed, and keeping it suggests disadvantage on your attacks and damage. An unreadied two-handed item shows a 2H tag.
 - **Arrows** – transfer the item to another actor (character or caravan).
 - **Arrow next to a container** – open/close the container.
 - Labels such as **RE 7** (replenish) or charges `(2/12)` show item resources. A battery icon means **running low** (one use left: the next use runs it out) or **run out** (recharge or replenish it first). Hover an item to see its stats and the start of its description. A **starting kit** shows how many items are left to unpack, e.g. `(3)`.
