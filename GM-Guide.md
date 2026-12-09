@@ -216,7 +216,7 @@ The token status list holds the WTF conditions, taken from what the game's texts
 | Surprised | Loses its first turn; attacks against it have advantage until then |
 | Controlled | Charmed or commanded: acts as someone else orders |
 | Charmed | Won't attack the charmer (and only that: it no longer shields it from others); takes their words as reasonable. Ends when the charmer harms it |
-| Sees invisible | Invisible and hidden creatures get no advantage against it, and it attacks them without disadvantage. Its tokens also get Foundry's *See Invisibility* vision (invisible tokens show on the map for it) while it lasts. A [vision](#vision-from-effects) sense that perceives the invisible counts the same, within its range |
+| Sees invisible | Invisible and hidden creatures get no advantage against it, and it attacks them without disadvantage. Its tokens also get Foundry's *See Invisibility* vision (invisible tokens show on the map for it) while it lasts; objects marked *See the invisible* ([Senses on objects](#senses-on-objects)) show too. A [vision](#vision-from-effects) sense that perceives the invisible counts the same, within its range |
 
 With **Automate conditions** on (*World Settings → Combat & movement*, off by default), they act on their own: bleeding and burning take life at the start of the turn; stunned, paralyzed, unconscious, asleep, petrified and surprised post that they lose the turn (surprised then ends); a hidden attacker loses Hidden when it attacks; grabbed and frightened get a reminder; stunned, blinded and confused last a round unless you set a duration; asleep wakes when hurt; corroded and slowed lower defense (slowed also lowers [speed](#movement-and-range-zones) by 1); the defeat roll knocks out (7) or stuns (8–11); and the roll dialog preselects advantage or disadvantage (the player can change it). Where the game's texts say nothing, the rules follow common tabletop conventions.
 
@@ -622,11 +622,27 @@ Foundry's effects can't change a token, so the **Vision** tab of an effect (any 
 
 | Setting | What it does |
 |---|---|
-| **Vision mode** | Basic, darkvision, monochromatic, tremorsense or light amplification (blank: the token's own) |
+| **Vision mode** | Basic, darkvision, monochromatic, tremorsense (the *seismic* look), light amplification, echolocation, heat or electromagnetic (blank: the token's own) |
 | **Range (spaces)** | How far the tokens see, in squares or hexes (blank: their own range) |
-| **Senses** | Feel tremors, sense invisibility, see all, sense all — up to the range, or the whole scene when there is none. Sense invisibility, see all and sense all also count in attacks like *Sees invisible*: no disadvantage attacking an invisible or hidden creature within the range, and no advantage for it against this one (feel tremors doesn't: flying or still creatures) |
+| **Senses** | Feel tremors, sense invisibility, see all, sense all, echolocation, heat, electromagnetic, blindsight and blood sense — up to the range, or the whole scene when there is none. Echolocation, heat, electromagnetic, blindsight, blood sense (a wound), sense invisibility, see all and sense all also count in attacks like *Sees invisible*: no disadvantage attacking an invisible or hidden creature within the range, and no advantage for it against this one (feel tremors doesn't: flying or still creatures) |
 
-While the effect is on, your game gives its actor's tokens (linked: on every scene) that vision; when no effect gives any, each token gets its own sight and senses back. Several at once: the longest range wins, with its mode, and the senses add up. A form can take its NPC's token vision (*Takes its* → **vision**). Seeing the invisible is the *Sees invisible* condition (it also changes rolls). Compendium: Dark-Vision Goggles (darkvision, 12 spaces, while readied), Twilight Shades (light amplification, 12), Octarine Oil (Use: light amplification and sense invisibility, removed by hand), Eerie Sense (sense all, 6), Alter Self (*Low-Light Vision*: switch it on in the Effects tab when the wizard picks it).
+While the effect is on, your game gives its actor's tokens (linked: on every scene) that vision; when no effect gives any, each token gets its own sight and senses back. Several at once: the longest range wins, with its mode, and the senses add up. A form can take its NPC's token vision (*Takes its* → **vision**). Seeing the invisible is the *Sees invisible* condition (it also changes rolls). Compendium: EM Scanner Goggles (electromagnetic, 12), Dark-Vision Goggles (darkvision, 12 spaces, while readied), Twilight Shades (light amplification, 12), Octarine Oil (Use: light amplification and sense invisibility, removed by hand), Eerie Sense (sense all, 6), Alter Self (*Low-Light Vision*: switch it on in the Effects tab when the wizard picks it).
+
+**A sense with a look of its own.** Some senses bring a look: echolocation (cyan sonar, it hears the shapes), heat (bodies with a temperature — machines and constructs have none), electromagnetic (a running current glows bright and metal is a thin contour; flesh has no signal) and feel tremors (the seismic look, magenta waves). The effect shows it whenever it picks no vision mode; the look never draws what its sense doesn't find (a construct in heat vision, a body of flesh in electromagnetic). The *Vision mode* list picks any of the system's looks for an effect that gives no sense.
+
+**The token's vision menu.** The glasses button in the Token HUD opens it: the looks the effects and the form give the token and its own **Basic Vision**, plus the senses without a look of their own as switches. A look brings its own sense (and Basic Vision drops it); the other senses stay as switched. A switched-off sense stops counting in attacks too. The choices are per token and remembered; when a granted look's source is gone the token falls back to the look the effects ask for (or its own).
+
+## Senses on objects
+
+A **tile** (its *Sentidos* tab), a **normal door** (the *Sentidos* fieldset in the wall's config; a secret door stays yours), a **drawing** (its *Sentidos* tab) and an **aura's area** (the *Sentidos* row on the effect's Aura) can say which senses find them. Marked, they are drawn only for the clients whose tokens find them with one of the senses, within its range — in plain sight or not. None ticked: everyone sees them.
+
+The cue is the sense's mark: the tile keeps the outline or glow of the sense, the drawing gets a soft box in its colour, the door a ring around its control, and an aura's area is its own cue. The colours: blood dark red, heat orange, electromagnetic green-cyan, echolocation cyan, tremor magenta, blindsight white, see the invisible green.
+
+**See the invisible** is one of the senses: a rune, a door or an area marked with it is *invisible ink* — only a sight that sees the invisible finds it (the *Sees invisible* condition, or the token's *See Invisibility* sense).
+
+Two caveats. A door's wall still blocks movement and light for everyone; the gate is the control (the icon and its ring), so a door you don't sense is a plain wall and can't be clicked. And an aura's area being hidden doesn't stop the aura — it still applies to whoever is inside.
+
+The Referee sees every gated object with no token selected (to edit the map); with a token selected, sees through that token, as with the tiles.
 
 ## The Noösphere
 

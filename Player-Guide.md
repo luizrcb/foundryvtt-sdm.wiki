@@ -275,3 +275,14 @@ Player XP someone **donated** to you shows under **Donations received**. Click *
 
 Weapon and defense upgrades are kept in an effect called **Hallmark upgrades** on the item; the base damage field is locked while it is active, as with any field changed by an effect.
 
+
+## 10. Vision
+
+The **glasses** button in your token's HUD opens the Vision menu: what your token sees, and what it senses.
+
+- **Vision** — **Basic Vision** (your own eyes) or any look your effects and your form give you: heat, electromagnetic, echolocation, darkvision, the seismic look… A look brings its own sense with it.
+- **Senses** — the ones without a look of their own (blood, blindsight, tremors, see all, sense all…) as switches. A sense that is off doesn't count in attacks either: an invisible or hidden creature keeps its advantage over you.
+
+Your choice is per token and remembered. Several effects can give you vision at once; the menu lists all of their looks. When an effect ends, the token falls back to the look the other effects ask for, or to its own.
+
+The same senses find hidden things on the map: a rune, a hidden door or an area that only appears for whoever finds it with one of them (the Referee marks them in their sheets).
