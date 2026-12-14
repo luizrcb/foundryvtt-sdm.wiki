@@ -7,7 +7,7 @@ Open **Game Settings** (gear icon in the sidebar) → **Configure Settings** →
 | [Client Settings](#client-settings) | client | everyone |
 | [World Settings](#world-settings) | world | Referee |
 
-Two more menus there are the Referee's: **Add WTF animations** (the [visual effects](GM-Guide#visual-effects) presets, with the list of effects modules) and **FXMaster looks** ([FXMaster](GM-Guide#fxmaster): particles, flashes and weather).
+Three more menus there are the Referee's: **Configure sounds** (the [sound rules](GM-Guide#visual-effects) and default sounds), **Add WTF animations** (the [visual effects](GM-Guide#visual-effects) presets, with the list of effects modules) and **FXMaster looks** ([FXMaster](GM-Guide#fxmaster): particles, flashes and weather).
 
 - **Client** settings are per user and per browser: each player sets their own.
 - **World** settings are shared and only the Referee sees and changes them. They are one window with tabs: [Rules](#rules), [Characters](#characters), [Combat & movement](#combat--movement), [NPCs](#npcs), [Systems](#systems), [Caravan & money](#caravan--money) and [Advanced](#advanced). Each tab has sections (click a section's title to collapse it). **Save** stores every tab; **Reset** only resets the tab in view.
@@ -99,8 +99,8 @@ The dice colours only matter if the **Dice So Nice!** module is active.
 | **Group Players with Friendly Tokens on Group Initiative** | on | Player characters and friendly tokens roll initiative as one group. |
 | **Reroll Group Initiatives Every Round** | on | Group initiative is rolled again at the start of each round. |
 | **Initiative Formula** ⟳ | `2d6 + @abilities.agi.current + @initiative_bonus` | Initiative roll for characters. |
-| **Automate conditions** | off | Conditions act on their own (damage over time, lost turns, durations, defense penalties, slowed lowers speed, defeat roll, advantage / disadvantage in the roll dialog). See [Conditions](GM-Guide#conditions). |
-| **Hide enemy defense from players on attack cards** | off | Players don't see the target's defense or how much the attack hit or missed by, when the target isn't an ally. You still see them. |
+| **Hide enemy defense from players on attack cards** | on | Players don't see the target's defense or how much the attack hit or missed by, when the target isn't an ally. You still see them. |
+| **Hide enemy roll modifiers from players** | on | Players see attack, ability, save, initiative and morale cards from non-friendly NPCs as 1d20 + ??, and their 3D dice without numbers. You still see them (except in Table view). |
 | **Apply damage automatically** | off | Damage rolled with a token targeted, or from the *Roll damage* button of an attack that hit, is applied to that target at once (by the Referee's game when the player doesn't own it). The card says how much went where, with an *Undo* for whoever rolled and the Referee. |
 
 **Movement & range zones**
@@ -109,11 +109,11 @@ How far each zone reaches, in feet or meters, and the optional helpers on the ma
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Distance unit** | Feet (ft) | Feet or meters for every zone number and the scene settings; new scenes get 5 ft or 1.5 m squares. Changing it converts every scene in feet or meters and the zone numbers (5 ft ↔ 1.5 m, 10 ft ↔ 3 m…): the zones cover the same squares, only the numbers change. Numbers typed in the scales table in the same save are not kept: reopen the menu after switching. |
+| **Distance unit** | Meters (m) | Feet or meters for every zone number and the scene settings; new scenes get 1.5 m or 5 ft squares. Changing it converts every scene in feet or meters and the zone numbers (5 ft ↔ 1.5 m, 10 ft ↔ 3 m…): the zones cover the same squares, only the numbers change. Numbers typed in the scales table in the same save are not kept: reopen the menu after switching. |
 | **Default zone scale** | Battlemap (d20) | Used by scenes that don't pick their own scale (scene configuration, Grid tab). For theater of the mind or large outdoor maps, *On foot* is the book's standard. |
 | **Target's zone in the roll dialog** | on | With a token targeted, attack, damage and power dialogs show the target's zone and warn when the weapon or power doesn't reach; a Melee attack only reaches close (beyond it the dialog says so). No penalty is applied: disadvantage is only preselected. |
 | **Free attack warning on the ruler** | on | In combat, while a token is dragged, the ruler label warns when the path leaves an enemy's close zone (any other disposition is an adversary; same disposition are allies), or enters the close zone of an adversary with reach (it strikes first). No chat message. |
-| **Free attack note to the Referee** | off | On a token's own turn, moving out of an enemy's close zone whispers the Referee that the enemy may make a free attack; once per enemy per turn; also when it closes in on an adversary with reach. |
+| **Free attack note to the Referee** | on | On a token's own turn, moving out of an enemy's close zone whispers the Referee that the enemy may make a free attack; once per enemy per turn; also when it closes in on an adversary with reach. |
 | **Ruler colored by rounds** | on | Dragging a token colors the path green (this round), yellow (next round) or red (3+ rounds) at the token's speed. |
 | **Zones button in the Token HUD** | on | A ruler button in the Token HUD shows the zones around the token, only to the user who clicked. |
 
@@ -129,8 +129,8 @@ The **Zone scales** table below them sets where close, short and medium end, in 
 | **Base Reaction Formula** ⟳ | `2d6` | Reaction roll (CHA icon on the character sheet). |
 | **NPC Initiative Formula** ⟳ | `2d6 + @bonus` | Initiative roll for NPCs. |
 | **NPC extras: special attacks / oddities / powers / possessions table** | NPC Extras Tables compendium | Roll tables the NPC generator draws extras from (their results link items). Put your own table's UUID to customize. |
-| **Hide unowned actors' life from players** | off | Players don't see the life of actors no player owns — on the token, in the HUD, in the combat tracker and in the damage and healing cards. You still see it. |
-| **Table view** | off | Your screen also hides what players don't see (unowned life, enemy defenses on attack cards), for a screen shared with the table. Your client only (also a keybinding, unbound by default). |
+| **Hide unowned actors' life from players** | on | Players don't see the life of actors no player owns — on the token, in the HUD, in the combat tracker and in the damage and healing cards. You still see it. |
+| **Table view** | off | Your screen also hides what players don't see (unowned life, enemy defenses and enemy roll modifiers on cards), for a screen shared with the table. Your client only (also a keybinding, unbound by default). |
 
 **NPC generator**
 
@@ -146,12 +146,10 @@ The **Zone scales** table below them sets where close, short and medium end, in 
 
 Switches for optional systems. Data on items and actors is kept and comes back when a system is turned on again.
 
+Conditions are always automated ([Conditions](GM-Guide#conditions)), characters always pay power costs ([Power cost](GM-Guide#power-cost)), and roll triggers, counters and damage boost are always on.
+
 | Setting | Default | What it does |
 |---|---|---|
-| **Automate power cost** | on | Characters pay a power's cost when casting it: life, or ability points by choice (1 point = 1 life). Life at 0 opens the defeat roll. See [Power cost](GM-Guide#power-cost). |
-| **Roll triggers** | on | Items, traits and burdens react to roll results. Off: the triggers section is hidden and nothing fires (triggers are kept). |
-| **Counters** | on | Items and actors keep counters. Off: counters are hidden and not reset automatically (values are kept). |
-| **Damage boost** | on | Weapons can be boosted by paying a resource. Off: the boost section and roll option are hidden, mandatory boosts aren't paid (item settings are kept). |
 | **Item lights** | on | Gear with the light category or glowing lights its bearer's token, and powers can create light. Off: nothing lights a token, the light controls are hidden everywhere (Token HUD, menus, item and power sheets, the *Light presets* table) and lights that are on go out (item settings are kept). |
 | **Auras** | on | Effects can radiate from their token as auras. Off: no aura applies (the aura settings on effects are kept). |
 | **Visual effects** | on when Sequencer is active | Attacks, powers, areas, consumables, hazards and auras animate with Sequencer and Automated Animations. Off: nothing plays, also with the modules installed (visual settings are kept. See [Visual effects](GM-Guide#visual-effects)). |
@@ -193,8 +191,7 @@ Under the switches, a **Light presets** table shows: how the *torch*, *lantern*,
 | Setting | Default | What it does |
 |---|---|---|
 | **Display Categories tab in Item sheets** ⟳ | off | **Use at your own discretion.** Shows a *Categories* tab on item sheets (Referee only) to classify items for the Compendium Browser. Meant for maintaining compendium data. |
-| **Display Visual theme in Item sheets** | on | Shows the *Visual theme* field on gear, trait and power sheets (the Referee only; players never see it). Off for tables that don't use per-item looks. See [Visual effects](GM-Guide#visual-effects). |
-| **Display Sound in Item sheets** | on | Shows the *Sound* field (a PSFX path) on those sheets, the Referee only. |
+| **Display the Look & sound tab in Item sheets** | off | Shows the item's *Look & sound* tab (visual theme, animation and its own sounds) to the Referee only. Off for tables that don't use per-item looks and sounds. See [Visual effects](GM-Guide#visual-effects). |
 
 ---
 
