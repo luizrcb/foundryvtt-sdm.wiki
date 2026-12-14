@@ -291,7 +291,7 @@ The book measures distance in zones, not squares: **close** (here, melee), **sho
 | **Air / fast craft** | Airships in battle, aircraft, speedboats | 60 / 300 / 1500 ft (20 / 100 / 500 m) | 60 ft (20 m) | adjacent / 5 / 25 | 40–60 squares | craft 1×1 |
 | **None (travel map)** | Overland maps: pointcrawls, regions, the caravan's journey (e.g. a grand map of the Grasslands) | — | any | — | — | — |
 
-The square size in **pixels** doesn't matter for zones: set it to your map art (most battlemaps use 70–150 px; Foundry's default is 100). What matters is the scene's **grid distance** (feet or meters per square): close should be about 1–2 squares, so adjacent means melee. Token sizes below 1 (½, ¼) keep a person from taking up 30 ft (10 m) at vehicle scale; a big token reaches further, since distances are measured edge to edge. For a fight that moves from on foot to mounted, change the scene's scale when the chase starts.
+The square size in **pixels** doesn't matter for zones: set it to your map art (most battlemaps use 70–150 px; Foundry's default is 100). What matters is the scene's **grid distance** (feet or meters per square): close should be about 1–2 squares, so adjacent means melee. Token sizes below 1 (½, ¼) keep a person from taking up 30 ft (10 m) at vehicle scale; a big token reaches further, since distances are measured edge to edge, between the spaces the tokens occupy. A 2×2 token's close ring is the whole ring of squares around its space (the corners included under 5–10–5 diagonals), and a rectangle uses its real width and height. For a fight that moves from on foot to mounted, change the scene's scale when the chase starts.
 
 **None (travel map)** turns the zones off on that scene: the ruler keeps Foundry's colors, and there is no range check, free attack warning or note, or Zones button. Zones measure seconds of action, not days of travel; travel goes through the caravan's speed and routes, and fights on the way go to a battle scene or stay narrative.
 
@@ -312,7 +312,7 @@ Optional helpers (each can be turned off in World Settings → Combat & movement
 - **Zones button in the Token HUD** — the ruler icon in the left column shows the zones around the token (close green, short yellow, medium orange), measured the same way as the target's zone. Only you see them; they follow the token and go away when it is released. Gridless scenes and very large scales get rings.
 - **Show zones (hold)** — each user can hold a key (Z by default) to see the zones of their selected token, or of their main character's token on the scene; releasing it hides them. The key is set in the system's Client Settings menu (or Configure Controls); with no key it is off. The Token HUD's zones button names the key on hover.
 
-Distances are measured edge to edge, with the scene's grid and diagonal rule: a big token reaches further.
+Distances are measured from the edge of one token's space to the other's (the nearest occupied squares), with the scene's grid and diagonal rule: a big token reaches further, and its close ring goes around its whole space (a corner-adjacent square counts as close under 5–10–5). A token narrower in one direction uses its real width and height, not its larger side. On a gridless scene the distance is the gap between the tokens' edges and the rings grow around the token's shape.
 
 ## Linked and unlinked tokens
 
